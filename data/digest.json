@@ -1,14 +1,14 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T18:04:59.858Z",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T18:38:09.518Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Danny Meyer Signs Greenwich Village Lease for New Restaurant: Fresh off his plans to open an eatery at the former Hotel Bossert in Brooklyn Heights, Michelin -star chef Danny Meyer is turning a hungry eye back on Manhattan. Meyer’s Union Square Hospitality Group signed a 10-year, roughly 8,000-square-foot lease at 21 West Eighth Street in Greenwich Village.\n\nKids Art Studio ColorPop Workshop to Open at Tribeca’s 450 Washington Street: A pop of color can certainly brighten your day. ColorPop Workshop , an art studio offering children ages 3 to 12 a variety of classes, has inked a 1,000-square-foot deal at the base of Related Companies ’ 450 Washington Street in Manhattan’s Tribeca neighborhood, according to tenant broker Meridian Retail Leasing .\n\nWilliamsburg Secures Highest Retail Asking Rent in Brooklyn in 2026: REBNY: Williamsburg remains the shopping capital of Brooklyn. A flurry of leases and rising rents have defined the area in 2026, according to the Real Estate Board of New York (REBNY) ’ s most recent Brooklyn retail report, shared exclusively with Commercial Observer.\n\nHost Hotels Rounds Out $202M Brooklyn Hotel Buy With $29M Retail, Parking Acquisition: Host Hotels & Resorts has secured three retail spaces and an indoor parking area at its newly acquired hotel asset in Brooklyn’s Dumbo neighborhood. The Bethesda, Md.-based real estate investment trust, through the entity Brooklyn Bridge Hotel Owner , acquired the commercial condo units and parking space at 90 Furman.",
+    "commercial_observer": "Danny Meyer Signs Greenwich Village Lease for New Restaurant: Fresh off his plans to open an eatery at the former Hotel Bossert in Brooklyn Heights, Michelin -star chef Danny Meyer is turning a hungry eye back on Manhattan. Meyer’s Union Square Hospitality Group signed a 10-year, roughly 8,000-square-foot lease at 21 West Eighth Street in Greenwich Village.\n\nKids Art Studio ColorPop Workshop to Open at Tribeca’s 450 Washington Street: A pop of color can certainly brighten your day. ColorPop Workshop , an art studio offering children ages 3 to 12 a variety of classes, has inked a 1,000-square-foot deal at the base of Related Companies ’ 450 Washington Street in Manhattan’s Tribeca neighborhood, according to tenant broker Meridian Retail Leasing .\n\nWilliamsburg Secures Highest Retail Asking Rent in Brooklyn in 2026: REBNY: Williamsburg remains the shopping capital of Brooklyn. A flurry of leases and rising rents have defined the area in 2026, according to the Real Estate Board of New York (REBNY) ’ s most recent Brooklyn retail report, shared exclusively with Commercial Observer.\n\nOutdoor Apparel Brand Kühl to Open First NYC Store at 520 Fifth Avenue: Baby it’s cold outside, so you better bundle up with outdoor gear from New York City’s latest retail addition. Utah-based outdoor apparel brand Kühl is set to open its first store in New York City at Rabina ’s 520 Fifth Avenue in Midtown, the real estate investment and development firm announced this week.",
     "cre_daily": "Houston Retail Demand Tops New Supply for First Time in a Year: Houston retail net absorption of 399,400 SF beat 339,800 SF of deliveries in Q3, the first quarter in 12 months in which demand topped new supply, according to Colliers. Rents rose 7.9% to $22.06 per SF, a fourth straight record, and sales volume climbed 18% to more than $953M, though vacancy edged up to 5.8% and.\n\nSimon Pursues Zaytinya Eviction Over $2M in Unpaid Rent: Simon filed an unlawful detainer complaint on Nov. 17 over Zaytinya at Stanford Shopping Center in Palo Alto, alleging nearly $2 million in unpaid rent and charges.\n\nNamdar Takes Control of Destiny USA’s $430M Mall Debt: Namdar Realty Group, a Long Island firm known for distressed retail, acquired the debt on Destiny USA, New York’s largest shopping center, and is now lender of record in bond filings.\n\nThe Wharf’s Holiday Boat Parade Shows Placemaking Pays Off: The Wharf’s holiday boat parade, now in its 34th year, typically draws over 50,000 people and ranks among the top 10 sales days for its 65-plus eateries and bars. Operator District Wharf Properties runs about 100 events a year and doesn’t track a conventional return on the displays, judging success by visits, business.",
-    "new_york_post": "Hudson River Trading expanding at 3 World Trade Center — one of NYC’s biggest office leases of the year: Larry Silverstein's 2.5 million square-foot tower is now 98% leased.\n\n2 homes at NYC’s famed Plaza stand to turn a profit following years of languishing sales: While the abrupt, upcoming closure of the Plaza Hotel is bad news for hotel guests, it could add long-term value to its condo owners.\n\nJoe Jonas sells Brooklyn home for $6.5M after breaking up with his model girlfriend: And the sale is a wash -- as that's what he paid for the residence at 30 Front St. when he bought it two years ago.",
-    "pincusco": "Moses Kupferstein files plans for 40 units with retail in Morningside Heights.\n\nRH Brooklyn Capital signs $7.2M construction loan for 8-unit dev site in Clinton Hill.\n\nYellowstone Real Estate Investments files plans for 195 units in Midtown East.\n\nShoaib Sultan files plans for 27 units in Jamaica.",
+    "new_york_post": "Hudson River Trading expanding at 3 World Trade Center — one of NYC’s biggest office leases of the year: Larry Silverstein's 2.5 million square-foot tower is now 98% leased.\n\n2 homes at NYC’s famed Plaza stand to turn a profit following years of languishing sales: While the abrupt, upcoming closure of the Plaza Hotel is bad news for hotel guests, it could add long-term value to its condo owners.\n\nMega Southern California golf hub swings back into life after $55M development stalls: A three-story golfing playground with a rooftop bar, dozens of hitting bays and a whopping $55 million price tag could finally be roaring back to life.",
+    "pincusco": "Moses Kupferstein files plans for 40 units with retail in Morningside Heights.\n\nAzimuth, Barone ink ground lease valued at about $21M for Elmhurst dev site.\n\nYellowstone Real Estate Investments files plans for 195 units in Midtown East.\n\nShoaib Sultan files plans for 27 units in Jamaica.",
     "the_new_york_times": "Our Insurer Dropped Us After Neighbors Flooded Our Apartment. What Can We Do?: You’ll want to start by making some demands of your condo board.\n\nData Center Developer Wanted to Build Up, Not Out. Kansas City Said No.: The facilities that power A.I. and other big data needs are in high demand but widely despised.\n\nMassive London Barracks Site to Become Luxury Housing: For nearly two centuries, St. John’s Wood Square housed army barracks.\n\nMy Condo’s Management Company Is Inept. Could A.I. Do a Better Job?: Just because a company advertises A.I.-driven efficiencies doesn’t mean those efficiencies will be passed along to you.",
     "the_wall_street_journal": "The Secret to This Mall’s Success Isn’t Shopping: Plus, Manhattan’s Fifth Avenue again tops worldwide rankings for highest retail rents.\n\nHardly Anyone Shops at This Mall—and That’s Made It a Huge Success: A Long Island retail emporium eliminated most stores and reinvented itself with games and entertainment such as laser tag and axe-throwing.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nNo Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis: The dysfunctional market for homes has become a politically explosive issue at the ballot box—and a warning for everyone else.",
     "traded": "Ellison Development Lands Venture X and ARK Invest for Halcyon, St. Pete’s 116,000-SF Office Tower: Ellison Development has secured a nearly 25,000-square-foot lease from Venture X and previously signed ARK Invest for ap.\n\nTPG and Cannon Hill Turn Former City Office Into $305 Million Tribeca Condos: Apollo Global Management affiliates provided a $305 million construction loan for 101 Franklin, a conversion project of.\n\nRosso Development and Midtown Development Secure $2B Approval for Midtown Park in Miami: Rosso Development and Midtown Development received approval for Midtown Park, a $2 billion mixed-use district in Miami w."
@@ -58,15 +58,6 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-11-27T18:47:25.000Z"
-    },
-    {
-      "headline": "Host Hotels Rounds Out $202M Brooklyn Hotel Buy With $29M Retail, Parking Acquisition",
-      "summary": "Host Hotels & Resorts has secured three retail spaces and an indoor parking area at its newly acquired hotel asset in Brooklyn’s Dumbo neighborhood. The Bethesda, Md.-based real estate investment trust, through the entity Brooklyn Bridge Hotel Owner , acquired the commercial condo units and parking space at 90 Furman Street from a Starwood Capital Group entity, according to property records filed Wednesday .…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/host-hotels-starwood-furman-street-retail-parking-sale/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-11-25T19:12:24.000Z"
     },
     {
       "headline": "Hudson River Trading expanding at 3 World Trade Center — one of NYC’s biggest office leases of the year",
@@ -177,6 +168,15 @@
       "published_at": "2026-11-17T18:58:38.000Z"
     },
     {
+      "headline": "Azimuth, Barone ink ground lease valued at about $21M for Elmhurst dev site",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/azimuth-barone-ink-ground-lease-valued-at-about-21m-for-elmhurst-dev-site/",
+      "section": "pincusco",
+      "retail": true,
+      "published_at": "2026-11-28T22:30:59.000Z"
+    },
+    {
       "headline": "California Retail Braces for 2027 Costs as AI Use Grows",
       "summary": "Ed Del Beccaro of TRI Commercial/CORFAC says value-focused shopping continues in California, while upper-income cities like Palo Alto and Walnut Creek still support travel, beauty and experiential spending. Retailers expect 2027 costs to rise on mandated minimum wage increases, food tariffs and higher fuel prices, while sales are projected to stay flat or shrink, particularly at restaurants.…",
       "source": "CRE Daily",
@@ -204,15 +204,6 @@
       "published_at": "2026-11-18T20:50:10.000Z"
     },
     {
-      "headline": "RH Brooklyn Capital signs $7.2M construction loan for 8-unit dev site in Clinton Hill",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/rh-brooklyn-capital-signs-7-2m-construction-loan-for-8-unit-dev-site-in-clinton-hill/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-11-27T10:57:00.000Z"
-    },
-    {
       "headline": "TPG and Cannon Hill Turn Former City Office Into $305 Million Tribeca Condos",
       "summary": "Apollo Global Management affiliates provided a $305 million construction loan for 101 Franklin, a conversion project of…",
       "source": "Traded",
@@ -229,15 +220,6 @@
       "section": "new_york_post",
       "retail": false,
       "published_at": "2026-11-26T19:00:00.000Z"
-    },
-    {
-      "headline": "Joe Jonas sells Brooklyn home for $6.5M after breaking up with his model girlfriend",
-      "summary": "And the sale is a wash -- as that's what he paid for the residence at 30 Front St. when he bought it two years ago.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/24/real-estate/joe-jonas-sells-brooklyn-home-for-6-5m/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-11-24T20:24:44.000Z"
     },
     {
       "headline": "Yellowstone Real Estate Investments files plans for 195 units in Midtown East",
@@ -294,6 +276,15 @@
       "published_at": "2026-11-27T00:00:00.000Z"
     },
     {
+      "headline": "Mega Southern California golf hub swings back into life after $55M development stalls",
+      "summary": "A three-story golfing playground with a rooftop bar, dozens of hitting bays and a whopping $55 million price tag could finally be roaring back to life.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/11/25/real-estate/long-awaited-55m-socal-golf-complex-snarled-with-delays-red-tape/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-11-25T18:51:53.000Z"
+    },
+    {
       "headline": "Judge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition",
       "summary": "The decision marks another victory for the New York City mayor against the real-estate industry.",
       "source": "The Wall Street Journal",
@@ -309,7 +300,7 @@
       "url": "https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html",
       "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-11-28T10:02:06.000Z"
+      "published_at": "2026-11-28T10:02:07.000Z"
     },
     {
       "headline": "No Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis",
