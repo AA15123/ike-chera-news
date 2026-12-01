@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T23:16:26.796Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:28:30.295Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "Danny Meyer Signs Greenwich Village Lease for New Restaurant: Fresh off his plans to open an eatery at the former Hotel Bossert in Brooklyn Heights, Michelin -star chef Danny Meyer is turning a hungry eye back on Manhattan. Meyer’s Union Square Hospitality Group signed a 10-year, roughly 8,000-square-foot lease at 21 West Eighth Street in Greenwich Village.\n\nKids Art Studio ColorPop Workshop to Open at Tribeca’s 450 Washington Street: A pop of color can certainly brighten your day. ColorPop Workshop , an art studio offering children ages 3 to 12 a variety of classes, has inked a 1,000-square-foot deal at the base of Related Companies ’ 450 Washington Street in Manhattan’s Tribeca neighborhood, according to tenant broker Meridian Retail Leasing .\n\nWilliamsburg Secures Highest Retail Asking Rent in Brooklyn in 2026: REBNY: Williamsburg remains the shopping capital of Brooklyn. A flurry of leases and rising rents have defined the area in 2026, according to the Real Estate Board of New York (REBNY) ’ s most recent Brooklyn retail report, shared exclusively with Commercial Observer.\n\nNew York City Shopping Malls Outperformed on Black Friday: Report: Shopping malls by far outperformed other retail hubs in New York City on Black Friday, taking a major lead in foot traffic. The shopping mall index that tracks shopping patterns in the city was up 88.8 percent on a week-over-week basis, but down 2.1 percent on a year-over-year basis on Black Friday itself, according.",
     "cre_daily": "NYC Retail Vacancy Holds at 11.3% as the Market Splits: An estimated 16,047 of New York City’s nearly 142,000 storefronts were vacant in September, and Q3 retail vacancy rose to 11.32%, above the 10.5% pre-pandemic level. Prime corridors are tight: CBRE puts Manhattan asking rent at $707 per square foot, up 5%, with SoHo down to two active listings, while Tribeca and the.\n\nSimon Pursues Zaytinya Eviction Over $2M in Unpaid Rent: Simon filed an unlawful detainer complaint on Nov. 17 over Zaytinya at Stanford Shopping Center in Palo Alto, alleging nearly $2 million in unpaid rent and charges.\n\nNamdar Takes Control of Destiny USA’s $430M Mall Debt: Namdar Realty Group, a Long Island firm known for distressed retail, acquired the debt on Destiny USA, New York’s largest shopping center, and is now lender of record in bond filings.\n\nThe Wharf’s Holiday Boat Parade Shows Placemaking Pays Off: The Wharf’s holiday boat parade, now in its 34th year, typically draws over 50,000 people and ranks among the top 10 sales days for its 65-plus eateries and bars. Operator District Wharf Properties runs about 100 events a year and doesn’t track a conventional return on the displays, judging success by visits, business.",
-    "new_york_post": "2 homes at NYC’s famed Plaza stand to turn a profit following years of languishing sales: While the abrupt, upcoming closure of the Plaza Hotel is bad news for hotel guests, it could add long-term value to its condo owners.\n\n$9.95M Westchester home got a Hollywood makeover for ‘Focker In-Law’ — and now it’s for sale: The Westchester family watched as a film crew transformed their $9.95 million home over two weeks, even disguising their kitchen as a smoothie bar.\n\nNYC spent nearly $72M on painters last year, with one Correction boss earning $200K in OT alone: Some jail and child services painters logged more overtime than regular hours, payroll records show.\n\nNYC spent $118M on plumbing work — including $353K for boss who racked up $230K in OT: Plumbers at public housing and the jails logged second-job hours, and their overtime paid roughly twice the normal rate.",
+    "new_york_post": "2 homes at NYC’s famed Plaza stand to turn a profit following years of languishing sales: While the abrupt, upcoming closure of the Plaza Hotel is bad news for hotel guests, it could add long-term value to its condo owners.\n\n$9.95M Westchester home got a Hollywood makeover for ‘Focker In-Law’ — and now it’s for sale: The Westchester family watched as a film crew transformed their $9.95 million home over two weeks, even disguising their kitchen as a smoothie bar.\n\nNYC spent nearly $72M on painters last year, with one Correction boss earning $200K in OT alone: Some jail and child services painters logged more overtime than regular hours, payroll records show.",
     "pincusco": "Shu Wu files plans for 12 units in Auberndale.\n\nShimon Horowitz files plans for 14 units in Pelham Bay.\n\nEduard Haxhari files plans for 15 units in Baychester.\n\nForest Hills Property Group signs $7.5M refi with RiverSource for mixed-use in Forest Hills.",
     "the_new_york_times": "A Manhattan Love Story in Search of an Apartment: A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.\n\nThe Homeowners Building Rooms, Cabins and Pools for Their Pets: Catios are just the beginning, as more pet-loving homeowners invest in dedicated spaces for their animals.\n\nWhat Taiwan Can Teach America About Building a Chip Industry: As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.\n\nOur Insurer Dropped Us After Neighbors Flooded Our Apartment. What Can We Do?: You’ll want to start by making some demands of your condo board.",
-    "the_wall_street_journal": "The Secret to This Mall’s Success Isn’t Shopping: Plus, Manhattan’s Fifth Avenue again tops worldwide rankings for highest retail rents.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nNo Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis: The dysfunctional market for homes has become a politically explosive issue at the ballot box—and a warning for everyone else.\n\nAnthropic’s New Millionaires Turbocharge San Francisco’s Red-Hot Housing Market: They can borrow cash against IPO shares to purchase seven-figure San Francisco homes. “They want to buy now,” a broker says.",
-    "traded": "Ellison Development Lands Venture X and ARK Invest for Halcyon, St. Pete’s 116,000-SF Office Tower: Ellison Development has secured a nearly 25,000-square-foot lease from Venture X and previously signed ARK Invest for ap.\n\nBohannon Development Swaps Hillsdale Furniture Store for $300 Millio Office Tower and Affordable Homes: Bohannon Development Company has proposed Platform 31, a $300 million mixed-use project including a 10-story office buil.\n\nRosso Development and Midtown Development Secure $2B Approval for Midtown Park in Miami: Rosso Development and Midtown Development received approval for Midtown Park, a $2 billion mixed-use district in Miami w."
+    "the_wall_street_journal": "The Secret to This Mall’s Success Isn’t Shopping: Plus, Manhattan’s Fifth Avenue again tops worldwide rankings for highest retail rents.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nAn Upside-Down Lending Trap Is Punishing Apartment Investors: Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.\n\nNo Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis: The dysfunctional market for homes has become a politically explosive issue at the ballot box—and a warning for everyone else.",
+    "traded": "racuse-Area Industrial Doors & Spaces Starts 24,000-SF Industrial Building for Small Businesses Near Syracuse: Doors & Spaces Industrial is developing a 24,000-square-foot facility at 112 Monarch Drive in Liverpool, featuring 16 ba.\n\nPeople on the Move Two Roads Development Names Co-Founder Taylor Collins CEO.\n\nLandmark Development Brings Big Ten Into One Central With $2 Billion Infrastructure Plan: Bob Dunn is proposing a scaled-back version of One Central, with an estimated $1.95 billion required for infrastructure.\n\nBohannon Development Swaps Hillsdale Furniture Store for $300 Millio Office Tower and Affordable Homes: Bohannon Development Company has proposed Platform 31, a $300 million mixed-use project including a 10-story office buil."
   },
   "items": [
     {
@@ -123,15 +123,6 @@
       "published_at": "2026-11-25T16:15:49.000Z"
     },
     {
-      "headline": "Ellison Development Lands Venture X and ARK Invest for Halcyon, St. Pete’s 116,000-SF Office Tower",
-      "summary": "Ellison Development has secured a nearly 25,000-square-foot lease from Venture X and previously signed ARK Invest for ap…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/ellison-development-lands-venture-x-and-ark-invest-for-halcyon-st-pete-s-116-000-sf-office-tower/",
-      "section": "traded",
-      "retail": true,
-      "published_at": "2026-11-25T00:00:00.000Z"
-    },
-    {
       "headline": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
       "summary": "The last mile is the hardest, and New York City’s retail sector is flagging near the finish line. Peter Braus, president and principal owner of Lee & Associates NYC, sees a retail market balancing two extremes. On one hand, it’s becoming increasingly hard to find the right space in the right area. One of Braus’s current clients, a “very strong” Italian brand seeking a New York City home in SoHo or along Madison Avenue, is in an especially competitive spot.…",
       "source": "Commercial Observer",
@@ -184,6 +175,15 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-11-30T15:45:03.000Z"
+    },
+    {
+      "headline": "racuse-Area Industrial Doors & Spaces Starts 24,000-SF Industrial Building for Small Businesses Near Syracuse",
+      "summary": "Doors & Spaces Industrial is developing a 24,000-square-foot facility at 112 Monarch Drive in Liverpool, featuring 16 ba…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/racuse-area-industrial-doors-spaces-starts-24-000-sf-industrial-building-for-small-businesses-near-syracuse/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-11-30T00:00:00.000Z"
     },
     {
       "headline": "Three Cherries Hospitality to Open Tavern at 15 First Avenue in East Village",
@@ -249,6 +249,24 @@
       "published_at": "2026-11-30T18:42:46.000Z"
     },
     {
+      "headline": "People on the Move Two Roads Development Names Co-Founder Taylor Collins CEO",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/two-roads-development-names-co-founder-taylor-collins-ceo/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "headline": "Landmark Development Brings Big Ten Into One Central With $2 Billion Infrastructure Plan",
+      "summary": "Bob Dunn is proposing a scaled-back version of One Central, with an estimated $1.95 billion required for infrastructure…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/landmark-development-brings-big-ten-into-one-central-with-2-billion-infrastructure-plan/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
       "headline": "Bohannon Development Swaps Hillsdale Furniture Store for $300 Millio Office Tower and Affordable Homes",
       "summary": "Bohannon Development Company has proposed Platform 31, a $300 million mixed-use project including a 10-story office buil…",
       "source": "Traded",
@@ -258,15 +276,6 @@
       "published_at": "2026-11-30T00:00:00.000Z"
     },
     {
-      "headline": "Rosso Development and Midtown Development Secure $2B Approval for Midtown Park in Miami",
-      "summary": "Rosso Development and Midtown Development received approval for Midtown Park, a $2 billion mixed-use district in Miami w…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/rosso-development-and-midtown-development-secure-2b-approval-for-midtown-park-in-miami/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-11-27T00:00:00.000Z"
-    },
-    {
       "headline": "NYC spent nearly $72M on painters last year, with one Correction boss earning $200K in OT alone",
       "summary": "Some jail and child services painters logged more overtime than regular hours, payroll records show.",
       "source": "New York Post",
@@ -274,15 +283,6 @@
       "section": "new_york_post",
       "retail": false,
       "published_at": "2026-11-30T22:50:00.000Z"
-    },
-    {
-      "headline": "NYC spent $118M on plumbing work — including $353K for boss who racked up $230K in OT",
-      "summary": "Plumbers at public housing and the jails logged second-job hours, and their overtime paid roughly twice the normal rate.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/30/real-estate/nycha-plumbing-boss-makes-353k-including-230k-in-overtime/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-11-30T22:21:55.000Z"
     },
     {
       "headline": "A Manhattan Love Story in Search of an Apartment",
@@ -301,6 +301,15 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-11-25T21:52:00.000Z"
+    },
+    {
+      "headline": "An Upside-Down Lending Trap Is Punishing Apartment Investors",
+      "summary": "Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-01T02:00:00.000Z"
     },
     {
       "headline": "The Homeowners Building Rooms, Cabins and Pools for Their Pets",
@@ -346,15 +355,6 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-11-26T15:12:12.000Z"
-    },
-    {
-      "headline": "Anthropic’s New Millionaires Turbocharge San Francisco’s Red-Hot Housing Market",
-      "summary": "They can borrow cash against IPO shares to purchase seven-figure San Francisco homes. “They want to buy now,” a broker says.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/real-estate/ai-san-francisco-housing-prices-92a41f7d?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
-      "retail": false,
-      "published_at": "2026-11-24T10:30:00.000Z"
     }
   ]
 }
