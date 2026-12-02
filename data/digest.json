@@ -1,28 +1,19 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T05:28:30.295Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:48:21.546Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Danny Meyer Signs Greenwich Village Lease for New Restaurant: Fresh off his plans to open an eatery at the former Hotel Bossert in Brooklyn Heights, Michelin -star chef Danny Meyer is turning a hungry eye back on Manhattan. Meyer’s Union Square Hospitality Group signed a 10-year, roughly 8,000-square-foot lease at 21 West Eighth Street in Greenwich Village.\n\nKids Art Studio ColorPop Workshop to Open at Tribeca’s 450 Washington Street: A pop of color can certainly brighten your day. ColorPop Workshop , an art studio offering children ages 3 to 12 a variety of classes, has inked a 1,000-square-foot deal at the base of Related Companies ’ 450 Washington Street in Manhattan’s Tribeca neighborhood, according to tenant broker Meridian Retail Leasing .\n\nWilliamsburg Secures Highest Retail Asking Rent in Brooklyn in 2026: REBNY: Williamsburg remains the shopping capital of Brooklyn. A flurry of leases and rising rents have defined the area in 2026, according to the Real Estate Board of New York (REBNY) ’ s most recent Brooklyn retail report, shared exclusively with Commercial Observer.\n\nNew York City Shopping Malls Outperformed on Black Friday: Report: Shopping malls by far outperformed other retail hubs in New York City on Black Friday, taking a major lead in foot traffic. The shopping mall index that tracks shopping patterns in the city was up 88.8 percent on a week-over-week basis, but down 2.1 percent on a year-over-year basis on Black Friday itself, according.",
+    "commercial_observer": "Kids Art Studio ColorPop Workshop to Open at Tribeca’s 450 Washington Street: A pop of color can certainly brighten your day. ColorPop Workshop , an art studio offering children ages 3 to 12 a variety of classes, has inked a 1,000-square-foot deal at the base of Related Companies ’ 450 Washington Street in Manhattan’s Tribeca neighborhood, according to tenant broker Meridian Retail Leasing .\n\nWilliamsburg Secures Highest Retail Asking Rent in Brooklyn in 2026: REBNY: Williamsburg remains the shopping capital of Brooklyn. A flurry of leases and rising rents have defined the area in 2026, according to the Real Estate Board of New York (REBNY) ’ s most recent Brooklyn retail report, shared exclusively with Commercial Observer.\n\nOutdoor Apparel Brand Kühl to Open First NYC Store at 520 Fifth Avenue: Baby it’s cold outside, so you better bundle up with outdoor gear from New York City’s latest retail addition. Utah-based outdoor apparel brand Kühl is set to open its first store in New York City at Rabina ’s 520 Fifth Avenue in Midtown, the real estate investment and development firm announced this week.\n\nPrivate Equity Firm Soundcore Capital Partners Takes 9K SF at 600 Lexington Avenue: Private equity firm Soundcore Capital Partners inked an 8,875-square-foot lease at 600 Lexington Avenue in Midtown East, Commercial Observer has learned. Soundcore signed the deal in mid-November and will relocate from its current offices at 489 Fifth Avenue , according to landlord broker Cushman & Wakefield .",
     "cre_daily": "NYC Retail Vacancy Holds at 11.3% as the Market Splits: An estimated 16,047 of New York City’s nearly 142,000 storefronts were vacant in September, and Q3 retail vacancy rose to 11.32%, above the 10.5% pre-pandemic level. Prime corridors are tight: CBRE puts Manhattan asking rent at $707 per square foot, up 5%, with SoHo down to two active listings, while Tribeca and the.\n\nSimon Pursues Zaytinya Eviction Over $2M in Unpaid Rent: Simon filed an unlawful detainer complaint on Nov. 17 over Zaytinya at Stanford Shopping Center in Palo Alto, alleging nearly $2 million in unpaid rent and charges.\n\nNamdar Takes Control of Destiny USA’s $430M Mall Debt: Namdar Realty Group, a Long Island firm known for distressed retail, acquired the debt on Destiny USA, New York’s largest shopping center, and is now lender of record in bond filings.\n\nThe Wharf’s Holiday Boat Parade Shows Placemaking Pays Off: The Wharf’s holiday boat parade, now in its 34th year, typically draws over 50,000 people and ranks among the top 10 sales days for its 65-plus eateries and bars. Operator District Wharf Properties runs about 100 events a year and doesn’t track a conventional return on the displays, judging success by visits, business.",
-    "new_york_post": "2 homes at NYC’s famed Plaza stand to turn a profit following years of languishing sales: While the abrupt, upcoming closure of the Plaza Hotel is bad news for hotel guests, it could add long-term value to its condo owners.\n\n$9.95M Westchester home got a Hollywood makeover for ‘Focker In-Law’ — and now it’s for sale: The Westchester family watched as a film crew transformed their $9.95 million home over two weeks, even disguising their kitchen as a smoothie bar.\n\nNYC spent nearly $72M on painters last year, with one Correction boss earning $200K in OT alone: Some jail and child services painters logged more overtime than regular hours, payroll records show.",
-    "pincusco": "Shu Wu files plans for 12 units in Auberndale.\n\nShimon Horowitz files plans for 14 units in Pelham Bay.\n\nEduard Haxhari files plans for 15 units in Baychester.\n\nForest Hills Property Group signs $7.5M refi with RiverSource for mixed-use in Forest Hills.",
-    "the_new_york_times": "A Manhattan Love Story in Search of an Apartment: A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.\n\nThe Homeowners Building Rooms, Cabins and Pools for Their Pets: Catios are just the beginning, as more pet-loving homeowners invest in dedicated spaces for their animals.\n\nWhat Taiwan Can Teach America About Building a Chip Industry: As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.\n\nOur Insurer Dropped Us After Neighbors Flooded Our Apartment. What Can We Do?: You’ll want to start by making some demands of your condo board.",
+    "new_york_post": "Nightmare NYC tenant hoarded 50 cats, owns vicious dog and fire gutted her rent-stabilized home — but landlord still can’t kick her out: Larisa Nedlin's frustrated landlord has been trying — with no success — to kick her out, and just filed its third lawsuit against her.\n\nLongtime owners at NYC’s famed Pierre Hotel seek $38.5M for apartment amid building turmoil: The Fifth Avenue co-op’s only active StreetEasy listing comes as shareholders face potential repair costs approaching $400 million following a failed buyout.\n\n$9.95M Westchester home got a Hollywood makeover for ‘Focker In-Law’ — and now it’s for sale: The Westchester family watched as a film crew transformed their $9.95 million home over two weeks, even disguising their kitchen as a smoothie bar.\n\nAirbnb boss presses Mamdani for a meeting as average NYC hotels hit insane highs at $1,000/night: One Times Square Hampton Inn is charging $1,019 a night as Chesky pushes to bring back home rentals.",
+    "pincusco": "Benchmark Real Estate signs $9.3M refi with Metropolitan for retail in Lenox Hill.\n\nAhmed Qasemi pays $1.9M for retail in Jamaica.\n\nCannon Hill, Skylight, TPG sign $125M construction loan with Apollo for 72-unit condo project in Tribeca, part of $305M deal.\n\nShu Wu files plans for 12 units in Auberndale.",
+    "the_new_york_times": "A Manhattan Love Story in Search of an Apartment: A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.\n\nData Center Developer Wanted to Build Up, Not Out. Kansas City Said No.: The facilities that power A.I. and other big data needs are in high demand but widely despised.\n\nThe Homeowners Building Rooms, Cabins and Pools for Their Pets: Catios are just the beginning, as more pet-loving homeowners invest in dedicated spaces for their animals.\n\nOur Favorite Real Estate Listings of 2026: This year, the market was rife with architectural marvels, including two Frank Lloyd Wright homes, Walter Neff’s “bubble house” and Mariah Carey’s 12,378-square-foot penthouse.",
     "the_wall_street_journal": "The Secret to This Mall’s Success Isn’t Shopping: Plus, Manhattan’s Fifth Avenue again tops worldwide rankings for highest retail rents.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nAn Upside-Down Lending Trap Is Punishing Apartment Investors: Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.\n\nNo Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis: The dysfunctional market for homes has become a politically explosive issue at the ballot box—and a warning for everyone else.",
-    "traded": "racuse-Area Industrial Doors & Spaces Starts 24,000-SF Industrial Building for Small Businesses Near Syracuse: Doors & Spaces Industrial is developing a 24,000-square-foot facility at 112 Monarch Drive in Liverpool, featuring 16 ba.\n\nPeople on the Move Two Roads Development Names Co-Founder Taylor Collins CEO.\n\nLandmark Development Brings Big Ten Into One Central With $2 Billion Infrastructure Plan: Bob Dunn is proposing a scaled-back version of One Central, with an estimated $1.95 billion required for infrastructure.\n\nBohannon Development Swaps Hillsdale Furniture Store for $300 Millio Office Tower and Affordable Homes: Bohannon Development Company has proposed Platform 31, a $300 million mixed-use project including a 10-story office buil."
+    "traded": "Glass House Boca Raton Tops Out After $70M Construction Loan: Glass House Boca Raton, a nine-story luxury condominium by 280 E Palmetto Park Road LLC, will feature 28 residences and.\n\nConstellation Group and Boschetti Group Plan $35M Class A Office Tower in Coral Gables.\n\nWhy Small Multifamily Lending is Expanding in a Challenging Financing Environment.\n\nExtell Unveils $85 Million Tower Residence and Adds Steve Gold to Sales Team: Extell Development Company has launched The Tower residences at 50 West 66th Street, featuring a full-floor penthouse fo."
   },
   "items": [
-    {
-      "headline": "Danny Meyer Signs Greenwich Village Lease for New Restaurant",
-      "summary": "Fresh off his plans to open an eatery at the former Hotel Bossert in Brooklyn Heights, Michelin -star chef Danny Meyer is turning a hungry eye back on Manhattan. Meyer’s Union Square Hospitality Group signed a 10-year, roughly 8,000-square-foot lease at 21 West Eighth Street in Greenwich Village. The property is owned by Grace Jean , tenant broker TSCG — formerly known as The Shopping Center Group — confirmed. The deal was signed Oct. 15.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/danny-meyer-lease-21-west-eighth-street/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-11-17T21:44:40.000Z"
-    },
     {
       "headline": "Kids Art Studio ColorPop Workshop to Open at Tribeca’s 450 Washington Street",
       "summary": "A pop of color can certainly brighten your day. ColorPop Workshop , an art studio offering children ages 3 to 12 a variety of classes, has inked a 1,000-square-foot deal at the base of Related Companies ’ 450 Washington Street in Manhattan’s Tribeca neighborhood, according to tenant broker Meridian Retail Leasing . “ColorPop started as a passion project.…",
@@ -60,24 +51,6 @@
       "published_at": "2026-11-27T18:47:25.000Z"
     },
     {
-      "headline": "New York City Shopping Malls Outperformed on Black Friday: Report",
-      "summary": "Shopping malls by far outperformed other retail hubs in New York City on Black Friday, taking a major lead in foot traffic. The shopping mall index that tracks shopping patterns in the city was up 88.8 percent on a week-over-week basis, but down 2.1 percent on a year-over-year basis on Black Friday itself, according to new data from MRI Software . The Friday after Thanksgiving typically kicks off the holiday shopping season and is often used as a gauge of consumer sentiment and spending patterns.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/new-york-city-shopping-malls-black-friday-report/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-11-30T19:55:01.000Z"
-    },
-    {
-      "headline": "Lee & Associates NYC Relocates HQ to 10K SF at 1156 Avenue of the Americas",
-      "summary": "Lee & Associates NYC has secured its new headquarters at APF Properties ’ 1156 Avenue of the Americas , Commercial Observer has learned. The long-term lease for 10,000 square feet encompasses the entire eighth floor of the nine-story Midtown office building. The deal sees Lee, which currently has 40 brokers in New York City, relocate two blocks from its 29th-floor office at RXR ’s 1211 Avenue of the Americas .…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/lee-associates-nyc-lease-1156-avenue-of-the-americas/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-11-30T19:01:04.000Z"
-    },
-    {
       "headline": "Namdar Takes Control of Destiny USA’s $430M Mall Debt",
       "summary": "Namdar Realty Group, a Long Island firm known for distressed retail, acquired the debt on Destiny USA, New York’s largest shopping center, and is now lender of record in bond filings. Pyramid Management Group failed to close a bid to buy the $430 million CMBS for under 20 cents on the dollar, and the top tranche now trades near 17 cents.…",
       "source": "CRE Daily",
@@ -96,13 +69,13 @@
       "published_at": "2026-11-19T16:31:04.000Z"
     },
     {
-      "headline": "Tech Consulting Firm Slalom Takes 13K SF at Feil’s 257 Park Avenue South",
-      "summary": "The Feil Organization ’s 257 Park Avenue South is now 100 percent leased thanks to its latest lease deal, Commercial Observer has learned. Slalom , an artificial intelligence-driven technology consulting firm, inked a 12,600-square-foot “long-term” lease at Feil’s office property a block west of Gramercy Park , the building owner announced Monday. Slalom will occupy the property’s entire third floor.…",
+      "headline": "Private Equity Firm Soundcore Capital Partners Takes 9K SF at 600 Lexington Avenue",
+      "summary": "Private equity firm Soundcore Capital Partners inked an 8,875-square-foot lease at 600 Lexington Avenue in Midtown East, Commercial Observer has learned. Soundcore signed the deal in mid-November and will relocate from its current offices at 489 Fifth Avenue , according to landlord broker Cushman & Wakefield . The tenant will occupy the entire 23rd floor of the 36-story office building on Lexington Avenue between East 52nd and East 53rd streets. The asking rent and length of the lease were not disclosed.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/slalom-lease-feil-257-park-avenue-south/",
+      "url": "https://commercialobserver.com/2026/12/soundcore-capital-partners-lease-600-lexington-avenue/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-11-30T19:38:12.000Z"
+      "published_at": "2026-12-01T19:15:52.000Z"
     },
     {
       "headline": "The Wharf’s Holiday Boat Parade Shows Placemaking Pays Off",
@@ -121,6 +94,33 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-11-25T16:15:49.000Z"
+    },
+    {
+      "headline": "Media Agency Crossmedia Inks 30K-SF Lease at RXR’s Starrett-Lehigh Building",
+      "summary": "Crossmedia , a global advertising and communications solutions provider, has signed a lease for 30,260 square feet at RXR ’s Starrett-Lehigh Building at 601 West 26th Street in Manhattan’s Hudson Yards, Commercial Observer has learned. The tenant will relocate from 275 Seventh Avenue — the address currently listed on its website — and occupy space on part of the 15th floor of the Starrett-Lehigh Building , which comes with access to three terraces for employees to enjoy, RXR noted.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/crossmedia-lease-rxr-starrett-lehigh-building/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-01T17:40:31.000Z"
+    },
+    {
+      "headline": "CLS Bank International Signs 15K-SF Lease at Fosun’s 28 Liberty Street",
+      "summary": "Foreign exchange bank CLS Bank International is casting off from its moorings at 32 Old Slip , Commercial Observer has learned. The financial institution signed a 10-year lease for nearly 15,000 square feet on the 39th floor of Fosun International ’s 28 Liberty Street in Manhattan’s Financial District, according to landlord broker JLL . CLS will move from its current Old Slip offices to its new Liberty Street space in the third quarter of 2027.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/cls-bank-international-lease-28-liberty-street/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-01T17:11:45.000Z"
+    },
+    {
+      "headline": "Nightmare NYC tenant hoarded 50 cats, owns vicious dog and fire gutted her rent-stabilized home — but landlord still can’t kick her out",
+      "summary": "Larisa Nedlin's frustrated landlord has been trying — with no success — to kick her out, and just filed its third lawsuit against her.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/01/real-estate/nyc-landlord-wants-cat-hoarding-tenant-gone/",
+      "section": "new_york_post",
+      "retail": true,
+      "published_at": "2026-12-01T11:10:00.000Z"
     },
     {
       "headline": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
@@ -159,31 +159,31 @@
       "published_at": "2026-11-18T15:00:00.000Z"
     },
     {
-      "headline": "Japanese Pub Chain Shin Jidai Picks 26 St. Marks Place for First U.S. Location",
-      "summary": "Shin Jidai , a Japanese casual pub brand, is coming stateside, and it’s selected Manhattan’s East Village for its first stop. The chain, through Shijidai Izakaya Group , has secured a 10-year lease at 26 St. Marks Place , according to a Tuesday announcement from tenant broker Lee & Associates NYC . Shin Jidai, founded in 2010, currently operates approximately 200 casual pubs, known as izakayas, across Japan.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/shin-jidai-26-st-marks-place-lease/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-11-17T18:58:38.000Z"
-    },
-    {
-      "headline": "Flat Retail Discount Rates Would Shrink Debt Cushion 64 bps",
-      "summary": "The 10-year Treasury rose 50 basis points from June 30 to Oct. 30, and about 80% of that came from real yields, which Altus says belongs in discount rates. Across 225 ODCE retail assets, the value-weighted discount rate barely moved from 7.56% to 7.53% in Q3, even as senior retail debt costs rose 60 to 65 bps. Keeping Q3 rates in Q4 would narrow the retail cushion over debt by about 64 bps from Q2, a signal that appraisals may need to reprice.…",
+      "headline": "American Dream Bondholders Get 37% of Interest Due",
+      "summary": "Holders of about $800M of bonds tied to the New Jersey mall will receive about $9.8M of the $26.7M interest due Dec. 1, or roughly 37%. The payments come from Triple Five in lieu of property taxes, so the mall’s assessed value, cut in half to $1.65B, set the bondholders’ cash flow. The bondholders’ trustee has sued the borough and a Triple Five unit, alleging they colluded to lower the valuation, which the defendants have not addressed publicly.…",
       "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/flat-retail-discount-rates-would-shrink-debt-cushion-64-bps/",
+      "url": "https://www.credaily.com/briefs/american-dream-bondholders-get-37-of-interest-due/",
       "section": "cre_daily",
       "retail": true,
-      "published_at": "2026-11-30T15:45:03.000Z"
+      "published_at": "2026-12-01T16:18:47.000Z"
     },
     {
-      "headline": "racuse-Area Industrial Doors & Spaces Starts 24,000-SF Industrial Building for Small Businesses Near Syracuse",
-      "summary": "Doors & Spaces Industrial is developing a 24,000-square-foot facility at 112 Monarch Drive in Liverpool, featuring 16 ba…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/racuse-area-industrial-doors-spaces-starts-24-000-sf-industrial-building-for-small-businesses-near-syracuse/",
-      "section": "traded",
+      "headline": "Benchmark Real Estate signs $9.3M refi with Metropolitan for retail in Lenox Hill",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/benchmark-real-estate-signs-9-3m-refi-loan-with-metropolitan-for-mixed-use-in-lenox-hill/",
+      "section": "pincusco",
       "retail": true,
-      "published_at": "2026-11-30T00:00:00.000Z"
+      "published_at": "2026-12-01T14:37:00.000Z"
+    },
+    {
+      "headline": "Ahmed Qasemi pays $1.9M for retail in Jamaica",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/ahmed-qasemi-pays-1-9m-for-retail-in-jamaica/",
+      "section": "pincusco",
+      "retail": true,
+      "published_at": "2026-12-01T14:19:00.000Z"
     },
     {
       "headline": "Three Cherries Hospitality to Open Tavern at 15 First Avenue in East Village",
@@ -195,13 +195,67 @@
       "published_at": "2026-11-18T20:50:10.000Z"
     },
     {
-      "headline": "2 homes at NYC’s famed Plaza stand to turn a profit following years of languishing sales",
-      "summary": "While the abrupt, upcoming closure of the Plaza Hotel is bad news for hotel guests, it could add long-term value to its condo owners.",
+      "headline": "Cannon Hill, Skylight, TPG sign $125M construction loan with Apollo for 72-unit condo project in Tribeca, part of $305M deal",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/cannon-hill-skylight-tpg-sign-125m-construction-loan-with-apollo-for-72-unit-condo-project-in-tribeca-part-of-305m-deal/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-01T15:07:00.000Z"
+    },
+    {
+      "headline": "Glass House Boca Raton Tops Out After $70M Construction Loan",
+      "summary": "Glass House Boca Raton, a nine-story luxury condominium by 280 E Palmetto Park Road LLC, will feature 28 residences and…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/glass-house-boca-raton-tops-out-after-70m-construction-loan/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "headline": "Longtime owners at NYC’s famed Pierre Hotel seek $38.5M for apartment amid building turmoil",
+      "summary": "The Fifth Avenue co-op’s only active StreetEasy listing comes as shareholders face potential repair costs approaching $400 million following a failed buyout.",
       "source": "New York Post",
-      "url": "https://nypost.com/2026/11/26/real-estate/nycs-famed-plaza-hotel-finally-sees-sales-go-positive/",
+      "url": "https://nypost.com/2026/12/01/real-estate/longtime-pierre-hotel-owners-list-nyc-apartment-for-38-5m/",
       "section": "new_york_post",
       "retail": false,
-      "published_at": "2026-11-26T19:00:00.000Z"
+      "published_at": "2026-12-01T21:42:52.000Z"
+    },
+    {
+      "headline": "Constellation Group and Boschetti Group Plan $35M Class A Office Tower in Coral Gables",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/constellation-group-and-boschetti-group-plan-35m-class-a-office-tower-in-coral-gables/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "headline": "Why Small Multifamily Lending is Expanding in a Challenging Financing Environment",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/why-small-multifamily-lending-is-expanding-in-a-challenging-financing-environment/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "headline": "Extell Unveils $85 Million Tower Residence and Adds Steve Gold to Sales Team",
+      "summary": "Extell Development Company has launched The Tower residences at 50 West 66th Street, featuring a full-floor penthouse fo…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/extell-unveils-85-million-tower-residence-and-adds-steve-gold-to-sales-team/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "headline": "Range Group Lands Zoning Nod to Turn Vacant Fulton Market Industrial Lot Into $20 Million Apartments",
+      "summary": "Range Group's $20 million project at 1133 West Kinzie Street will feature 110 residential units, including 59 studios, 4…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/range-group-lands-zoning-nod-to-turn-vacant-fulton-market-industrial-lot-into-20-million-apartments/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
       "headline": "Shu Wu files plans for 12 units in Auberndale",
@@ -213,33 +267,6 @@
       "published_at": "2026-11-30T21:11:00.000Z"
     },
     {
-      "headline": "Shimon Horowitz files plans for 14 units in Pelham Bay",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/shimon-horowitz-files-plans-for-14-units-in-pelham-bay/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-11-30T21:00:00.000Z"
-    },
-    {
-      "headline": "Eduard Haxhari files plans for 15 units in Baychester",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/eduard-haxhari-files-plans-for-15-units-in-baychester/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-11-30T20:50:00.000Z"
-    },
-    {
-      "headline": "Forest Hills Property Group signs $7.5M refi with RiverSource for mixed-use in Forest Hills",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/forest-hills-property-group-signs-7-5m-refi-with-riversource-for-mixed-use-in-forest-hills/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-11-30T20:02:00.000Z"
-    },
-    {
       "headline": "$9.95M Westchester home got a Hollywood makeover for ‘Focker In-Law’ — and now it’s for sale",
       "summary": "The Westchester family watched as a film crew transformed their $9.95 million home over two weeks, even disguising their kitchen as a smoothie bar.",
       "source": "New York Post",
@@ -249,40 +276,13 @@
       "published_at": "2026-11-30T18:42:46.000Z"
     },
     {
-      "headline": "People on the Move Two Roads Development Names Co-Founder Taylor Collins CEO",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "Traded",
-      "url": "https://traded.co/blog/two-roads-development-names-co-founder-taylor-collins-ceo/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "headline": "Landmark Development Brings Big Ten Into One Central With $2 Billion Infrastructure Plan",
-      "summary": "Bob Dunn is proposing a scaled-back version of One Central, with an estimated $1.95 billion required for infrastructure…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/landmark-development-brings-big-ten-into-one-central-with-2-billion-infrastructure-plan/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "headline": "Bohannon Development Swaps Hillsdale Furniture Store for $300 Millio Office Tower and Affordable Homes",
-      "summary": "Bohannon Development Company has proposed Platform 31, a $300 million mixed-use project including a 10-story office buil…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/bohannon-development-swaps-hillsdale-furniture-store-for-300-millio-office-tower-and-affordable-homes/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "headline": "NYC spent nearly $72M on painters last year, with one Correction boss earning $200K in OT alone",
-      "summary": "Some jail and child services painters logged more overtime than regular hours, payroll records show.",
+      "headline": "Airbnb boss presses Mamdani for a meeting as average NYC hotels hit insane highs at $1,000/night",
+      "summary": "One Times Square Hampton Inn is charging $1,019 a night as Chesky pushes to bring back home rentals.",
       "source": "New York Post",
-      "url": "https://nypost.com/2026/11/30/real-estate/overtime-pays-a-fortune-for-city-painters-with-one-correction-boss-hauling-in-328k/",
+      "url": "https://nypost.com/2026/12/01/real-estate/airbnb-boss-asks-mamdani-for-a-meeting-as-nyc-hotel-prices-hit-insane-highs/",
       "section": "new_york_post",
       "retail": false,
-      "published_at": "2026-11-30T22:50:00.000Z"
+      "published_at": "2026-12-01T20:09:54.000Z"
     },
     {
       "headline": "A Manhattan Love Story in Search of an Apartment",
@@ -303,13 +303,13 @@
       "published_at": "2026-11-25T21:52:00.000Z"
     },
     {
-      "headline": "An Upside-Down Lending Trap Is Punishing Apartment Investors",
-      "summary": "Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
+      "headline": "Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No.",
+      "summary": "The facilities that power A.I. and other big data needs are in high demand but widely despised. Some developers are trying to build them up instead of out.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
+      "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-01T02:00:00.000Z"
+      "published_at": "2026-12-02T04:28:52.000Z"
     },
     {
       "headline": "The Homeowners Building Rooms, Cabins and Pools for Their Pets",
@@ -318,7 +318,25 @@
       "url": "https://www.nytimes.com/2026/11/30/realestate/extreme-pet-homes.html",
       "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-11-30T10:03:27.000Z"
+      "published_at": "2026-12-01T17:31:42.000Z"
+    },
+    {
+      "headline": "Our Favorite Real Estate Listings of 2026",
+      "summary": "This year, the market was rife with architectural marvels, including two Frank Lloyd Wright homes, Walter Neff’s “bubble house” and Mariah Carey’s 12,378-square-foot penthouse.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/realestate/best-real-estate-listings-2026.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-01T10:02:26.000Z"
+    },
+    {
+      "headline": "An Upside-Down Lending Trap Is Punishing Apartment Investors",
+      "summary": "Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-01T02:00:00.000Z"
     },
     {
       "headline": "What Taiwan Can Teach America About Building a Chip Industry",
@@ -330,15 +348,6 @@
       "published_at": "2026-11-30T10:00:57.000Z"
     },
     {
-      "headline": "Our Insurer Dropped Us After Neighbors Flooded Our Apartment. What Can We Do?",
-      "summary": "You’ll want to start by making some demands of your condo board.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-11-28T10:02:07.000Z"
-    },
-    {
       "headline": "No Homes to Rent, No Way to Evict: Inside Spain’s Housing Crisis",
       "summary": "The dysfunctional market for homes has become a politically explosive issue at the ballot box—and a warning for everyone else.",
       "source": "The Wall Street Journal",
@@ -346,15 +355,6 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-11-27T03:00:00.000Z"
-    },
-    {
-      "headline": "Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No.",
-      "summary": "The facilities that power A.I. and other big data needs are in high demand but widely despised. Some developers are trying to build them up instead of out.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-11-26T15:12:12.000Z"
     }
   ]
 }
