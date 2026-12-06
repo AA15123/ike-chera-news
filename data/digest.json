@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T18:43:49.235Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T18:38:32.997Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "Medical Practice Well by Messer to Open at 665 Columbus Avenue: Well by Messer , a medical practice founded by endocrinologist Dr. Caroline Messer , will open its third Manhattan location on the Upper West Side.\n\nReforming Pilates to Open New Locations in Tribeca, Upper East Side: Reforming Pilates is stretching its presence in New York City to two new spots in Manhattan. The fitness brand has inked a 1,600-square-foot lease at 239 East 60th Street in Lenox Hill on the Upper East Side, as well as a 1,550-square-foot lease at 129 Duane Street in Tribeca, Commercial Observer has learned.\n\nViral Burrito Shop Son Del North Picks FiDi’s 21 Maiden Lane for Third Location: Son Del North , New York City’s much-loved Northern Mexican burrito chain, is moving south. The fast-casual eatery known for its no-rice, no-beans burritos has selected 21 Maiden Lane in Manhattan’s Financial District for its third — and largest-ever — location.\n\nLaw Firm Tarter Krinsky & Drogin Relocating to 76K SF at 605 Third Avenue: Law firm Tarter Krinsky & Drogin is relocating its Midtown Manhattan offices after a growth spurt in 2024 . The full-service litigation firm signed an approximately 76,000-square-foot lease across the ninth and 10th floors of Fisher Brothers ’ 605 Third Avenue , according to the landlord, in a relocation from its.",
     "cre_daily": "NYC Retail Vacancy Holds at 11.3% as the Market Splits: An estimated 16,047 of New York City’s nearly 142,000 storefronts were vacant in September, and Q3 retail vacancy rose to 11.32%, above the 10.5% pre-pandemic level. Prime corridors are tight: CBRE puts Manhattan asking rent at $707 per square foot, up 5%, with SoHo down to two active listings, while Tribeca and the.\n\nSimon Pursues Zaytinya Eviction Over $2M in Unpaid Rent: Simon filed an unlawful detainer complaint on Nov. 17 over Zaytinya at Stanford Shopping Center in Palo Alto, alleging nearly $2 million in unpaid rent and charges.\n\nNYC Malls Beat Other Retail Hubs on Black Friday Foot Traffic: New York City’s mall index rose 88.8% week over week on Black Friday, while major non-mall retail hubs slipped about 3.5% from the prior week. Year over year, the picture flipped: malls were down 2.1% on the day and non-mall hubs were up 2.9%, then non-mall hubs surged 13.9% Saturday and 29.8% Sunday.\n\nOrion Buys $8.44M Net-Lease Portfolio in FL, TN and TX: Miami-based Orion Real Estate Group acquired four single-tenant net-lease properties in Florida, Tennessee and Texas for $8,443,605, closing in two phases on Nov. 6 and Dec.",
-    "new_york_post": "Saudi retail tycoon slashes price of $169M NYC penthouse to $80M — and faces a big loss: The owner reportedly never spent a night in the full-floor condo. Here’s what it costs just to carry it.\n\nClive Davis’ NYC penthouse gets a $3.5M price cut — after less than a month for sale: Clive Davis’ longtime Park Avenue penthouse has had its asking price slashed by nearly a third.",
+    "new_york_post": "Law firm Tarter Krinsky & Drgin moving to Fisher Brothers’ 605 Third Ave.: The firm signed for 76,000 square feet, 40% more than the space it will leave behind at 1350 Broadway.\n\nPricey mountain towns could see more affordable housing due to new federal rule: The Forest Service published a final rule that would ease rules to allow private developers to lease and redevelop some of its land.\n\nClive Davis’ NYC penthouse gets a $3.5M price cut — after less than a month for sale: Clive Davis’ longtime Park Avenue penthouse has had its asking price slashed by nearly a third.\n\nFive Iron Golf expanding to 32 Old Slip in Manhattan: There’s no slowing Five Iron Golf’s expansion.",
     "pincusco": "Prime Properties, Zahabian Realty sell mixed-use retail in SoHo for $31M to.\n\nAurora Capital signs $122.1M refi for retail in Midtown West.\n\nWalton Realty NY, Grun Group sign $23M construction loan with Valley for 99-unit project in Mt Hope.\n\nRelated Companies signs $508.8M loan with Wells Fargo for office tower in Midtown East.",
     "the_new_york_times": "My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?: If you can’t convince the building to switch to individual mailboxes, a post office box may be the next best solution.\n\nHow New York’s Rent Freeze Has Impacted Apartment Hunters: There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.\n\nA Manhattan Love Story in Search of an Apartment: A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.\n\nYou’re About to Make Your Last Mortgage Payment. Now What?: You could reward yourself. But then make sure you have enough in cash to cover home repairs.",
-    "the_real_deal": "Related secures $500M mortgage for 625 Madison: Jeff Blau already landed a record lease at 625 Madison, so it’s only fitting Related Companies added a major financing package to the mix. Wells Fargo provided Related with a $508.8 million mortgage at the Midtown Manhattan office development, Bisnow reported.\n\nTavros Capital in contract to buy NoMad office and retail building for $60M-plus: Tavros Capital is adding another Manhattan property to its portfolio. The New York-based investment and development firm is paying a price in the $60 million range for 1201 Broadway, a 10-story Art Deco building at the corner of East 29th Street, according to sources familiar with the deal.\n\nRetail’s thriving near development. Where are the critics now?: Gentrification was not mentioned in my colleague Lilah Burke’s piece on retail in Greenpoint. But it was my first thought when I read that Franklin Street retail rents have risen to $85 per square foot and few storefronts are still available, while on Greenpoint’s traditional retail corridor, Manhattan Avenue, rents.\n\nThierry Henry sells Soho penthouse for $24M: Soccer legend Thierry Henry has punted his Soho penthouse. Henry and his partner, Andrea Rajacic, have sold the unit at 39 Crosby Street for $25 million, according to public records.",
-    "the_wall_street_journal": "Paris Hilton’s Next Act: Building Her Own Hotel Empire: She built a $4 billion retail giant, conquered reality TV and reshaped culture. Now the original “mega-influencer” is taking on the family business.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nThe New Side-Hustle for College Football Stars: Airbnb Host: Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.\n\nSilicon Valley Suburb Bows to California’s Housing Push: Facing millions in potential fines, a wealthy enclave learns what happens when NIMBY meets YIMBY—and Sacramento brings a hammer."
+    "the_wall_street_journal": "Paris Hilton’s Next Act: Building Her Own Hotel Empire: She built a $4 billion retail giant, conquered reality TV and reshaped culture. Now the original “mega-influencer” is taking on the family business.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nThe New Side-Hustle for College Football Stars: Airbnb Host: Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.\n\nSilicon Valley Suburb Bows to California’s Housing Push: Facing millions in potential fines, a wealthy enclave learns what happens when NIMBY meets YIMBY—and Sacramento brings a hammer.",
+    "traded": "Prism Capital Partners Unveils Up to 146K-SF Build-to-Suit Office Tower at ON3 in New Jersey: Prism Capital Partners is marketing a customizable headquarters office development of up to 145,956 square feet at its 1.\n\nBAI Capital Secures $108M Construction Loan to Bring Private Studios to FIU: BAI Capital received a construction loan term sheet of up to $108 million for Sweetwater Place, a planned 26-story tower.\n\nJC Griffin Pairs Data Center With 50-Story Tower in $900 Million Bronzeville Plan: Griffin Venture Group's Metropolis Pointe project proposes a $900 million mixed-use development featuring a 50-story res.\n\nThe Logan Square Blue Line station renovation will start on."
   },
   "items": [
     {
@@ -69,42 +69,6 @@
       "published_at": "2026-12-02T17:25:40.000Z"
     },
     {
-      "headline": "Related secures $500M mortgage for 625 Madison",
-      "summary": "Jeff Blau already landed a record lease at 625 Madison, so it’s only fitting Related Companies added a major financing package to the mix. Wells Fargo provided Related with a $508.8 million mortgage at the Midtown Manhattan office development, Bisnow reported. It’s expected to be part of a broader series of financings, according to the mortgage document, which was initially reported by PincusCo.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/04/related-secures-500m-loan-for-625-madison/",
-      "section": "the_real_deal",
-      "retail": true,
-      "published_at": "2026-12-04T15:38:03.000Z"
-    },
-    {
-      "headline": "Tavros Capital in contract to buy NoMad office and retail building for $60M-plus",
-      "summary": "Tavros Capital is adding another Manhattan property to its portfolio. The New York-based investment and development firm is paying a price in the $60 million range for 1201 Broadway, a 10-story Art Deco building at the corner of East 29th Street, according to sources familiar with the deal. The seller is Williams Equities. The 132,000-square-foot building has been owned by the family real estate firm since at least 1982, according to property records.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/03/tavros-capital-in-contract-to-buy-1201-broadway-in-nomad-for-60m-plus/",
-      "section": "the_real_deal",
-      "retail": true,
-      "published_at": "2026-12-03T23:00:00.000Z"
-    },
-    {
-      "headline": "Retail’s thriving near development. Where are the critics now?",
-      "summary": "Gentrification was not mentioned in my colleague Lilah Burke’s piece on retail in Greenpoint. But it was my first thought when I read that Franklin Street retail rents have risen to $85 per square foot and few storefronts are still available, while on Greenpoint’s traditional retail corridor, Manhattan Avenue, rents have fallen to $80 and 26 spaces are vacant. The explanation: Franklin Street is closer to new multifamily developments on the waterfront, filling the strip with renters with disposable income.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/05/inside-the-debate-over-development-retail-gentrification/",
-      "section": "the_real_deal",
-      "retail": true,
-      "published_at": "2026-12-05T14:00:00.000Z"
-    },
-    {
-      "headline": "Thierry Henry sells Soho penthouse for $24M",
-      "summary": "Soccer legend Thierry Henry has punted his Soho penthouse. Henry and his partner, Andrea Rajacic, have sold the unit at 39 Crosby Street for $25 million, according to public records. The couple purchased the unit and one on the floor below in 2010 for $14.85 million, the same year Henry joined Major League Soccer’s New York Red Bulls. The combined unit spans 6,000 square feet, bringing the deal to more than $3,910 per square foot.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/04/thierry-henry-sells-soho-penthouse-for-24m/",
-      "section": "the_real_deal",
-      "retail": true,
-      "published_at": "2026-12-04T21:15:54.000Z"
-    },
-    {
       "headline": "Law Firm Tarter Krinsky & Drogin Relocating to 76K SF at 605 Third Avenue",
       "summary": "Law firm Tarter Krinsky & Drogin is relocating its Midtown Manhattan offices after a growth spurt in 2024 . The full-service litigation firm signed an approximately 76,000-square-foot lease across the ninth and 10th floors of Fisher Brothers ’ 605 Third Avenue , according to the landlord, in a relocation from its current offices at 1350 Broadway . The 10-year deal represents an expansion of about 40 percent of the law firm’s New York City office footprint.…",
       "source": "Commercial Observer",
@@ -139,6 +103,15 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-12-04T10:34:00.000Z"
+    },
+    {
+      "headline": "Prism Capital Partners Unveils Up to 146K-SF Build-to-Suit Office Tower at ON3 in New Jersey",
+      "summary": "Prism Capital Partners is marketing a customizable headquarters office development of up to 145,956 square feet at its 1…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/prism-capital-partners-unveils-up-to-146k-sf-build-to-suit-office-tower-at-on3-in-new-jersey/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "headline": "ICSC+CONTINUING EDUCATION MICHIGAN",
@@ -177,15 +150,6 @@
       "published_at": "2026-12-03T18:47:32.000Z"
     },
     {
-      "headline": "Saudi retail tycoon slashes price of $169M NYC penthouse to $80M — and faces a big loss",
-      "summary": "The owner reportedly never spent a night in the full-floor condo. Here’s what it costs just to carry it.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/03/real-estate/432-park-penthouse-relists-for-80m-after-89m-cut/",
-      "section": "new_york_post",
-      "retail": true,
-      "published_at": "2026-12-03T18:01:01.000Z"
-    },
-    {
       "headline": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
       "summary": "The last mile is the hardest, and New York City’s retail sector is flagging near the finish line. Peter Braus, president and principal owner of Lee & Associates NYC, sees a retail market balancing two extremes. On one hand, it’s becoming increasingly hard to find the right space in the right area. One of Braus’s current clients, a “very strong” Italian brand seeking a New York City home in SoHo or along Madison Avenue, is in an especially competitive spot.…",
       "source": "Commercial Observer",
@@ -202,6 +166,24 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-11-23T16:33:39.000Z"
+    },
+    {
+      "headline": "Law firm Tarter Krinsky & Drgin moving to Fisher Brothers’ 605 Third Ave.",
+      "summary": "The firm signed for 76,000 square feet, 40% more than the space it will leave behind at 1350 Broadway.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/06/business/law-firm-tarter-krinsky-drgin-moving-to-fisher-brothers-605-third-ave/",
+      "section": "new_york_post",
+      "retail": true,
+      "published_at": "2026-12-06T16:54:00.000Z"
+    },
+    {
+      "headline": "Pricey mountain towns could see more affordable housing due to new federal rule",
+      "summary": "The Forest Service published a final rule that would ease rules to allow private developers to lease and redevelop some of its land.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/05/real-estate/pricey-mountain-towns-could-see-more-affordable-housing-due-to-new-federal-rule/",
+      "section": "new_york_post",
+      "retail": true,
+      "published_at": "2026-12-05T20:33:01.000Z"
     },
     {
       "headline": "Aurora Capital signs $122.1M refi for retail in Midtown West",
@@ -231,13 +213,13 @@
       "published_at": "2026-12-03T15:43:00.000Z"
     },
     {
-      "headline": "How JPMorgan played developer at 270 Park Ave",
-      "summary": "JPMorgan’s headquarters could have been in New Jersey. The banking giant considered sites across the tri-state area, including New Jersey, Connecticut and Westchester, before deciding on 270 Park Avenue for its new 2.5-million-square-foot headquarters, David Arena, the bank’s head of global real estate, said at this month’s The Real Deal Salon Series, hosted at its Manhattan office. “We were courted by many other places,” Arena said, noting that New Jersey was a serious contender.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/04/how-jpmorgan-played-developer-at-270-park-ave/",
-      "section": "the_real_deal",
+      "headline": "BAI Capital Secures $108M Construction Loan to Bring Private Studios to FIU",
+      "summary": "BAI Capital received a construction loan term sheet of up to $108 million for Sweetwater Place, a planned 26-story tower…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/bai-capital-secures-108m-construction-loan-to-bring-private-studios-to-fiu/",
+      "section": "traded",
       "retail": false,
-      "published_at": "2026-12-04T22:26:22.000Z"
+      "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
       "headline": "Clive Davis’ NYC penthouse gets a $3.5M price cut — after less than a month for sale",
@@ -249,13 +231,13 @@
       "published_at": "2026-12-04T19:41:21.000Z"
     },
     {
-      "headline": "NYCHA’s roller coaster week",
-      "summary": "The largest public housing authority in the nation began the week with a milestone and ended it with an exit. On Wednesday, the Related Companies and Essence Development completed the first financial closing for the Fulton and Elliott-Chelsea Houses Permanent Affordability Commitment Together redevelopment. It’s the first phase of a larger project that will also convert nearby Elliott-Chelsea Houses into project-based Section 8 subsidized and mixed-income housing.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/05/nychas-roller-coaster-week/",
-      "section": "the_real_deal",
+      "headline": "JC Griffin Pairs Data Center With 50-Story Tower in $900 Million Bronzeville Plan",
+      "summary": "Griffin Venture Group's Metropolis Pointe project proposes a $900 million mixed-use development featuring a 50-story res…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/jc-griffin-pairs-data-center-with-50-story-tower-in-900-million-bronzeville-plan/",
+      "section": "traded",
       "retail": false,
-      "published_at": "2026-12-05T14:00:00.000Z"
+      "published_at": "2026-12-10T00:00:00.000Z"
     },
     {
       "headline": "My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?",
@@ -267,15 +249,6 @@
       "published_at": "2026-12-05T10:01:51.000Z"
     },
     {
-      "headline": "NYCHA head Bova-Hiatt to step down amid $78B capital backlog",
-      "summary": "NYCHA CEO Lisa Bova-Hiatt will step down from her role on Dec. 31, leaving the public housing authority as it faces a historic $78 billion capital backlog across an aging portfolio. Annika Lescott-Martinez, currently NYCHA’s chief financial officer, will take over as interim CEO “in order to continue the momentum after Lisa has stepped down,” board chair Jamie Rubin said in a statement on the appointment.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/04/nycha-ceo-bova-hiatt-to-step-down-at-years-end/",
-      "section": "the_real_deal",
-      "retail": false,
-      "published_at": "2026-12-04T19:15:00.000Z"
-    },
-    {
       "headline": "Khedouri Ezair pays $11.1M for mixed-use in Lenox Hill",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
@@ -283,6 +256,33 @@
       "section": "pincusco",
       "retail": false,
       "published_at": "2026-12-04T17:07:00.000Z"
+    },
+    {
+      "headline": "Blue Sky Builders files plans for 44 units in Fort Greene",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/blue-sky-builders-files-plans-for-44-units-in-fort-greene/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-04T13:09:00.000Z"
+    },
+    {
+      "headline": "Whalar Group affiliate pays $23.8M to Greenmont, Aperture for office in Greenpoint",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/neil-waller-of-whalar-group-pays-23-8m-to-greenmont-group-for-office-in-greenpoint/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-04T12:08:00.000Z"
+    },
+    {
+      "headline": "Five Iron Golf expanding to 32 Old Slip in Manhattan",
+      "summary": "There’s no slowing Five Iron Golf’s expansion.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/06/business/five-iron-golf-expanding-to-32-old-slip-in-manhattan/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-06T18:00:23.000Z"
     },
     {
       "headline": "How New York’s Rent Freeze Has Impacted Apartment Hunters",
@@ -312,6 +312,15 @@
       "published_at": "2026-11-25T21:52:00.000Z"
     },
     {
+      "headline": "The Logan Square Blue Line station renovation will start on",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/logan-square-blue-line-station-gets-first-makeover-since-1970/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "headline": "You’re About to Make Your Last Mortgage Payment. Now What?",
       "summary": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
       "source": "The New York Times",
@@ -328,15 +337,6 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "headline": "Charged Twice for a Rental Car? What One Couple Learned After a $1,000 Mix-Up.",
-      "summary": "A couple who spent their 25th anniversary in Las Vegas ended up with about $1,000 in extra charges on their debit card. Was Avis or their bank to blame?",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-03T10:02:50.000Z"
     },
     {
       "headline": "Silicon Valley Suburb Bows to California’s Housing Push",
