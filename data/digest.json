@@ -1,7 +1,7 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T23:43:26.732Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T05:33:09.851Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
@@ -11,7 +11,7 @@
     "pincusco": "$39.5M pre-foreclosure filed at Midtown East retail Witkoff has owned since 1996.\n\nAurora Capital signs $122.1M refi for retail in Midtown West.\n\nWalton Realty NY, Grun Group sign $23M construction loan with Valley for 99-unit project in Mt Hope.",
     "the_new_york_times": "My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?: If you can’t convince the building to switch to individual mailboxes, a post office box may be the next best solution.\n\nHow New York’s Rent Freeze Has Impacted Apartment Hunters: There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.\n\nA Manhattan Love Story in Search of an Apartment: A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.\n\nFunding Cuts Force Housing Watchdog to End 150 Fraud Investigations: Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.",
     "the_wall_street_journal": "Paris Hilton’s Next Act: Building Her Own Hotel Empire: She built a $4 billion retail giant, conquered reality TV and reshaped culture. Now the original “mega-influencer” is taking on the family business.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nThe New Side-Hustle for College Football Stars: Airbnb Host: Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.\n\nSilicon Valley Suburb Bows to California’s Housing Push: Facing millions in potential fines, a wealthy enclave learns what happens when NIMBY meets YIMBY—and Sacramento brings a hammer.",
-    "traded": "EMP Capital Lands $166 Million for Four-Tower Astoria Rental Complex: Slate Property Group has provided a $166 million construction loan for EMP Capital Group's development at 35-19 Steinway.\n\nMadison Realty Capital Raises Former Builder's Remedy Tower to 20 Stories in Downtown Santa Monica: Madison Realty Capital is advancing plans for a 20-story, 422-unit residential tower at 1435 5th Street, featuring 7,600.\n\nCRG and Shapack Partners Pivot Fulton Market Tower to 250-Key Hotel.\n\nFeldman Equities Lands $48 Million Refinancing for 97%-Occupied Fort Lauderdale Office Campus: Feldman Equities closed a $48 million refinancing from Citibank for the Pinnacle Corporate Park, a 259,704-square-foot o."
+    "traded": "EMP Capital Lands $166 Million for Four-Tower Astoria Rental Complex: Slate Property Group has provided a $166 million construction loan for EMP Capital Group's development at 35-19 Steinway.\n\nMadison Realty Capital Raises Former Builder's Remedy Tower to 20 Stories in Downtown Santa Monica: Madison Realty Capital is advancing plans for a 20-story, 422-unit residential tower at 1435 5th Street, featuring 7,600.\n\nGriffin Venture Group Plans $900 Million Bronzeville Data Center and 50-Story Tower.\n\nCRG and Shapack Partners Pivot Fulton Market Tower to 250-Key Hotel: CRG and Shapack Partners are planning a 17-story, 250-room hotel at 170 North Green Street, Chicago, designed by Lamar J."
   },
   "items": [
     {
@@ -285,19 +285,19 @@
       "published_at": "2027-01-10T00:00:00.000Z"
     },
     {
-      "headline": "CRG and Shapack Partners Pivot Fulton Market Tower to 250-Key Hotel",
+      "headline": "Griffin Venture Group Plans $900 Million Bronzeville Data Center and 50-Story Tower",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "Traded",
-      "url": "https://traded.co/blog/crg-and-shapack-partners-pivot-fulton-market-tower-to-250-key-hotel/",
+      "url": "https://traded.co/blog/griffin-venture-group-plans-900-million-bronzeville-data-center-and-50-story-tower/",
       "section": "traded",
       "retail": false,
       "published_at": "2026-12-07T00:00:00.000Z"
     },
     {
-      "headline": "Feldman Equities Lands $48 Million Refinancing for 97%-Occupied Fort Lauderdale Office Campus",
-      "summary": "Feldman Equities closed a $48 million refinancing from Citibank for the Pinnacle Corporate Park, a 259,704-square-foot o…",
+      "headline": "CRG and Shapack Partners Pivot Fulton Market Tower to 250-Key Hotel",
+      "summary": "CRG and Shapack Partners are planning a 17-story, 250-room hotel at 170 North Green Street, Chicago, designed by Lamar J…",
       "source": "Traded",
-      "url": "https://traded.co/blog/feldman-equities-lands-48-million-refinancing-for-97-occupied-fort-lauderdale-office-campus/",
+      "url": "https://traded.co/blog/crg-and-shapack-partners-pivot-fulton-market-tower-to-250-key-hotel/",
       "section": "traded",
       "retail": false,
       "published_at": "2026-12-07T00:00:00.000Z"
