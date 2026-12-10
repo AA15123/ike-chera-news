@@ -1,19 +1,28 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T05:33:09.851Z",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-10T00:44:45.249Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Burlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nKushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals: Two years and $500 million in investments later, developer and operator Kushner has seen a great deal of acceleration in leasing at the former Monmouth Mall in New Jersey. Monmouth Square in Eatontown, Kushner’s mixed-use redevelopment of the mall, has attracted a range of tenants that have leased 86 percent of the.\n\nMedical Practice Well by Messer to Open at 665 Columbus Avenue: Well by Messer , a medical practice founded by endocrinologist Dr. Caroline Messer , will open its third Manhattan location on the Upper West Side.",
-    "cre_daily": "NYC Retail Vacancy Holds at 11.3% as the Market Splits: An estimated 16,047 of New York City’s nearly 142,000 storefronts were vacant in September, and Q3 retail vacancy rose to 11.32%, above the 10.5% pre-pandemic level. Prime corridors are tight: CBRE puts Manhattan asking rent at $707 per square foot, up 5%, with SoHo down to two active listings, while Tribeca and the.\n\nNYC Malls Beat Other Retail Hubs on Black Friday Foot Traffic: New York City’s mall index rose 88.8% week over week on Black Friday, while major non-mall retail hubs slipped about 3.5% from the prior week. Year over year, the picture flipped: malls were down 2.1% on the day and non-mall hubs were up 2.9%, then non-mall hubs surged 13.9% Saturday and 29.8% Sunday.\n\nOrion Buys $8.44M Net-Lease Portfolio in FL, TN and TX: Miami-based Orion Real Estate Group acquired four single-tenant net-lease properties in Florida, Tennessee and Texas for $8,443,605, closing in two phases on Nov. 6 and Dec.\n\nICSC+CONTINUING EDUCATION MICHIGAN: A full-day education program for retail property professionals in Michigan, covering regional market developments, legal considerations and financing. Interactive roundtables and expert sessions Networking reception.",
-    "new_york_post": "Law firm Tarter Krinsky & Drgin moving to Fisher Brothers’ 605 Third Ave.: The firm signed for 76,000 square feet, 40% more than the space it will leave behind at 1350 Broadway.\n\nPricey mountain towns could see more affordable housing due to new federal rule: The Forest Service published a final rule that would ease rules to allow private developers to lease and redevelop some of its land.\n\nHot restaurant group Catch Hospitality opening new spot at 9 West 57 St.: Catch Hospitality, which operates Corner Store, The 86, Or'esh and Cafe Charmont, will open a new place in the former Brasserie 8 space in the concourse of Soloviev Group’s 9 West 57th St., Realty Check has learned.",
-    "pincusco": "$39.5M pre-foreclosure filed at Midtown East retail Witkoff has owned since 1996.\n\nAurora Capital signs $122.1M refi for retail in Midtown West.\n\nWalton Realty NY, Grun Group sign $23M construction loan with Valley for 99-unit project in Mt Hope.",
-    "the_new_york_times": "My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?: If you can’t convince the building to switch to individual mailboxes, a post office box may be the next best solution.\n\nHow New York’s Rent Freeze Has Impacted Apartment Hunters: There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.\n\nA Manhattan Love Story in Search of an Apartment: A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.\n\nFunding Cuts Force Housing Watchdog to End 150 Fraud Investigations: Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.",
-    "the_wall_street_journal": "Paris Hilton’s Next Act: Building Her Own Hotel Empire: She built a $4 billion retail giant, conquered reality TV and reshaped culture. Now the original “mega-influencer” is taking on the family business.\n\nJudge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition: The decision marks another victory for the New York City mayor against the real-estate industry.\n\nThe New Side-Hustle for College Football Stars: Airbnb Host: Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.\n\nSilicon Valley Suburb Bows to California’s Housing Push: Facing millions in potential fines, a wealthy enclave learns what happens when NIMBY meets YIMBY—and Sacramento brings a hammer.",
-    "traded": "EMP Capital Lands $166 Million for Four-Tower Astoria Rental Complex: Slate Property Group has provided a $166 million construction loan for EMP Capital Group's development at 35-19 Steinway.\n\nMadison Realty Capital Raises Former Builder's Remedy Tower to 20 Stories in Downtown Santa Monica: Madison Realty Capital is advancing plans for a 20-story, 422-unit residential tower at 1435 5th Street, featuring 7,600.\n\nGriffin Venture Group Plans $900 Million Bronzeville Data Center and 50-Story Tower.\n\nCRG and Shapack Partners Pivot Fulton Market Tower to 250-Key Hotel: CRG and Shapack Partners are planning a 17-story, 250-room hotel at 170 North Green Street, Chicago, designed by Lamar J."
+    "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nKushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals: Two years and $500 million in investments later, developer and operator Kushner has seen a great deal of acceleration in leasing at the former Monmouth Mall in New Jersey. Monmouth Square in Eatontown, Kushner’s mixed-use redevelopment of the mall, has attracted a range of tenants that have leased 86 percent of the.",
+    "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nInstitutional Money Targets 950M SF of Unanchored Strip: Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
+    "new_york_post": "Anthropic gobbles up even more NYC office space fresh off its blockbuster IPO: The newly public AI titan adds 40,000 square feet facing the tower it took over this summer.\n\nNYC tenant claims his landlord illegally boosted $410-per-month stabilized rent to $5,095.",
+    "pincusco": "CB Developers signs $68M refi with UBS for LES hotel, retail.\n\nGrace’s Marketplace signs $16.5M refi with Swift Pine for retail in Manhattan.\n\nBrookfield Properties signs $625M refi loan with Scotiabank for office in Battery Park City.",
+    "the_new_york_times": "Squeezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nHow a Designer Carved Out an Office in His L.A. Living Room: Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.\n\nMy Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?: If you can’t convince the building to switch to individual mailboxes, a post office box may be the next best solution.\n\nNovember Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates: Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
+    "the_wall_street_journal": "The New Side-Hustle for College Football Stars: Airbnb Host: Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.\n\nApartment Owners Grapple With ‘Negative Leverage’: Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
+    "traded": "Gevorg Shahbazyan Built Starlife Group Into a Development Powerhouse With Construction Under Its Own Roof."
   },
   "items": [
+    {
+      "headline": "International Retailers Spent 2026 Chasing the American Shopper",
+      "summary": "The U.S. — great place to live, terrible place to visit. At a time of declining international tourism in the U.S., that seems to be the tune global retail brands are singing. When Japanese casual pub brand Shin Jidai signed a 1,200-square-foot lease in November for its first U.S. restaurant at 26 St. Marks Place in Manhattan’s East Village, the deal signaled the latest sign of international retail brands embracing the American consumer.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/international-retailers-american-shopping/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-08T15:00:43.000Z"
+    },
     {
       "headline": "Burlington Stores Taking Over Former Kidstown Location in the Bronx",
       "summary": "Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown , according to tenant and landlord broker KSR NY . Burlington will take over four floors of the property. Asking rent for the property was $2.2 million per year, according to KSR.…",
@@ -33,6 +42,15 @@
       "published_at": "2026-12-07T18:46:01.000Z"
     },
     {
+      "headline": "New York Retail Conference",
+      "summary": "Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces. Retail transactions and leasing economics Tenant improvements, design and construction costs Consumer trends, neighborhood selection and tenant mix The post New York Retail Conference appeared first on CRE Daily .",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/events/new-york-retail-conference-2027/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-08T19:12:45.000Z"
+    },
+    {
       "headline": "Kushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals",
       "summary": "Two years and $500 million in investments later, developer and operator Kushner has seen a great deal of acceleration in leasing at the former Monmouth Mall in New Jersey. Monmouth Square in Eatontown, Kushner’s mixed-use redevelopment of the mall, has attracted a range of tenants that have leased 86 percent of the 1.02 million-square-foot campus. Among the retail newcomers is apparel brand Rag & Bone, which leased 1,876 square feet in November to make the company’s New Jersey debut.…",
       "source": "Commercial Observer",
@@ -42,6 +60,15 @@
       "published_at": "2026-12-07T20:15:43.000Z"
     },
     {
+      "headline": "The Case for New York Retail — Especially Today — Rests on Compounding Returns",
+      "summary": "In a period defined by global uncertainty, shifting fiscal policy, stock market volatility and persistent uncertainty around interest rates, investors are rediscovering an old truth: A steady compound annual growth rate beats a spectacular return that can’t be repeated. As investors navigate these volatile stock market conditions, they shouldn’t overlook one of the fundamental advantages of commercial real estate: contractual lease revenue.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/new-york-retail-compounding-return/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T15:00:41.000Z"
+    },
+    {
       "headline": "Medical Practice Well by Messer to Open at 665 Columbus Avenue",
       "summary": "Well by Messer , a medical practice founded by endocrinologist Dr. Caroline Messer , will open its third Manhattan location on the Upper West Side. The company inked a 2,300-square-foot lease at 665 Columbus Avenue on Manhattan’s Upper West Side, according to landlord broker Meridian Retail Leasing . The length of the lease was not disclosed. The initial asking rent was $150 per square foot.…",
       "source": "Commercial Observer",
@@ -49,15 +76,6 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-02T21:20:49.000Z"
-    },
-    {
-      "headline": "NYC Retail Vacancy Holds at 11.3% as the Market Splits",
-      "summary": "An estimated 16,047 of New York City’s nearly 142,000 storefronts were vacant in September, and Q3 retail vacancy rose to 11.32%, above the 10.5% pre-pandemic level. Prime corridors are tight: CBRE puts Manhattan asking rent at $707 per square foot, up 5%, with SoHo down to two active listings, while Tribeca and the Financial District sit near one-in-five vacant.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/nyc-retail-vacancy-holds-at-11-3-as-the-market-splits/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-11-30T14:54:01.000Z"
     },
     {
       "headline": "Sip & Guzzle Owner Inks 8K-SF Retail Lease in Greenwich Village for New Venture",
@@ -78,6 +96,15 @@
       "published_at": "2026-12-02T19:09:05.000Z"
     },
     {
+      "headline": "Institutional Money Targets 950M SF of Unanchored Strip",
+      "summary": "Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families. Investors like low capital costs and cheap re-leasing of small units, and owners say unanchored parcels in front of grocery centers can raise rents faster than anchored space.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/institutional-money-targets-950m-sf-of-unanchored-strip/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-08T16:59:39.000Z"
+    },
+    {
       "headline": "Viral Burrito Shop Son Del North Picks FiDi’s 21 Maiden Lane for Third Location",
       "summary": "Son Del North , New York City’s much-loved Northern Mexican burrito chain, is moving south. The fast-casual eatery known for its no-rice, no-beans burritos has selected 21 Maiden Lane in Manhattan’s Financial District for its third — and largest-ever — location. The 2,000-square-foot lease between Broadway and Nassau Street will include an approximately 1,500-square-foot ground-floor space and a 500-square-foot lower level, according to an announcement from tenant broker Lee & Associates NYC .…",
       "source": "Commercial Observer",
@@ -87,40 +114,112 @@
       "published_at": "2026-12-02T17:41:35.000Z"
     },
     {
-      "headline": "NYC Malls Beat Other Retail Hubs on Black Friday Foot Traffic",
-      "summary": "New York City’s mall index rose 88.8% week over week on Black Friday, while major non-mall retail hubs slipped about 3.5% from the prior week. Year over year, the picture flipped: malls were down 2.1% on the day and non-mall hubs were up 2.9%, then non-mall hubs surged 13.9% Saturday and 29.8% Sunday. The pattern held nationally, with malls up 149.7% week over week on Black Friday and shoppers shifting to non-mall destinations over the weekend despite a Thanksgiving Day storm.…",
+      "headline": "Knight Electric Renews 9K-SF Lease at 599 11th Avenue",
+      "summary": "An electric company is staying plugged in, and a furniture maker will remain seated. Electrical services company Knight Electric renewed its office lease across the entire seventh floor of 599 11th Avenue , Commercial Observer has learned. The renewal spans 8,654 square feet with a five-year term. Asking rent inside the eight-story building, located between West 44th and West 45th streets in Manhattan’s Hell’s Kitchen, is $45 per square foot.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/knight-electric-renews-lease-599-11th-avenue/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T22:02:54.000Z"
+    },
+    {
+      "headline": "Event Intelligence Platform Vendelux Takes 14K SF at ESRT’s 111 West 33rd Street",
+      "summary": "Event intelligence platform Vendelux is moving and expanding its New York City office footprint in Manhattan’s NoMad neighborhood. Vendelux has inked a 13,853-square-foot sublease deal at Empire State Realty Trust ’s 111 West 33rd Street , Commercial Observer has learned, where it will take over a 14th-floor space from financial technology company Savvy Wealth . The deal marks an easy relocation for Vendelux from its 8,000-square-foot office at 115 West 30th Street three blocks south.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/vendelux-lease-esrt-111-west-33rd-street/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T17:50:38.000Z"
+    },
+    {
+      "headline": "Anthropic Grabs 39K SF at 350 Hudson Street",
+      "summary": "After signing a deal last spring to lease the entire 465,630-square-foot 330 Hudson Street in Manhattan’s Hudson Square, Anthropic is gobbling up even more space in the tech-heavy neighborhood . The artificial intelligence company signed a new lease for 39,005 square feet at Hudson Square Properties ’ 350 Hudson Street , right across the street from its full-building space at 330 Hudson, according to an office report from CBRE .…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/anthropic-350-hudson-street/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T16:45:31.000Z"
+    },
+    {
+      "headline": "Coworking Firm Industrious Takes 25K SF at 260 Madison Avenue",
+      "summary": "Flexible workplace provider Industrious has inked a 25,362-square-foot lease at AmTrustRE ’s Midtown Manhattan office tower at 260 Madison Avenue , the property owner announced this week. Industrious plans to complete a full build-out of the space that will include individual private offices and larger, customizable suites with open work areas. The new workspace will also feature shared meeting rooms, lounge areas, and hospitality offerings such as snacks, coffee and breakfast options.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/industrious-260-madison-avenue/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T16:34:11.000Z"
+    },
+    {
+      "headline": "Series of 99-Unit Properties Planned for 55K-SF Industrial Site in Queens",
+      "summary": "A 55,079-square-foot industrial site in Jamaica, Queens, has been ground-leased to Joel Weiss of Heartfelt Townhouse Builders , Commercial Observer has learned. The property spans nine lots across a block-through site between 148th and 150th streets, the largest of which, by square footage and frontage, are 148-28 94th Avenue and 149-01 95th Avenue . The site, valued at roughly $50 million, hit the market this year with the promise of 660,948 buildable square feet, or roughly 990 potential housing units.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/jamaica-queens-ground-lease-148-28-94th-avenue/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T16:26:24.000Z"
+    },
+    {
+      "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
+      "summary": "Bluestone Lane , an Australian-inspired artisanal coffee shop and cafe chain, is coming to Manhattan’s Financial District. The coffee shop has inked a 12-year, 2,729-square-foot lease at 25 Water Street , also known as SoMA , landlord GFP Development announced Tuesday. 25 Water Street was formerly the office space for publications including the New York Daily News and National Enquirer , but has since been converted into a 1,320-unit luxury rental property.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/bluestone-lane-lease-25-water-street-soma/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-08T19:29:57.000Z"
+    },
+    {
+      "headline": "Anthropic gobbles up even more NYC office space fresh off its blockbuster IPO",
+      "summary": "The newly public AI titan adds 40,000 square feet facing the tower it took over this summer.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/08/real-estate/anthropic-leases-up-even-more-nyc-office-space/",
+      "section": "new_york_post",
+      "retail": true,
+      "published_at": "2026-12-08T18:40:27.000Z"
+    },
+    {
+      "headline": "American Film Institute Takes 28K SF at the Burbank Studios",
+      "summary": "The American Film Institute (AFI) is expanding its footprint in Los Angeles with a nearly 28,000-square-foot lease at one of Burbank’s historic production studios. The nonprofit film school signed a lease at the Burbank Studios , a 684,559-square-foot production campus at 3000 West Alameda Avenue , according to Newmark , which arranged the deal. The deal marks AFI’s first expansion beyond its existing campus, and brings additional office, production support and soundstage space for the program.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/american-film-institute-takes-28k-sf-at-the-burbank-studios/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-09T19:05:39.000Z"
+    },
+    {
+      "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
+      "summary": "Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%. Owners will likely need fresh equity to refinance, and some well-tenanted malls may trade below past valuations, though few expect mass closures.…",
       "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/nyc-malls-beat-other-retail-hubs-on-black-friday-foot-traffic/",
+      "url": "https://www.credaily.com/briefs/mall-cmbs-distress-spreads-to-90-plus-occupied-properties/",
       "section": "cre_daily",
       "retail": true,
-      "published_at": "2026-12-02T17:25:40.000Z"
+      "published_at": "2026-12-09T17:03:01.000Z"
     },
     {
-      "headline": "Sony Secures 580K-SF Renewal at SL Green’s 11 Madison Avenue",
-      "summary": "Sony is staying put at SL Green Realty ’s 11 Madison Avenue . The multinational conglomerate recently renewed its 580,000-square-foot lease at the Midtown South office tower, according to sources familiar with the deal. The transaction marks the fourth-largest lease signed so far in 2026, according to The Real Deal , which first reported on the renewal. A spokesperson for Sony did not respond to a request for comment, while a spokesperson for SL Green declined to comment on the deal.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/sony-lease-renewal-sl-green-11-madison-avenue/",
-      "section": "commercial_observer",
+      "headline": "CB Developers signs $68M refi with UBS for LES hotel, retail",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/cb-developers-signs-68m-refi-with-ubs-for-les-hotel-retail/",
+      "section": "pincusco",
       "retail": true,
-      "published_at": "2026-12-07T17:10:38.000Z"
+      "published_at": "2026-12-09T17:00:00.000Z"
     },
     {
-      "headline": "Philanthropic Organization Expands to 32K SF at Carnegie Hall Tower",
-      "summary": "Croton Office , an LLC tied to the Secunda Family Foundation , has more than tripled its office footprint at 152 West 57th Street in Midtown Manhattan, Commercial Observer has learned. Secunda Family Foundation is a philanthropic organization run by billionaire power couple Tom and Cynthia Secunda , who have an address in Croton-on-Hudson, N.Y. The tenant is growing in size to 32,000 square feet at the TF Cornerstone -owned building, which is known as Carnegie Hall Tower .…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/secunda-foundation-lease-expansion-carnegie-hall-tower/",
-      "section": "commercial_observer",
+      "headline": "Entertainment Experience Evolution 2027",
+      "summary": "Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/events/entertainment-experience-evolution-2027/",
+      "section": "cre_daily",
       "retail": true,
-      "published_at": "2026-12-07T19:35:21.000Z"
+      "published_at": "2026-12-09T16:44:53.000Z"
     },
     {
-      "headline": "National Pension Service of Korea Expands to 10K SF at RXR’s 590 Madison Avenue",
-      "summary": "South Korea’s National Pension Service of Korea has expanded its regional investment office’s Midtown Manhattan footprint to 9,564 square feet, Commercial Observer has learned. The tenant inked a 3,584-square-foot expansion deal at RXR ’s 590 Madison Avenue , according to RXR. The deal carries an 11-year term and spans an additional portion of the building’s fifth floor. National Pension Service of Korea operates as South Korea’s public pension fund and ranks among the world’s largest institutional investors.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/national-pension-service-of-korea-lease-expansion-rxr-590-madison-avenue/",
-      "section": "commercial_observer",
+      "headline": "ICSC+CANADIAN LAW",
+      "summary": "Canadian retail real estate legal professionals will gather in Toronto for professional development and networking. The program offers continuing education opportunities for lawyers in several provinces. The post ICSC+CANADIAN LAW appeared first on CRE Daily .",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/events/icsc-canadian-law-2027/",
+      "section": "cre_daily",
       "retail": true,
-      "published_at": "2026-12-07T19:22:00.000Z"
+      "published_at": "2026-12-08T19:12:49.000Z"
     },
     {
       "headline": "‘Unanchored Strip’ Is Retail’s Newest Institutional-Grade Investment Asset",
@@ -141,166 +240,67 @@
       "published_at": "2026-12-04T10:34:00.000Z"
     },
     {
-      "headline": "ICSC+CONTINUING EDUCATION MICHIGAN",
-      "summary": "A full-day education program for retail property professionals in Michigan, covering regional market developments, legal considerations and financing. Interactive roundtables and expert sessions Networking reception The post ICSC+CONTINUING EDUCATION MICHIGAN appeared first on CRE Daily .",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/events/icsc-continuing-education-michigan-2027/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-03T19:58:36.000Z"
-    },
-    {
-      "headline": "ICSC+OAC",
-      "summary": "ICSC members meet to discuss opportunities and challenges in open-air retail properties, connecting owners, retailers and advisors. Educational sessions and networking receptions Registration is sold out; a waitlist is available. The post ICSC+OAC appeared first on CRE Daily .",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/events/icsc-oac-2027/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-03T19:58:35.000Z"
-    },
-    {
-      "headline": "Paris Hilton’s Next Act: Building Her Own Hotel Empire",
-      "summary": "She built a $4 billion retail giant, conquered reality TV and reshaped culture. Now the original “mega-influencer” is taking on the family business.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
-      "retail": true,
-      "published_at": "2026-12-03T13:00:00.000Z"
-    },
-    {
-      "headline": "Five Iron Golf Inks 12K-SF Lease at 200 Hudson Street in Tribeca",
-      "summary": "Five Iron Golf is teeing up its Tribeca debut. The indoor golf and entertainment business has signed a 12,000-square-foot lease at Hudson Square Properties ’ 200 Hudson Street , according to the landlord. The 12-story building just off Canal Street in Manhattan’s Tribeca neighborhood will host the chain’s ninth New York City location.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/five-iron-golf-lease-200-hudson-street-tribeca/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-03T18:47:32.000Z"
-    },
-    {
-      "headline": "Brooklyn Storefront Vacancy Closes In on Manhattan at 12.68%",
-      "summary": "Brooklyn’s storefront vacancy rate rose to 12.68% in the third quarter, within half a percentage point of Manhattan’s 13.12%, according to the city comptroller’s data. The comptroller counted 16,047 vacant storefronts citywide in September, 10,391 of them last occupied by small businesses, with big boxes and slow approvals keeping many dark. Closings outpaced openings for a 12th straight quarter, with 2,551 closures against 2,275 openings, as five neighborhoods approached 20% vacancy.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/brooklyn-storefront-vacancy-closes-in-on-manhattan-at-12-68/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-02T17:24:32.000Z"
-    },
-    {
-      "headline": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
-      "summary": "The last mile is the hardest, and New York City’s retail sector is flagging near the finish line. Peter Braus, president and principal owner of Lee & Associates NYC, sees a retail market balancing two extremes. On one hand, it’s becoming increasingly hard to find the right space in the right area. One of Braus’s current clients, a “very strong” Italian brand seeking a New York City home in SoHo or along Madison Avenue, is in an especially competitive spot.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/11/new-york-city-retail-split-recovery-vacancies/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-11-27T13:00:07.000Z"
-    },
-    {
-      "headline": "$39.5M pre-foreclosure filed at Midtown East retail Witkoff has owned since 1996",
+      "headline": "NYC tenant claims his landlord illegally boosted $410-per-month stabilized rent to $5,095",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/39-5m-pre-foreclosure-filed-at-midtown-east-retail-witkoff-has-owned-since-1996/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-07T17:00:08.000Z"
-    },
-    {
-      "headline": "Yahoo Grabs 75K SF at ESRT’s Scholastic Building",
-      "summary": "Yahoo can now be outed as the tenant that signed a lease at Empire State Realty Trust ’s 130 Mercer Street , also known as 555-557 Broadway , Commercial Observer has learned. The web portal signed a deal for 74,516 square feet on the fourth and fifth floors of the Scholastic Building , which ESRT bought from the publishing house in December 2025 for $386 million. The Scholastic Building lease was announced in November by ESRT, but the landlord did not name the tenant, floors or brokers.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/yahoo-lease-esrt-scholastic-building/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-07T15:57:40.000Z"
-    },
-    {
-      "headline": "Law firm Tarter Krinsky & Drgin moving to Fisher Brothers’ 605 Third Ave.",
-      "summary": "The firm signed for 76,000 square feet, 40% more than the space it will leave behind at 1350 Broadway.",
       "source": "New York Post",
-      "url": "https://nypost.com/2026/12/06/business/law-firm-tarter-krinsky-drgin-moving-to-fisher-brothers-605-third-ave/",
+      "url": "https://nypost.com/2026/12/09/real-estate/nyc-tenant-says-landlord-turned-410-rent-stabilized-pad-into-a-5095-apartment/",
       "section": "new_york_post",
       "retail": true,
-      "published_at": "2026-12-06T16:54:00.000Z"
+      "published_at": "2026-12-09T18:41:32.000Z"
     },
     {
-      "headline": "Pricey mountain towns could see more affordable housing due to new federal rule",
-      "summary": "The Forest Service published a final rule that would ease rules to allow private developers to lease and redevelop some of its land.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/05/real-estate/pricey-mountain-towns-could-see-more-affordable-housing-due-to-new-federal-rule/",
-      "section": "new_york_post",
-      "retail": true,
-      "published_at": "2026-12-05T20:33:01.000Z"
-    },
-    {
-      "headline": "Aurora Capital signs $122.1M refi for retail in Midtown West",
+      "headline": "Grace’s Marketplace signs $16.5M refi with Swift Pine for retail in Manhattan",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/aurora-capital-signs-122-1m-refi-for-retail-in-midtown-west/",
+      "url": "https://www.pincusco.com/graces-marketplace-signs-16-5m-refi-with-swift-pine-for-retail-in-manhattan/",
       "section": "pincusco",
       "retail": true,
-      "published_at": "2026-12-04T17:21:00.000Z"
+      "published_at": "2026-12-09T16:52:00.000Z"
     },
     {
-      "headline": "Hot restaurant group Catch Hospitality opening new spot at 9 West 57 St.",
-      "summary": "Catch Hospitality, which operates Corner Store, The 86, Or'esh and Cafe Charmont, will open a new place in the former Brasserie 8 space in the concourse of Soloviev Group’s 9 West 57th St., Realty Check has learned.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/06/business/catch-hospitality-opening-new-spot-at-9-west-57-st/",
-      "section": "new_york_post",
-      "retail": true,
-      "published_at": "2026-12-06T23:08:39.000Z"
-    },
-    {
-      "headline": "EMP Capital Lands $166 Million for Four-Tower Astoria Rental Complex",
-      "summary": "Slate Property Group has provided a $166 million construction loan for EMP Capital Group's development at 35-19 Steinway…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/emp-capital-lands-166-million-for-four-tower-astoria-rental-complex/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "headline": "Walton Realty NY, Grun Group sign $23M construction loan with Valley for 99-unit project in Mt Hope",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/walton-realty-ny-grun-group-sign-16-8m-construction-loan-with-valley-for-99-unit-project-in-mt-hope/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-04T16:50:00.000Z"
-    },
-    {
-      "headline": "Winston Fisher On the ‘Relatively Simple’ Formula for Fisher Brothers’ Success",
-      "summary": "Winston Fisher is one of three executive partners at Fisher Brothers, a family-owned real estate investment and management company that has owned and developed some of the top office buildings in New York City since its founding in 1915. While his firm owns such notable office towers as 1345 Avenue of the Americas and 299 Park Avenue, Fisher has also overseen the firm’s expansion in Las Vegas, where Fisher Brothers developed Area15, an immersive entertainment district on 30 acres just off the Las Vegas Strip.…",
+      "headline": "As ICSC New York Kicks Off, AI Is Top of Mind in Retail",
+      "summary": "As ICSC New York prepares to kick off Wednesday, a variety of retail real estate experts shared their thoughts with Commercial Observer on how technology is changing the sector and what it means for the future of brick-and-mortar and online sales. Unsurprisingly, these experts zeroed in quickly and almost exclusively on artificial intelligence. There are, however, other factors making a positive impact.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/winston-fisher-brothers-office-retail-ai/",
+      "url": "https://commercialobserver.com/2026/12/retail-ai-icsc-2026/",
       "section": "commercial_observer",
-      "retail": false,
-      "published_at": "2026-12-07T11:00:52.000Z"
+      "retail": true,
+      "published_at": "2026-12-08T14:00:53.000Z"
     },
     {
-      "headline": "Madison Realty Capital Raises Former Builder's Remedy Tower to 20 Stories in Downtown Santa Monica",
-      "summary": "Madison Realty Capital is advancing plans for a 20-story, 422-unit residential tower at 1435 5th Street, featuring 7,600…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/madison-realty-capital-raises-former-builder-s-remedy-tower-to-20-stories-in-downtown-santa-monica/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2027-01-10T00:00:00.000Z"
+      "headline": "Squeezing Work and Life Into a South Street Seaport Storefront",
+      "summary": "Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/realestate/squeezing-work-and-life-into-a-south-street-seaport-storefront.html",
+      "section": "the_new_york_times",
+      "retail": true,
+      "published_at": "2026-12-08T10:03:33.000Z"
     },
     {
-      "headline": "Griffin Venture Group Plans $900 Million Bronzeville Data Center and 50-Story Tower",
+      "headline": "Brookfield Properties signs $625M refi loan with Scotiabank for office in Battery Park City",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/brookfield-properties-signs-625m-refi-loan-with-scotiabank-for-office-in-battery-park-city/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-09T16:54:00.000Z"
+    },
+    {
+      "headline": "How a Designer Carved Out an Office in His L.A. Living Room",
+      "summary": "Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/realestate/how-a-designer-carved-out-an-office-in-his-la-living-room.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-09T10:03:25.000Z"
+    },
+    {
+      "headline": "Gevorg Shahbazyan Built Starlife Group Into a Development Powerhouse With Construction Under Its Own Roof",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "Traded",
-      "url": "https://traded.co/blog/griffin-venture-group-plans-900-million-bronzeville-data-center-and-50-story-tower/",
+      "url": "https://traded.co/blog/gevorg-shahbazyan-built-starlife-group-into-a-development-powerhouse-with-construction-under-its-own-roof/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "headline": "CRG and Shapack Partners Pivot Fulton Market Tower to 250-Key Hotel",
-      "summary": "CRG and Shapack Partners are planning a 17-story, 250-room hotel at 170 North Green Street, Chicago, designed by Lamar J…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/crg-and-shapack-partners-pivot-fulton-market-tower-to-250-key-hotel/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-07T00:00:00.000Z"
+      "published_at": "2026-12-09T00:00:00.000Z"
     },
     {
       "headline": "My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?",
@@ -312,31 +312,13 @@
       "published_at": "2026-12-05T10:01:51.000Z"
     },
     {
-      "headline": "How New York’s Rent Freeze Has Impacted Apartment Hunters",
-      "summary": "There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.",
+      "headline": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+      "summary": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
       "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-04T10:02:49.000Z"
-    },
-    {
-      "headline": "A Manhattan Love Story in Search of an Apartment",
-      "summary": "A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/30/realestate/a-manhattan-love-story-in-search-of-an-apartment.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-11-30T10:01:52.000Z"
-    },
-    {
-      "headline": "Judge Upholds Mamdani’s NYC Rent Freeze, Foiling Landlord Opposition",
-      "summary": "The decision marks another victory for the New York City mayor against the real-estate industry.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/us-news/judge-upholds-mamdanis-nyc-rent-freeze-foiling-landlord-opposition-5d22231a?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
-      "retail": false,
-      "published_at": "2026-11-25T21:52:00.000Z"
+      "published_at": "2026-12-09T20:37:20.000Z"
     },
     {
       "headline": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
@@ -345,16 +327,7 @@
       "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
       "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-07T23:32:10.000Z"
-    },
-    {
-      "headline": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
-      "summary": "Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-07T20:50:17.000Z"
+      "published_at": "2026-12-07T23:32:11.000Z"
     },
     {
       "headline": "The New Side-Hustle for College Football Stars: Airbnb Host",
@@ -366,13 +339,13 @@
       "published_at": "2026-12-04T12:00:00.000Z"
     },
     {
-      "headline": "Silicon Valley Suburb Bows to California’s Housing Push",
-      "summary": "Facing millions in potential fines, a wealthy enclave learns what happens when NIMBY meets YIMBY—and Sacramento brings a hammer.",
+      "headline": "Apartment Owners Grapple With ‘Negative Leverage’",
+      "summary": "Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
       "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/us-news/silicon-valley-suburb-bows-to-californias-housing-push-d98e57fc?mod=LatestNewsRealEstate",
+      "url": "https://www.wsj.com/real-estate/apartment-owners-grapple-with-negative-leverage-c3ade1ec?mod=LatestNewsRealEstate",
       "section": "the_wall_street_journal",
       "retail": false,
-      "published_at": "2026-12-02T23:55:00.000Z"
+      "published_at": "2026-12-02T15:00:00.000Z"
     }
   ]
 }
