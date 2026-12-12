@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:22:59.490Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:20:14.696Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nKushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals: Two years and $500 million in investments later, developer and operator Kushner has seen a great deal of acceleration in leasing at the former Monmouth Mall in New Jersey. Monmouth Square in Eatontown, Kushner’s mixed-use redevelopment of the mall, has attracted a range of tenants that have leased 86 percent of the.",
+    "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.",
     "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nInstitutional Money Targets 950M SF of Unanchored Strip: Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
-    "new_york_post": "NYC tenant claims his landlord illegally boosted $410-per-month stabilized rent to $5,095.\n\nAI giants to invest $200M to ease San Francisco’s housing market after fueling massive rent spikes: Anthropic and OpenAI anchor a $240M fund to revive thousands of stalled units in a city where rents now outpace New York City's.\n\nMassive NY estate asks $49.5M — eyeing a record-breaking Westchester sale for the second time: The Gilded Age property in Bedford Corners boasts a 33,000-square-foot collector-car gallery, equestrian facilities and an annual tax bill approaching $800,000.",
-    "pincusco": "ACRES Capital signs ground lease valued at $45.6M with Cornell for hotel on Roosevelt Island.\n\nMagnum signs $22M refi with 360 Capital for two retail properties in Tribeca.\n\nHawkins Way Capital pays $31.5M to IGB Berhad for hotel in Grand Central.\n\nBruklyn Builders files 2 plans with 89 units each in Garment District.",
-    "the_new_york_times": "Squeezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nHow a Designer Carved Out an Office in His L.A. Living Room: Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.\n\nNovember Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates: Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
-    "the_wall_street_journal": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing: OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.\n\nThe New Side-Hustle for College Football Stars: Airbnb Host: Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.\n\nApartment Owners Grapple With ‘Negative Leverage’: Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
-    "traded": "Echelon and Third Lake Partners Land $144 Million Loan for Twin Towers at Former UPC Insurance HQ: Echelon and Third Lake Partners secured a $143.7 million construction loan from Bank OZK for a twin-tower development wi.\n\nSL Green Lands $500 Million to Turn Midtown East Office Tower Into 700 Apartments.\n\nTrademark Breaks Ground on 40-Acre Shivers Farm Development in Southlake, Texas: Trademark Property Company and Harrison Street Asset Management have begun construction on the 40-acre Shivers Farm mixe."
+    "new_york_post": "AI giants to invest $200M to ease San Francisco’s housing market after fueling massive rent spikes: Anthropic and OpenAI anchor a $240M fund to revive thousands of stalled units in a city where rents now outpace New York City's.",
+    "pincusco": "Schuman Properties pays $13.7M to Shafquat Chaudhary for office in Long Island City.\n\nBestreich, Sproviero, Flaherty pay $2.6M for mixed-use in Williamsburg.\n\nStylianos Aniftos files plans for 56 units in Astoria.",
+    "the_new_york_times": "Squeezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nHow a Designer Carved Out an Office in His L.A. Living Room: Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.\n\nIreland’s Rapid Economy Growth Exposes Affordable Housing Gap: U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+    "the_wall_street_journal": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing: OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.\n\nApartment Owners Grapple With ‘Negative Leverage’: Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
+    "traded": "Lyle Stern on Lincoln Road's Retail Revival and the Future of Miami Beach's Commercial District.\n\nMiami-Dade Opens Talks on a 50-Year Lease for MIA’s Second Private Jet Terminal: Miami-Dade is negotiating a 50-year lease with Royal Airport Concessions for a second private jet terminal at MIA, requi.\n\nBurnham-Ward and Intracorp Break Ground on Tustin's Former Enderle Center With 100 For-Sale Homes: Burnham-Ward Development and Intracorp have begun construction on Campo on 17th, a redevelopment of the Enderle Center i.\n\nNew Condominium Development Brings 58 Homes to Gramercy Park: 38 Gramercy Park East will feature 58 condominium residences in Gramercy Park, with sales launching in 2027, and each ho."
   },
   "items": [
     {
@@ -40,6 +40,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-07T18:46:01.000Z"
+    },
+    {
+      "headline": "Gap Renews 16K-SF Store at 5 Grand Central East",
+      "summary": "Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level. No asking rent was available for the new 10-year term, but the rent was $250 per square foot when Gap signed a deal there in 2017.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/gap-renews-lease-store-5-grand-central-east/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-11T21:39:29.000Z"
     },
     {
       "headline": "New York Retail Conference",
@@ -87,15 +96,6 @@
       "published_at": "2026-12-07T20:52:19.000Z"
     },
     {
-      "headline": "Reforming Pilates to Open New Locations in Tribeca, Upper East Side",
-      "summary": "Reforming Pilates is stretching its presence in New York City to two new spots in Manhattan. The fitness brand has inked a 1,600-square-foot lease at 239 East 60th Street in Lenox Hill on the Upper East Side, as well as a 1,550-square-foot lease at 129 Duane Street in Tribeca, Commercial Observer has learned. Reforming Pilates will occupy space on the second floor of 239 East 60th Street, a five-story, prewar mixed-use building, while it will occupy the ground floor and lower level of the Tribeca location.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/reforming-pilates-leases-tribeca-upper-east-side/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-02T19:09:05.000Z"
-    },
-    {
       "headline": "Institutional Money Targets 950M SF of Unanchored Strip",
       "summary": "Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families. Investors like low capital costs and cheap re-leasing of small units, and owners say unanchored parcels in front of grocery centers can raise rents faster than anchored space.…",
       "source": "CRE Daily",
@@ -114,6 +114,24 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
+      "headline": "Business Platform Hatz AI Inks 13K SF at 16 Madison Square West",
+      "summary": "New York-based Hatz AI , an artificial intelligence platform designed for businesses, has secured a 12,530-square-foot office space in Manhattan’s Flatiron District for its expanding company. Hatz AI’s lease at 1115 Broadway , also known as 16 Madison Square West , was signed in November, the same month it announced a $24 million Series A funding round and the expansion of its workforce from 14 to nearly 60 employees.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/hatz-ai-lease-16-madison-square-west/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-11T20:23:20.000Z"
+    },
+    {
+      "headline": "Media Firm Life Space Digital Takes 11K SF at RXR’s 75 Rockefeller Plaza",
+      "summary": "RXR has signed a pair of leases that bring its Midtown Manhattan office property at 75 Rockefeller Plaza to 93 percent leased, Commercial Observer has learned. In the largest of the two deals, Life Space Digital , a digital out-of-home media and advertising firm, has inked a 10-year, 10,926-square-foot lease at 75 Rockefeller Plaza. Meanwhile, global multi-asset investment firm Rokos Capital Management signed a 7,403-square-foot deal at the building.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/life-space-digital-lease-rxr-75-rockefeller-plaza/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-11T16:35:11.000Z"
+    },
+    {
       "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
       "summary": "Bluestone Lane , an Australian-inspired artisanal coffee shop and cafe chain, is coming to Manhattan’s Financial District. The coffee shop has inked a 12-year, 2,729-square-foot lease at 25 Water Street , also known as SoMA , landlord GFP Development announced Tuesday. 25 Water Street was formerly the office space for publications including the New York Daily News and National Enquirer , but has since been converted into a 1,320-unit luxury rental property.…",
       "source": "Commercial Observer",
@@ -121,24 +139,6 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-08T19:29:57.000Z"
-    },
-    {
-      "headline": "ACRES Capital signs ground lease valued at $45.6M with Cornell for hotel on Roosevelt Island",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/acres-capital-signs-ground-lease-valued-at-45-6m-with-cornell-for-hotel-on-roosevelt-island/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-10T17:22:00.000Z"
-    },
-    {
-      "headline": "Analytics Firm MarketCast Takes 5K SF at Olmstead’s 381 Park Avenue South",
-      "summary": "MarketCast , a market research and analytics firm, has inked a five-year, 5,400-square-foot lease at Olmstead Properties and Vertex Properties ’ Flatiron District office at 381 Park Avenue South , the building owners announced Thursday. MarketCast’s deal is one of five new leases signed at 381 Park Avenue South, with these new tenants taking a total of 18,983 square feet of space throughout the property. MarketCash will occupy space on the building’s 10th floor. No broker was disclosed for the tenant.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/marketcast-olmsteads-381-park-avenue-south/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-10T17:19:23.000Z"
     },
     {
       "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
@@ -186,15 +186,6 @@
       "published_at": "2026-12-04T10:34:00.000Z"
     },
     {
-      "headline": "NYC tenant claims his landlord illegally boosted $410-per-month stabilized rent to $5,095",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/09/real-estate/nyc-tenant-says-landlord-turned-410-rent-stabilized-pad-into-a-5095-apartment/",
-      "section": "new_york_post",
-      "retail": true,
-      "published_at": "2026-12-09T18:41:32.000Z"
-    },
-    {
       "headline": "As ICSC New York Kicks Off, AI Is Top of Mind in Retail",
       "summary": "As ICSC New York prepares to kick off Wednesday, a variety of retail real estate experts shared their thoughts with Commercial Observer on how technology is changing the sector and what it means for the future of brick-and-mortar and online sales. Unsurprisingly, these experts zeroed in quickly and almost exclusively on artificial intelligence. There are, however, other factors making a positive impact.…",
       "source": "Commercial Observer",
@@ -204,22 +195,31 @@
       "published_at": "2026-12-08T14:00:53.000Z"
     },
     {
-      "headline": "Magnum signs $22M refi with 360 Capital for two retail properties in Tribeca",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/magnum-signs-22m-refi-loan-with-360-capital-for-two-retail-properties-in-tribeca/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-10T15:32:00.000Z"
-    },
-    {
-      "headline": "A Lease Navidad",
-      "summary": "She was due at the end of December. “Christmas, actually,” she said. A boy. Her name wasn’t Mary, and, by the looks of her husband, this was definitely not an immaculate conception. But her lease was ending Dec. 31 and there were no two-bedrooms available in their building. Sorry, Mary, no room at the inn. Besides, she said, “Maybe it’s time to buy our first home.” Which gave us exactly six weeks to find a place and close — before Christmas. There were no silent nights.…",
+      "headline": "Software Firm Kaizen Laboratories Leases 17K SF at 44 West 18th Street",
+      "summary": "Kaizen Laboratories , a software company that builds artificial intelligence-native applications and platforms for government agencies, has signed a 16,625-square-foot lease at 44 West 18th Street , building manager Adams & Company announced Friday. Kaizen, which was founded in 2022, currently lists 50 West 17th Street as its headquarters on LinkedIn . It is unclear if this is a relocation or an expansion for the firm.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/new-york-city-lease-apartment-rent/",
+      "url": "https://commercialobserver.com/2026/12/kaizen-laboratories-lease-44-west-18th-street/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-10T12:00:34.000Z"
+      "published_at": "2026-12-11T17:54:36.000Z"
+    },
+    {
+      "headline": "Lyle Stern on Lincoln Road's Retail Revival and the Future of Miami Beach's Commercial District",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/lyle-stern-on-lincoln-road-s-retail-revival-and-the-future-of-miami-beach-s-commercial-district/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "headline": "Miami-Dade Opens Talks on a 50-Year Lease for MIA’s Second Private Jet Terminal",
+      "summary": "Miami-Dade is negotiating a 50-year lease with Royal Airport Concessions for a second private jet terminal at MIA, requi…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/miami-dade-opens-talks-on-a-50-year-lease-for-mia-s-second-private-jet-terminal/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-12-11T00:00:00.000Z"
     },
     {
       "headline": "Squeezing Work and Life Into a South Street Seaport Storefront",
@@ -231,13 +231,13 @@
       "published_at": "2026-12-08T10:03:33.000Z"
     },
     {
-      "headline": "Echelon and Third Lake Partners Land $144 Million Loan for Twin Towers at Former UPC Insurance HQ",
-      "summary": "Echelon and Third Lake Partners secured a $143.7 million construction loan from Bank OZK for a twin-tower development wi…",
+      "headline": "Burnham-Ward and Intracorp Break Ground on Tustin's Former Enderle Center With 100 For-Sale Homes",
+      "summary": "Burnham-Ward Development and Intracorp have begun construction on Campo on 17th, a redevelopment of the Enderle Center i…",
       "source": "Traded",
-      "url": "https://traded.co/blog/echelon-and-third-lake-partners-land-144-million-loan-for-twin-towers-at-former-upc-insurance-hq/",
+      "url": "https://traded.co/blog/burnham-ward-and-intracorp-break-ground-on-tustin-s-former-enderle-center-with-100-for-sale-homes/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-10T00:00:00.000Z"
+      "published_at": "2026-12-11T00:00:00.000Z"
     },
     {
       "headline": "A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.",
@@ -258,31 +258,40 @@
       "published_at": "2026-12-10T17:50:45.000Z"
     },
     {
-      "headline": "Massive NY estate asks $49.5M — eyeing a record-breaking Westchester sale for the second time",
-      "summary": "The Gilded Age property in Bedford Corners boasts a 33,000-square-foot collector-car gallery, equestrian facilities and an annual tax bill approaching $800,000.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/10/real-estate/historic-westchester-estate-with-66-car-garage-lists-for-49-5m/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-10T20:10:06.000Z"
-    },
-    {
-      "headline": "Hawkins Way Capital pays $31.5M to IGB Berhad for hotel in Grand Central",
+      "headline": "Schuman Properties pays $13.7M to Shafquat Chaudhary for office in Long Island City",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/hawkins-way-capital-pays-31-5m-to-igb-berhad-for-hotel-in-grand-central/",
+      "url": "https://www.pincusco.com/schuman-properties-pays-13-7m-to-shafquat-chaudhary-for-office-in-long-island-city/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-10T17:25:00.000Z"
+      "published_at": "2026-12-11T17:03:00.000Z"
     },
     {
-      "headline": "Bruklyn Builders files 2 plans with 89 units each in Garment District",
+      "headline": "Bestreich, Sproviero, Flaherty pay $2.6M for mixed-use in Williamsburg",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/bruklyn-builders-files-2-plans-for-89-units-each-in-garment-district/",
+      "url": "https://www.pincusco.com/bestreich-sproviero-flaherty-pay-2-6m-for-mixed-use-in-williamsburg/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-10T17:07:00.000Z"
+      "published_at": "2026-12-11T16:23:00.000Z"
+    },
+    {
+      "headline": "Stylianos Aniftos files plans for 56 units in Astoria",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/stylianos-aniftos-files-plans-for-56-units-in-astoria/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-11T16:08:00.000Z"
+    },
+    {
+      "headline": "New Condominium Development Brings 58 Homes to Gramercy Park",
+      "summary": "38 Gramercy Park East will feature 58 condominium residences in Gramercy Park, with sales launching in 2027, and each ho…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/new-condominium-development-brings-58-homes-to-gramercy-park/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-11T00:00:00.000Z"
     },
     {
       "headline": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
@@ -294,24 +303,6 @@
       "published_at": "2026-12-10T15:28:00.000Z"
     },
     {
-      "headline": "SL Green Lands $500 Million to Turn Midtown East Office Tower Into 700 Apartments",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "Traded",
-      "url": "https://traded.co/blog/sl-green-lands-500-million-to-turn-midtown-east-office-tower-into-700-apartments/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "headline": "Trademark Breaks Ground on 40-Acre Shivers Farm Development in Southlake, Texas",
-      "summary": "Trademark Property Company and Harrison Street Asset Management have begun construction on the 40-acre Shivers Farm mixe…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/trademark-breaks-ground-on-40-acre-shivers-farm-development-in-southlake-texas/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-10T00:00:00.000Z"
-    },
-    {
       "headline": "How a Designer Carved Out an Office in His L.A. Living Room",
       "summary": "Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.",
       "source": "The New York Times",
@@ -319,6 +310,24 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-09T10:03:25.000Z"
+    },
+    {
+      "headline": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+      "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-11T15:53:44.000Z"
+    },
+    {
+      "headline": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
+      "summary": "The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-11T10:30:00.000Z"
     },
     {
       "headline": "Waves Are Crashing Into California’s Most Coveted Coastal Real Estate",
@@ -337,15 +346,6 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-09T20:37:20.000Z"
-    },
-    {
-      "headline": "The New Side-Hustle for College Football Stars: Airbnb Host",
-      "summary": "Fans traveling to watch the Texas Tech Red Raiders are now finding weekend accommodation—in houses owned by the players.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/sports/football/texas-tech-real-estate-airbnb-host-8c5a36f4?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
-      "retail": false,
-      "published_at": "2026-12-04T12:00:00.000Z"
     },
     {
       "headline": "Apartment Owners Grapple With ‘Negative Leverage’",
