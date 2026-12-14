@@ -1,14 +1,14 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T05:01:20.223Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:25:17.205Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.",
     "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nInstitutional Money Targets 950M SF of Unanchored Strip: Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
-    "new_york_post": "AI giants to invest $200M to ease San Francisco’s housing market after fueling massive rent spikes: Anthropic and OpenAI anchor a $240M fund to revive thousands of stalled units in a city where rents now outpace New York City's.",
-    "pincusco": "Herman Jacob signs $19.5M construction loan for 79-unit project in Jamaica.\n\nOCS Development Group files plans for 2 projects with 99 units each in St. George.",
+    "new_york_post": "Heath and wellness leases reviving sluggish NYC retail leasing: In a market where 13.2% of Manhattan storefronts stand empty, according to a recent survey by city Comptroller Mark Levine, a new CBRE report found that tenants “centered on appearance and wellness” now comprise one of the most active retail tenant categories.",
+    "pincusco": "Herman Jacob signs $19.5M construction loan for 79-unit project in Jamaica.",
     "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nSqueezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nIreland’s Rapid Economy Growth Exposes Affordable Housing Gap: U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
     "the_wall_street_journal": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing: OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.\n\nApartment Owners Grapple With ‘Negative Leverage’: Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
     "traded": "Lyle Stern on Lincoln Road's Retail Revival and the Future of Miami Beach's Commercial District.\n\nMiami-Dade Opens Talks on a 50-Year Lease for MIA’s Second Private Jet Terminal: Miami-Dade is negotiating a 50-year lease with Royal Airport Concessions for a second private jet terminal at MIA, requi.\n\nBurnham-Ward and Intracorp Break Ground on Tustin's Former Enderle Center With 100 For-Sale Homes: Burnham-Ward Development and Intracorp have begun construction on Campo on 17th, a redevelopment of the Enderle Center i.\n\nNew Condominium Development Brings 58 Homes to Gramercy Park: 38 Gramercy Park East will feature 58 condominium residences in Gramercy Park, with sales launching in 2027, and each ho."
@@ -67,6 +67,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-07T20:15:43.000Z"
+    },
+    {
+      "headline": "Heath and wellness leases reviving sluggish NYC retail leasing",
+      "summary": "In a market where 13.2% of Manhattan storefronts stand empty, according to a recent survey by city Comptroller Mark Levine, a new CBRE report found that tenants “centered on appearance and wellness” now comprise one of the most active retail tenant categories.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/13/business/heath-and-wellness-leases-reviving-sluggish-nyc-retail-leasing/",
+      "section": "new_york_post",
+      "retail": true,
+      "published_at": "2026-12-13T21:08:57.000Z"
     },
     {
       "headline": "The Case for New York Retail — Especially Today — Rests on Compounding Returns",
@@ -186,6 +195,15 @@
       "published_at": "2026-12-04T10:34:00.000Z"
     },
     {
+      "headline": "NYC Retail’s Recovery Isn’t Just on Madison Ave. It Is in Mom-and-Pop Shops As Well",
+      "summary": "Ask anyone in commercial real estate about the NYC retail market in 2026 and the conversation turns to Madison Avenue. Cushman & Wakefield measured upper Madison availability at 2.2 percent in the second quarter, the tightest in Manhattan, and JLL put availability across Manhattan’s prime corridors at 11.4 percent in the third quarter, the lowest since it began tracking in 2017. Rents have followed.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/nyc-retails-recovery-isnt-just-on-madison-ave-it-is-in-mom-and-pop-shops-as-well/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-14T05:00:45.000Z"
+    },
+    {
       "headline": "As ICSC New York Kicks Off, AI Is Top of Mind in Retail",
       "summary": "As ICSC New York prepares to kick off Wednesday, a variety of retail real estate experts shared their thoughts with Commercial Observer on how technology is changing the sector and what it means for the future of brick-and-mortar and online sales. Unsurprisingly, these experts zeroed in quickly and almost exclusively on artificial intelligence. There are, however, other factors making a positive impact.…",
       "source": "Commercial Observer",
@@ -267,24 +285,6 @@
       "published_at": "2026-12-10T21:16:58.000Z"
     },
     {
-      "headline": "AI giants to invest $200M to ease San Francisco’s housing market after fueling massive rent spikes",
-      "summary": "Anthropic and OpenAI anchor a $240M fund to revive thousands of stalled units in a city where rents now outpace New York City's.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/10/real-estate/ai-giants-to-invest-200m-to-ease-san-frans-housing-market/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-10T17:50:45.000Z"
-    },
-    {
-      "headline": "OCS Development Group files plans for 2 projects with 99 units each in St. George",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/ocs-development-group-files-plans-for-2-projects-with-99-units-each-in-st-george/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-12T14:57:00.000Z"
-    },
-    {
       "headline": "New Condominium Development Brings 58 Homes to Gramercy Park",
       "summary": "38 Gramercy Park East will feature 58 condominium residences in Gramercy Park, with sales launching in 2027, and each ho…",
       "source": "Traded",
@@ -309,7 +309,7 @@
       "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
       "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-11T15:53:44.000Z"
+      "published_at": "2026-12-13T08:20:04.000Z"
     },
     {
       "headline": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
