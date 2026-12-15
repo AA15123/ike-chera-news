@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T05:25:17.205Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T07:30:24.350Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.",
-    "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nInstitutional Money Targets 950M SF of Unanchored Strip: Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
+    "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nInstitutional Money Targets 950M SF of Unanchored Strip: Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.",
     "new_york_post": "Heath and wellness leases reviving sluggish NYC retail leasing: In a market where 13.2% of Manhattan storefronts stand empty, according to a recent survey by city Comptroller Mark Levine, a new CBRE report found that tenants “centered on appearance and wellness” now comprise one of the most active retail tenant categories.",
-    "pincusco": "Herman Jacob signs $19.5M construction loan for 79-unit project in Jamaica.",
+    "pincusco": "Omnia Properties pays $7.3M to long-time owners for mixed-use retail in Flatiron District.\n\nEduart Shllaku pays $9.25M to Lemle & Wolff for 165 units in Bronx.",
     "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nSqueezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nIreland’s Rapid Economy Growth Exposes Affordable Housing Gap: U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
     "the_wall_street_journal": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing: OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.\n\nApartment Owners Grapple With ‘Negative Leverage’: Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
-    "traded": "Lyle Stern on Lincoln Road's Retail Revival and the Future of Miami Beach's Commercial District.\n\nMiami-Dade Opens Talks on a 50-Year Lease for MIA’s Second Private Jet Terminal: Miami-Dade is negotiating a 50-year lease with Royal Airport Concessions for a second private jet terminal at MIA, requi.\n\nBurnham-Ward and Intracorp Break Ground on Tustin's Former Enderle Center With 100 For-Sale Homes: Burnham-Ward Development and Intracorp have begun construction on Campo on 17th, a redevelopment of the Enderle Center i.\n\nNew Condominium Development Brings 58 Homes to Gramercy Park: 38 Gramercy Park East will feature 58 condominium residences in Gramercy Park, with sales launching in 2027, and each ho."
+    "traded": "Façade Installation Advances on 54-Story RIU Hotel Tower in Midtown Manhattan: The 633-foot-tall RIU hotel tower at 1710 Broadway will feature 673 hotel rooms, two 300-seat restaurants, and a lounge.\n\nConstruction Begins on 236-Unit Affordable Housing and Recreation Center in Astoria, Queens: Construction has begun on the 14-story ICL-Variety Residences at Astoria, which will offer 236 affordable apartments and.\n\nConstruction Begins on Blue Highways Freight Facility at Downtown Skyport in Manhattan: Construction of a maritime microfreight facility at Downtown Skyport, located at 6 East River Piers, includes a 125-foot.\n\n356 Fulton Street Development Advances With Excavation Underway for 53-Story Brooklyn Tower: The 356 Fulton Street development in Downtown Brooklyn will feature a 624-foot-tall, 53-story tower with 443 residential."
   },
   "items": [
     {
@@ -51,6 +51,24 @@
       "published_at": "2026-12-11T21:39:29.000Z"
     },
     {
+      "headline": "City University of New York Pays $35M for 25K-SF Arts Center Space in Inwood",
+      "summary": "City University of New York (CUNY) has put $35 million down on the Dominican Center for Arts and Culture in Upper Manhattan’s Inwood neighborhood. The acquisition of two retail condominium units at 375 West 207th Street closed in late November, according to city records . The units are part of the newly constructed North Cove , a 30-story residential building developed by Maddd Equities and Joy Construction . The forthcoming cultural center, led by CUNY’s Dominican Studies Institute, is slated to open in May 2027.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/city-university-of-new-york-buys-375-west-207th-street-space/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-14T19:19:11.000Z"
+    },
+    {
+      "headline": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
+      "summary": "Spear Physical Therapy has signed a 10-year, 3,000-square-foot lease for what will be its second Long Island City, Queens, location, Commercial Observer has learned. The physical therapy service, which has another location near Long Island City’s Court Square, was one of two leases for the entire retail component of the newly developed 49-18 Vernon Boulevard , a mixed-use property with 19 apartments, according to landlord broker Igloo .…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/spear-physical-therapy-lease-49-18-vernon-boulevard/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-14T20:18:15.000Z"
+    },
+    {
       "headline": "New York Retail Conference",
       "summary": "Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces. Retail transactions and leasing economics Tenant improvements, design and construction costs Consumer trends, neighborhood selection and tenant mix The post New York Retail Conference appeared first on CRE Daily .",
       "source": "CRE Daily",
@@ -87,15 +105,6 @@
       "published_at": "2026-12-09T15:00:41.000Z"
     },
     {
-      "headline": "Medical Practice Well by Messer to Open at 665 Columbus Avenue",
-      "summary": "Well by Messer , a medical practice founded by endocrinologist Dr. Caroline Messer , will open its third Manhattan location on the Upper West Side. The company inked a 2,300-square-foot lease at 665 Columbus Avenue on Manhattan’s Upper West Side, according to landlord broker Meridian Retail Leasing . The length of the lease was not disclosed. The initial asking rent was $150 per square foot.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/well-by-messer-lease-665-columbus-avenue/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-02T21:20:49.000Z"
-    },
-    {
       "headline": "Sip & Guzzle Owner Inks 8K-SF Retail Lease in Greenwich Village for New Venture",
       "summary": "The owner of an acclaimed Greenwich Village cocktail bar has secured the lease for his next big idea. Justin Weitz , one of the founders of Sip & Guzzle , inked an 8,222-square-foot deal at 103-105 MacDougal Street on behalf of his newest venture, Lilac Hospitality , Commercial Observer has learned. The upcoming Greenwich Village eatery, situated close to Washington Square Park , will feature a full-service dining concept alongside a cocktail bar.…",
       "source": "Commercial Observer",
@@ -103,6 +112,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-07T20:52:19.000Z"
+    },
+    {
+      "headline": "Food Sales Fuel a Convenience Store Acquisition Spree",
+      "summary": "Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits. Net lease investors are paying premiums for food-forward c-stores, which hedge against falling fuel transactions and offer better returns than grocery.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/food-sales-fuel-a-convenience-store-acquisition-spree/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-14T17:29:12.000Z"
     },
     {
       "headline": "Institutional Money Targets 950M SF of Unanchored Strip",
@@ -123,22 +141,13 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
-      "headline": "Business Platform Hatz AI Inks 13K SF at 16 Madison Square West",
-      "summary": "New York-based Hatz AI , an artificial intelligence platform designed for businesses, has secured a 12,530-square-foot office space in Manhattan’s Flatiron District for its expanding company. Hatz AI’s lease at 1115 Broadway , also known as 16 Madison Square West , was signed in November, the same month it announced a $24 million Series A funding round and the expansion of its workforce from 14 to nearly 60 employees.…",
+      "headline": "Insurance Firm Amwins Takes 46K SF at One Liberty Plaza",
+      "summary": "Specialty insurance company Amwins has inked a 10-year, 45,560-square-foot lease at BGRE ’s Lower Manhattan office property One Liberty Plaza , Commercial Observer has learned. Amwins is headquartered in Charlotte, N.C., according to its Linkedin page, and has a current New York City office at 88 Pine Street , also in Lower Manhattan. It is unclear if this deal represents a relocation or an additional office for the business.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/hatz-ai-lease-16-madison-square-west/",
+      "url": "https://commercialobserver.com/2026/12/amwins-lease-one-liberty-plaza/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-11T20:23:20.000Z"
-    },
-    {
-      "headline": "Media Firm Life Space Digital Takes 11K SF at RXR’s 75 Rockefeller Plaza",
-      "summary": "RXR has signed a pair of leases that bring its Midtown Manhattan office property at 75 Rockefeller Plaza to 93 percent leased, Commercial Observer has learned. In the largest of the two deals, Life Space Digital , a digital out-of-home media and advertising firm, has inked a 10-year, 10,926-square-foot lease at 75 Rockefeller Plaza. Meanwhile, global multi-asset investment firm Rokos Capital Management signed a 7,403-square-foot deal at the building.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/life-space-digital-lease-rxr-75-rockefeller-plaza/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-11T16:35:11.000Z"
+      "published_at": "2026-12-14T16:54:02.000Z"
     },
     {
       "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
@@ -148,6 +157,24 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-08T19:29:57.000Z"
+    },
+    {
+      "headline": "Construction Firm Urban Atelier Group Grows to 38K SF at Rudin’s 41 Madison Avenue",
+      "summary": "Urban Atelier Group (UAG) , a construction firm that specializes in purpose-driven developments, has expanded its footprint at Rudin ’s 41 Madison Avenue , Commercial Observer has learned. Urban Atelier added the entire 12,451-square-foot 14th floor to its presence in the building, with the company now taking up 37,719 square feet across the property, the building owner told CO.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/urban-atelier-lease-rudin-41-madison-avenue/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-14T21:13:48.000Z"
+    },
+    {
+      "headline": "Omnia Properties pays $7.3M to long-time owners for mixed-use retail in Flatiron District",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/omnia-properties-pays-7-3m-to-long-time-owners-for-mixed-use-retail-in-flatiron-district/",
+      "section": "pincusco",
+      "retail": true,
+      "published_at": "2026-12-14T13:50:00.000Z"
     },
     {
       "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
@@ -186,13 +213,13 @@
       "published_at": "2026-12-07T12:17:18.000Z"
     },
     {
-      "headline": "Orion Buys $8.44M Net-Lease Portfolio in FL, TN and TX",
-      "summary": "Miami-based Orion Real Estate Group acquired four single-tenant net-lease properties in Florida, Tennessee and Texas for $8,443,605, closing in two phases on Nov. 6 and Dec. 2. The 19,009 SF portfolio is fully leased to Take 5 Oil Change, Krystal, Taco Bell and NR Automotive, with built-in rent increases and three leases running through 2044 or 2045. Tenant structure matters for pricing: the Take 5 lease carries a Driven Brands affiliate guarantee, while the Taco Bell is run by a franchisee.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/orion-buys-8-44m-net-lease-portfolio-in-fl-tn-and-tx/",
-      "section": "cre_daily",
+      "headline": "Shining Smiles Daycare Takes 9K SF in Far Rockaway, Queens",
+      "summary": "Parents in Far Rockaway, Queens, are about to get another childcare option for their little ones. Shining Smiles Daycare has inked an 8,952-square-foot lease at 1047 Beach 21st Street , Commercial Observer has learned. This will be a new location for Shining Smiles, which lists another daycare center at 882 Fulton Street in Brooklyn on its website.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/shining-smiles-daycare-queens-lease/",
+      "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-04T10:34:00.000Z"
+      "published_at": "2026-12-14T19:52:14.000Z"
     },
     {
       "headline": "NYC Retail’s Recovery Isn’t Just on Madison Ave. It Is in Mom-and-Pop Shops As Well",
@@ -204,15 +231,6 @@
       "published_at": "2026-12-14T05:00:45.000Z"
     },
     {
-      "headline": "As ICSC New York Kicks Off, AI Is Top of Mind in Retail",
-      "summary": "As ICSC New York prepares to kick off Wednesday, a variety of retail real estate experts shared their thoughts with Commercial Observer on how technology is changing the sector and what it means for the future of brick-and-mortar and online sales. Unsurprisingly, these experts zeroed in quickly and almost exclusively on artificial intelligence. There are, however, other factors making a positive impact.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/retail-ai-icsc-2026/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-08T14:00:53.000Z"
-    },
-    {
       "headline": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
       "summary": "A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.",
       "source": "The New York Times",
@@ -220,33 +238,6 @@
       "section": "the_new_york_times",
       "retail": true,
       "published_at": "2026-12-12T10:01:13.000Z"
-    },
-    {
-      "headline": "Software Firm Kaizen Laboratories Leases 17K SF at 44 West 18th Street",
-      "summary": "Kaizen Laboratories , a software company that builds artificial intelligence-native applications and platforms for government agencies, has signed a 16,625-square-foot lease at 44 West 18th Street , building manager Adams & Company announced Friday. Kaizen, which was founded in 2022, currently lists 50 West 17th Street as its headquarters on LinkedIn . It is unclear if this is a relocation or an expansion for the firm.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/kaizen-laboratories-lease-44-west-18th-street/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-11T17:54:36.000Z"
-    },
-    {
-      "headline": "Lyle Stern on Lincoln Road's Retail Revival and the Future of Miami Beach's Commercial District",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "Traded",
-      "url": "https://traded.co/blog/lyle-stern-on-lincoln-road-s-retail-revival-and-the-future-of-miami-beach-s-commercial-district/",
-      "section": "traded",
-      "retail": true,
-      "published_at": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "headline": "Miami-Dade Opens Talks on a 50-Year Lease for MIA’s Second Private Jet Terminal",
-      "summary": "Miami-Dade is negotiating a 50-year lease with Royal Airport Concessions for a second private jet terminal at MIA, requi…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/miami-dade-opens-talks-on-a-50-year-lease-for-mia-s-second-private-jet-terminal/",
-      "section": "traded",
-      "retail": true,
-      "published_at": "2026-12-11T00:00:00.000Z"
     },
     {
       "headline": "Squeezing Work and Life Into a South Street Seaport Storefront",
@@ -258,22 +249,49 @@
       "published_at": "2026-12-08T10:03:33.000Z"
     },
     {
-      "headline": "Herman Jacob signs $19.5M construction loan for 79-unit project in Jamaica",
+      "headline": "Eduart Shllaku pays $9.25M to Lemle & Wolff for 165 units in Bronx",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/herman-jacob-signs-19-5m-construction-loan-with-valley-for-1-4-family-in-jamaica/",
+      "url": "https://www.pincusco.com/eduart-shllaku-pays-9-25m-to-lemle-wolff-for-165-units-in-bronx/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-12T16:01:00.000Z"
+      "published_at": "2026-12-14T14:49:00.000Z"
     },
     {
-      "headline": "Burnham-Ward and Intracorp Break Ground on Tustin's Former Enderle Center With 100 For-Sale Homes",
-      "summary": "Burnham-Ward Development and Intracorp have begun construction on Campo on 17th, a redevelopment of the Enderle Center i…",
+      "headline": "Façade Installation Advances on 54-Story RIU Hotel Tower in Midtown Manhattan",
+      "summary": "The 633-foot-tall RIU hotel tower at 1710 Broadway will feature 673 hotel rooms, two 300-seat restaurants, and a lounge…",
       "source": "Traded",
-      "url": "https://traded.co/blog/burnham-ward-and-intracorp-break-ground-on-tustin-s-former-enderle-center-with-100-for-sale-homes/",
+      "url": "https://traded.co/blog/facade-installation-advances-on-54-story-riu-hotel-tower-in-midtown-manhattan/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-11T00:00:00.000Z"
+      "published_at": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "headline": "Construction Begins on 236-Unit Affordable Housing and Recreation Center in Astoria, Queens",
+      "summary": "Construction has begun on the 14-story ICL-Variety Residences at Astoria, which will offer 236 affordable apartments and…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/construction-begins-on-236-unit-affordable-housing-and-recreation-center-in-astoria-queens/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "headline": "Construction Begins on Blue Highways Freight Facility at Downtown Skyport in Manhattan",
+      "summary": "Construction of a maritime microfreight facility at Downtown Skyport, located at 6 East River Piers, includes a 125-foot…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/construction-begins-on-blue-highways-freight-facility-at-downtown-skyport-in-manhattan/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "headline": "356 Fulton Street Development Advances With Excavation Underway for 53-Story Brooklyn Tower",
+      "summary": "The 356 Fulton Street development in Downtown Brooklyn will feature a 624-foot-tall, 53-story tower with 443 residential…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/356-fulton-street-development-advances-with-excavation-underway-for-53-story-brooklyn-tower/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-14T00:00:00.000Z"
     },
     {
       "headline": "A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.",
@@ -283,15 +301,6 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-10T21:16:58.000Z"
-    },
-    {
-      "headline": "New Condominium Development Brings 58 Homes to Gramercy Park",
-      "summary": "38 Gramercy Park East will feature 58 condominium residences in Gramercy Park, with sales launching in 2027, and each ho…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/new-condominium-development-brings-58-homes-to-gramercy-park/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-11T00:00:00.000Z"
     },
     {
       "headline": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
