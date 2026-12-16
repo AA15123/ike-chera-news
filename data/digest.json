@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T07:30:24.350Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:19:04.914Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.",
     "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nInstitutional Money Targets 950M SF of Unanchored Strip: Curbline Properties bought 82 convenience centers for $888.9M this year, pulling institutional attention to unanchored strip, an estimated 950M SF market owned mostly by families.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.",
     "new_york_post": "Heath and wellness leases reviving sluggish NYC retail leasing: In a market where 13.2% of Manhattan storefronts stand empty, according to a recent survey by city Comptroller Mark Levine, a new CBRE report found that tenants “centered on appearance and wellness” now comprise one of the most active retail tenant categories.",
-    "pincusco": "Omnia Properties pays $7.3M to long-time owners for mixed-use retail in Flatiron District.\n\nEduart Shllaku pays $9.25M to Lemle & Wolff for 165 units in Bronx.",
-    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nSqueezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nIreland’s Rapid Economy Growth Exposes Affordable Housing Gap: U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-    "the_wall_street_journal": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing: OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.\n\nApartment Owners Grapple With ‘Negative Leverage’: Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
-    "traded": "Façade Installation Advances on 54-Story RIU Hotel Tower in Midtown Manhattan: The 633-foot-tall RIU hotel tower at 1710 Broadway will feature 673 hotel rooms, two 300-seat restaurants, and a lounge.\n\nConstruction Begins on 236-Unit Affordable Housing and Recreation Center in Astoria, Queens: Construction has begun on the 14-story ICL-Variety Residences at Astoria, which will offer 236 affordable apartments and.\n\nConstruction Begins on Blue Highways Freight Facility at Downtown Skyport in Manhattan: Construction of a maritime microfreight facility at Downtown Skyport, located at 6 East River Piers, includes a 125-foot.\n\n356 Fulton Street Development Advances With Excavation Underway for 53-Story Brooklyn Tower: The 356 Fulton Street development in Downtown Brooklyn will feature a 624-foot-tall, 53-story tower with 443 residential."
+    "pincusco": "Goose Property gets $135M construction loan from Affinius for 3 projects in Gowanus.\n\nEmpire Hotel Group signs $22.5M refi with Apple Bank for hotel in Midtown West.\n\nLin Ye files plans for 12 units in Richmond Hill.",
+    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nSqueezing Work and Life Into a South Street Seaport Storefront: Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nThey Went Looking for a Rental With the Shortest Possible Commute: Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.",
+    "the_wall_street_journal": "Manhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nAfter Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing: OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.",
+    "traded": "One Montague Place Secures $432 Million in Construction Financing for Brooklyn Heights Development: Landau Properties secured $432 million in construction financing for One Montague Place at 205 Montague Street, Brooklyn.\n\nNDT Development, Place Projects and Wheelock Street Capital Bring 350 Apartments to Nora District With $16 Million City Boost.\n\nH&M Development Plans 46 Lakeside Homes From $2 Million on Weston’s Last Open Parcels: H&M Development is under contract for 14.9 acres in Weston to build Cascade Terrace, featuring 46 single-family homes av.\n\nJersey City Approves 40-Unit Fully Affordable Housing Development: Jersey City's Zoning Board approved a 40-unit affordable housing development at 64–74 Sackett Street, featuring 36 two-b."
   },
   "items": [
     {
@@ -49,15 +49,6 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-11T21:39:29.000Z"
-    },
-    {
-      "headline": "City University of New York Pays $35M for 25K-SF Arts Center Space in Inwood",
-      "summary": "City University of New York (CUNY) has put $35 million down on the Dominican Center for Arts and Culture in Upper Manhattan’s Inwood neighborhood. The acquisition of two retail condominium units at 375 West 207th Street closed in late November, according to city records . The units are part of the newly constructed North Cove , a 30-story residential building developed by Maddd Equities and Joy Construction . The forthcoming cultural center, led by CUNY’s Dominican Studies Institute, is slated to open in May 2027.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/city-university-of-new-york-buys-375-west-207th-street-space/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-14T19:19:11.000Z"
     },
     {
       "headline": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
@@ -132,6 +123,15 @@
       "published_at": "2026-12-08T16:59:39.000Z"
     },
     {
+      "headline": "Fast-Growing Japanese Supermarket Hashi Expands to Greenwich Village",
+      "summary": "Japanese specialty grocery chain Hashi Market is expanding once again in New York City. The purveyor of Japanese groceries, snacks, bento boxes and beauty products has inked a 1,325-square-foot lease at 164 Bleecker Street , according to landlord broker Lee & Associates NYC . The ground-floor space in Manhattan’s Greenwich Village marks Hashi’s seventh New York City store since it arrived in 2024.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/hashi-market-lease-164-bleecker-street/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-15T17:40:47.000Z"
+    },
+    {
       "headline": "Sea Salt Restaurant to Open at 107 East 34th Street in Murray Hill",
       "summary": "Mediterranean restaurant Sea Salt is bringing a new eatery to Manhattan’s Murray HIll neighborhood. The business has inked a 3,358-square-foot lease at 107 East 34th Street , the former home of the shuttered Croatian and Italian restaurant Villa Berulia. Sea Salt — which has another location on the Upper East Side at 1123 First Avenue — will occupy 2,508 square feet on the ground floor of the 20-story apartment building and 850 square feet of basement space, Vantage Real Estate Advisors , the brokers for the…",
       "source": "Commercial Observer",
@@ -141,13 +141,13 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
-      "headline": "Insurance Firm Amwins Takes 46K SF at One Liberty Plaza",
-      "summary": "Specialty insurance company Amwins has inked a 10-year, 45,560-square-foot lease at BGRE ’s Lower Manhattan office property One Liberty Plaza , Commercial Observer has learned. Amwins is headquartered in Charlotte, N.C., according to its Linkedin page, and has a current New York City office at 88 Pine Street , also in Lower Manhattan. It is unclear if this deal represents a relocation or an additional office for the business.…",
+      "headline": "Stark Office Suites Signs 7K-SF Lease at 366 Madison Avenue",
+      "summary": "Office space provider Stark Office Suites has signed a deal for a new location of its prebuilt workspaces in Midtown. The company signed a 7,150-square-foot lease for the entire 14th floor of Sioni Group ’s 366 Madison Avenue for its prebuilt suite concept, Excelsior by Stark. Stark’s space in the 15-story building on the corner of Madison Avenue and East 46th Street will be its third Manhattan location, according to the tenant.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/amwins-lease-one-liberty-plaza/",
+      "url": "https://commercialobserver.com/2026/12/stark-office-suites-lease-366-madison-avenue/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-14T16:54:02.000Z"
+      "published_at": "2026-12-15T18:48:26.000Z"
     },
     {
       "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
@@ -157,24 +157,6 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-08T19:29:57.000Z"
-    },
-    {
-      "headline": "Construction Firm Urban Atelier Group Grows to 38K SF at Rudin’s 41 Madison Avenue",
-      "summary": "Urban Atelier Group (UAG) , a construction firm that specializes in purpose-driven developments, has expanded its footprint at Rudin ’s 41 Madison Avenue , Commercial Observer has learned. Urban Atelier added the entire 12,451-square-foot 14th floor to its presence in the building, with the company now taking up 37,719 square feet across the property, the building owner told CO.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/urban-atelier-lease-rudin-41-madison-avenue/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-14T21:13:48.000Z"
-    },
-    {
-      "headline": "Omnia Properties pays $7.3M to long-time owners for mixed-use retail in Flatiron District",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/omnia-properties-pays-7-3m-to-long-time-owners-for-mixed-use-retail-in-flatiron-district/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-14T13:50:00.000Z"
     },
     {
       "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
@@ -213,22 +195,13 @@
       "published_at": "2026-12-07T12:17:18.000Z"
     },
     {
-      "headline": "Shining Smiles Daycare Takes 9K SF in Far Rockaway, Queens",
-      "summary": "Parents in Far Rockaway, Queens, are about to get another childcare option for their little ones. Shining Smiles Daycare has inked an 8,952-square-foot lease at 1047 Beach 21st Street , Commercial Observer has learned. This will be a new location for Shining Smiles, which lists another daycare center at 882 Fulton Street in Brooklyn on its website.…",
+      "headline": "Retail Data Startup CenterCheck Raises $2M Pre-Seed Round",
+      "summary": "CenterCheck , a provider of store-level consumer spending intelligence, announced Tuesday that it raised a $2 million pre-seed round from a group of real estate venture funds, industry leaders and commercial real estate firms. Venture funds RE VC , Adam Burgoon of Drumbeat Ventures and Second Century Ventures participated, along with Reach , the technology program of the National Association of Realtors . Members of the leadership team at Crexi , the commercial real estate marketplace, invested as well.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/shining-smiles-daycare-queens-lease/",
+      "url": "https://commercialobserver.com/2026/12/retail-data-startup-centercheck-seed-round/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-14T19:52:14.000Z"
-    },
-    {
-      "headline": "NYC Retail’s Recovery Isn’t Just on Madison Ave. It Is in Mom-and-Pop Shops As Well",
-      "summary": "Ask anyone in commercial real estate about the NYC retail market in 2026 and the conversation turns to Madison Avenue. Cushman & Wakefield measured upper Madison availability at 2.2 percent in the second quarter, the tightest in Manhattan, and JLL put availability across Manhattan’s prime corridors at 11.4 percent in the third quarter, the lowest since it began tracking in 2017. Rents have followed.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/nyc-retails-recovery-isnt-just-on-madison-ave-it-is-in-mom-and-pop-shops-as-well/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-14T05:00:45.000Z"
+      "published_at": "2026-12-15T11:00:43.000Z"
     },
     {
       "headline": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
@@ -249,49 +222,31 @@
       "published_at": "2026-12-08T10:03:33.000Z"
     },
     {
-      "headline": "Eduart Shllaku pays $9.25M to Lemle & Wolff for 165 units in Bronx",
+      "headline": "One Montague Place Secures $432 Million in Construction Financing for Brooklyn Heights Development",
+      "summary": "Landau Properties secured $432 million in construction financing for One Montague Place at 205 Montague Street, Brooklyn…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/one-montague-place-secures-432-million-in-construction-financing-for-brooklyn-heights-development/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "headline": "Goose Property gets $135M construction loan from Affinius for 3 projects in Gowanus",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/eduart-shllaku-pays-9-25m-to-lemle-wolff-for-165-units-in-bronx/",
+      "url": "https://www.pincusco.com/goose-property-gets-135m-construction-loan-from-affinius-for-3-projects-in-gowanus/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-14T14:49:00.000Z"
+      "published_at": "2026-12-15T14:15:00.000Z"
     },
     {
-      "headline": "Façade Installation Advances on 54-Story RIU Hotel Tower in Midtown Manhattan",
-      "summary": "The 633-foot-tall RIU hotel tower at 1710 Broadway will feature 673 hotel rooms, two 300-seat restaurants, and a lounge…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/facade-installation-advances-on-54-story-riu-hotel-tower-in-midtown-manhattan/",
-      "section": "traded",
+      "headline": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
+      "summary": "Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/real-estate/commercial/manhattans-high-end-office-market-is-entering-a-new-golden-era-f06f790e?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
       "retail": false,
-      "published_at": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "headline": "Construction Begins on 236-Unit Affordable Housing and Recreation Center in Astoria, Queens",
-      "summary": "Construction has begun on the 14-story ICL-Variety Residences at Astoria, which will offer 236 affordable apartments and…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/construction-begins-on-236-unit-affordable-housing-and-recreation-center-in-astoria-queens/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "headline": "Construction Begins on Blue Highways Freight Facility at Downtown Skyport in Manhattan",
-      "summary": "Construction of a maritime microfreight facility at Downtown Skyport, located at 6 East River Piers, includes a 125-foot…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/construction-begins-on-blue-highways-freight-facility-at-downtown-skyport-in-manhattan/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "headline": "356 Fulton Street Development Advances With Excavation Underway for 53-Story Brooklyn Tower",
-      "summary": "The 356 Fulton Street development in Downtown Brooklyn will feature a 624-foot-tall, 53-story tower with 443 residential…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/356-fulton-street-development-advances-with-excavation-underway-for-53-story-brooklyn-tower/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-14T00:00:00.000Z"
+      "published_at": "2026-12-15T10:30:00.000Z"
     },
     {
       "headline": "A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.",
@@ -303,6 +258,60 @@
       "published_at": "2026-12-10T21:16:58.000Z"
     },
     {
+      "headline": "Empire Hotel Group signs $22.5M refi with Apple Bank for hotel in Midtown West",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/empire-hotel-group-signs-22-5m-refi-with-apple-bank-for-hotel-in-midtown-west/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-15T15:33:00.000Z"
+    },
+    {
+      "headline": "They Went Looking for a Rental With the Shortest Possible Commute",
+      "summary": "Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/realestate/renting-is-worth-it-when-you-have-a-60-second-commute.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-15T15:30:37.000Z"
+    },
+    {
+      "headline": "Lin Ye files plans for 12 units in Richmond Hill",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/lin-ye-files-plans-for-12-units-in-richmond-hill/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-15T15:17:00.000Z"
+    },
+    {
+      "headline": "NDT Development, Place Projects and Wheelock Street Capital Bring 350 Apartments to Nora District With $16 Million City Boost",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/ndt-development-place-projects-and-wheelock-street-capital-bring-350-apartments-to-nora-district-with-16-million-city-boost/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "headline": "H&M Development Plans 46 Lakeside Homes From $2 Million on Weston’s Last Open Parcels",
+      "summary": "H&M Development is under contract for 14.9 acres in Weston to build Cascade Terrace, featuring 46 single-family homes av…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/h-m-development-plans-46-lakeside-homes-from-2-million-on-weston-s-last-open-parcels/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "headline": "Jersey City Approves 40-Unit Fully Affordable Housing Development",
+      "summary": "Jersey City's Zoning Board approved a 40-unit affordable housing development at 64–74 Sackett Street, featuring 36 two-b…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/jersey-city-approves-40-unit-fully-affordable-housing-development/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "headline": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
       "summary": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
       "source": "The Wall Street Journal",
@@ -310,15 +319,6 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-12-10T15:28:00.000Z"
-    },
-    {
-      "headline": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-      "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-13T08:20:04.000Z"
     },
     {
       "headline": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
@@ -337,15 +337,6 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-12-10T18:00:00.000Z"
-    },
-    {
-      "headline": "Apartment Owners Grapple With ‘Negative Leverage’",
-      "summary": "Plus, a new $3 billion neighborhood around stadium where Baltimore Orioles play.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/real-estate/apartment-owners-grapple-with-negative-leverage-c3ade1ec?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
-      "retail": false,
-      "published_at": "2026-12-02T15:00:00.000Z"
     }
   ]
 }
