@@ -1,19 +1,27 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T16:25:41.451Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T16:08:37.341Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "International Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.",
-    "cre_daily": "New York Retail Conference: Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
-    "new_york_post": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales: Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.",
-    "pincusco": "Investors in Kohan Retail’s purchase of $120M Kaufman loan, put entities in bankruptcy.\n\nLaundry Capital signs $6.55M refi with Customers Bank for retail in Brooklyn, Queens.\n\nAurora, A&H pay $26.5M for FiDi retail through foreclosure process.",
-    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nThey Went Looking for a Rental With the Shortest Possible Commute: Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.",
-    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives.",
-    "traded": "ABC Carpet & Home Leases 4,625-Square-Foot Office at 37 Union Square West in Manhattan: ABC Carpet & Home has signed a five-year lease for a 4,625-square-foot office at 37 Union Square West in Manhattan, expe.\n\nWaldorf Astoria Hotel & Residences Miami Tops Off as the Tallest Residential Tower South of Manhattan: Waldorf Astoria Hotel & Residences Miami has reached its full height of 1,049 feet and includes 387 private residences a.\n\nAlloy and Vistria Rise Past One-Third Mark at $535 Million Passive House Tower in Downtown Brooklyn: One Third Avenue, a 725-foot mixed-use tower in Downtown Brooklyn, will have 583 residential units, including 153 afford.\n\nNexo Residences by AvantStay Opens 16-Story, 254-Residence Tower in North Miami Beach: AvantStay now runs short-term stays at Nexo Residences, Fortune International Group and Blue Road's 16-story, 254-reside."
+    "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nInternational Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.",
+    "cre_daily": "Philadelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
+    "new_york_post": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales: Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.\n\nNYC lawyers claim they’re working in noxious, unsafe hell amid office-to-apartment conversion: ‘Death from 1,000 cuts’: Metro Loft, the developer behind the former Pfizer building that buckled in July, is facing fresh controversy in another part of town.\n\nNYC’s rich and famous are clamoring to live at Billionaires’ Row address — where a home just sold for a $21M profit: A bidding war between an AI employee and a hedge fund billionaire reveals what money can — and can’t — buy inside Manhattan’s most coveted condo.",
+    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nIt Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.",
+    "the_real_deal": "On inks retail lease at BXP’s GM Building: On is lacing up for a new Fifth Avenue flagship. The Swiss sportswear company signed a lease at BXP’s General Motors Building at 767 Fifth Avenue, a company spokesperson confirmed.\n\nManhattan’s largest retail leases reveal a K-shaped shopping spree: The rich get richer; the poor hit TJ Maxx. Such was the story of Manhattan’s biggest retail leases in 2026.\n\nRetail’s thriving near development. Where are the critics now?: Gentrification was not mentioned in my colleague Lilah Burke’s piece on retail in Greenpoint. But it was my first thought when I read that Franklin Street retail rents have risen to $85 per square foot and few storefronts are still available, while on Greenpoint’s traditional retail corridor, Manhattan Avenue, rents.\n\nCayre, Adjmi scoop up FiDi retail condo for less than half its debt: A Financial District retail condo traded for $26.5 million out of receivership, leaving a roughly $35 million hole in the property’s outstanding loan. An entity tied to retail landlords and frequent dealmaking partners Bobby Cayre and Alex Adjmi acquired the 16,000-square-foot Gap-anchored space at 170 Broadway, at.",
+    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.\n\nWaves Are Crashing Into California’s Most Coveted Coastal Real Estate: A risk of rising seas long forecast as a future housing threat has come early as super El Niño arrives."
   },
   "items": [
+    {
+      "headline": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building",
+      "summary": "The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal . On signed a lease for 14,400 square feet at BXP ’s General Motors Building at 767 Fifth Avenue , which will be its fourth New York City location after opening spots in Manhattan’s Flatiron District and NoHo, as well as in Williamsburg, Brooklyn.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/on-retail-lease-general-motors-building/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-17T20:24:08.000Z"
+    },
     {
       "headline": "International Retailers Spent 2026 Chasing the American Shopper",
       "summary": "The U.S. — great place to live, terrible place to visit. At a time of declining international tourism in the U.S., that seems to be the tune global retail brands are singing. When Japanese casual pub brand Shin Jidai signed a 1,200-square-foot lease in November for its first U.S. restaurant at 26 St. Marks Place in Manhattan’s East Village, the deal signaled the latest sign of international retail brands embracing the American consumer.…",
@@ -42,6 +50,24 @@
       "published_at": "2026-12-07T18:46:01.000Z"
     },
     {
+      "headline": "Aritzia Taking 28K SF on Miami Beach’s Lincoln Road",
+      "summary": "Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras . The tenant will occupy the entire three-story building, which previously housed Saks Fifth Avenue and Forever 21 .…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/aritzia-701-lincoln-road-miami-beach-michael-comras/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-17T17:25:06.000Z"
+    },
+    {
+      "headline": "On inks retail lease at BXP’s GM Building",
+      "summary": "On is lacing up for a new Fifth Avenue flagship. The Swiss sportswear company signed a lease at BXP’s General Motors Building at 767 Fifth Avenue, a company spokesperson confirmed. The glass-enclosed space was previously occupied by a temporary Dior store. Cushman & Wakefield’s Steven Soutendijk represented the landlord in the deal. Newmark’s Ben Birnbaum represented On.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/16/on-inks-retail-lease-at-bxps-gm-building/",
+      "section": "the_real_deal",
+      "retail": true,
+      "published_at": "2026-12-16T21:17:32.000Z"
+    },
+    {
       "headline": "Gap Renews 16K-SF Store at 5 Grand Central East",
       "summary": "Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level. No asking rent was available for the new 10-year term, but the rent was $250 per square foot when Gap signed a deal there in 2017.…",
       "source": "Commercial Observer",
@@ -60,15 +86,6 @@
       "published_at": "2026-12-14T20:18:15.000Z"
     },
     {
-      "headline": "New York Retail Conference",
-      "summary": "Retail owners, investors and brands will examine New York’s changing store market, from investment and lease negotiations to construction and consumer behavior. The program considers how brands and property owners select locations and adapt retail spaces. Retail transactions and leasing economics Tenant improvements, design and construction costs Consumer trends, neighborhood selection and tenant mix The post New York Retail Conference appeared first on CRE Daily .",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/events/new-york-retail-conference-2027/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-08T19:12:45.000Z"
-    },
-    {
       "headline": "Kushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals",
       "summary": "Two years and $500 million in investments later, developer and operator Kushner has seen a great deal of acceleration in leasing at the former Monmouth Mall in New Jersey. Monmouth Square in Eatontown, Kushner’s mixed-use redevelopment of the mall, has attracted a range of tenants that have leased 86 percent of the 1.02 million-square-foot campus. Among the retail newcomers is apparel brand Rag & Bone, which leased 1,876 square feet in November to make the company’s New Jersey debut.…",
       "source": "Commercial Observer",
@@ -76,6 +93,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-07T20:15:43.000Z"
+    },
+    {
+      "headline": "Manhattan’s largest retail leases reveal a K-shaped shopping spree",
+      "summary": "The rich get richer; the poor hit TJ Maxx. Such was the story of Manhattan’s biggest retail leases in 2026. The K-shaped economy, characterized by growing wealth for the haves and tighter margins for the have-nots, was in full effect on Manhattan shoppers. Off-price fashion stores, specifically TJ Maxx, took three of the top retail lease spots this year. On the other side of the coin, luxury gyms and private clubs gobbled up space, with Chelsea Piers, Five Iron Golf and Classic Car…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/17/top-manhattan-retail-leases-2026/",
+      "section": "the_real_deal",
+      "retail": true,
+      "published_at": "2026-12-17T22:00:00.000Z"
     },
     {
       "headline": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
@@ -105,6 +131,15 @@
       "published_at": "2026-12-07T20:52:19.000Z"
     },
     {
+      "headline": "Philadelphia Shopping Centers Hit $704M as Big Money Buys In",
+      "summary": "Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to 38.3%. With few sites left to build on and construction costs high, existing grocery-anchored centers hold the advantage, giving owners leverage with tenants and steady interest from buyers.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/philadelphia-shopping-centers-hit-704m-as-big-money-buys-in/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-17T16:11:07.000Z"
+    },
+    {
       "headline": "Food Sales Fuel a Convenience Store Acquisition Spree",
       "summary": "Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits. Net lease investors are paying premiums for food-forward c-stores, which hedge against falling fuel transactions and offer better returns than grocery.…",
       "source": "CRE Daily",
@@ -132,40 +167,22 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
-      "headline": "Engineering Consultant TYLin Renews 50K-SF Lease at RXR’s 32 Old Slip",
-      "summary": "TYLin , a global engineering consultancy, has renewed its 50,271-square-foot lease at RXR ’s 32 Old Slip in Manhattan’s Financial District, Commercial Observer has learned. The tenant, which moved into the building in 2021, signed an eight-year lease renewal at the property, RXR said. The asking rent was not disclosed, but the average asking rent for office property in Lower Manhattan was $64.88 per square foot during the third quarter of 2026, according to Colliers data.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/tylin-renews-lease-rxr-32-old-slip/",
-      "section": "commercial_observer",
+      "headline": "Retail’s thriving near development. Where are the critics now?",
+      "summary": "Gentrification was not mentioned in my colleague Lilah Burke’s piece on retail in Greenpoint. But it was my first thought when I read that Franklin Street retail rents have risen to $85 per square foot and few storefronts are still available, while on Greenpoint’s traditional retail corridor, Manhattan Avenue, rents have fallen to $80 and 26 spaces are vacant. The explanation: Franklin Street is closer to new multifamily developments on the waterfront, filling the strip with renters with disposable income.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/05/inside-the-debate-over-development-retail-gentrification/",
+      "section": "the_real_deal",
       "retail": true,
-      "published_at": "2026-12-16T16:47:28.000Z"
+      "published_at": "2026-12-05T14:00:00.000Z"
     },
     {
-      "headline": "ABC Carpet & Home Leases 4,625-Square-Foot Office at 37 Union Square West in Manhattan",
-      "summary": "ABC Carpet & Home has signed a five-year lease for a 4,625-square-foot office at 37 Union Square West in Manhattan, expe…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/abc-carpet-home-leases-4-625-square-foot-office-at-37-union-square-west-in-manhattan/",
-      "section": "traded",
+      "headline": "Cayre, Adjmi scoop up FiDi retail condo for less than half its debt",
+      "summary": "A Financial District retail condo traded for $26.5 million out of receivership, leaving a roughly $35 million hole in the property’s outstanding loan. An entity tied to retail landlords and frequent dealmaking partners Bobby Cayre and Alex Adjmi acquired the 16,000-square-foot Gap-anchored space at 170 Broadway, at the corner of Maiden Lane, according to property records. The deed lists ACHS Management, Adjmi’s firm, as the buyer’s address and was signed by Cayre.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/16/retail-condo-sells-out-of-receivership-for-26-5m-less-than-half-its-debt/",
+      "section": "the_real_deal",
       "retail": true,
-      "published_at": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
-      "summary": "Bluestone Lane , an Australian-inspired artisanal coffee shop and cafe chain, is coming to Manhattan’s Financial District. The coffee shop has inked a 12-year, 2,729-square-foot lease at 25 Water Street , also known as SoMA , landlord GFP Development announced Tuesday. 25 Water Street was formerly the office space for publications including the New York Daily News and National Enquirer , but has since been converted into a 1,320-unit luxury rental property.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/bluestone-lane-lease-25-water-street-soma/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-08T19:29:57.000Z"
-    },
-    {
-      "headline": "Investors in Kohan Retail’s purchase of $120M Kaufman loan, put entities in bankruptcy",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/investors-in-kohan-retails-purchase-of-120m-kaufman-loan-put-entities-in-bankruptcy/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-17T14:08:19.000Z"
+      "published_at": "2026-12-16T20:00:00.000Z"
     },
     {
       "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
@@ -195,15 +212,6 @@
       "published_at": "2026-12-08T19:12:49.000Z"
     },
     {
-      "headline": "‘Unanchored Strip’ Is Retail’s Newest Institutional-Grade Investment Asset",
-      "summary": "Heads turned last month when Curbline Properties — a publicly traded real estate investment trust (REIT) with a 6 million-square-foot portfolio of unanchored convenience real estate — announced it had acquired 82 convenience shopping centers this year for $888.9 million. The nearly $1 billion buying binge had many in commercial real estate capital markets asking one question: Wait, what exactly is unanchored convenience real estate?…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/unanchored-strip-retail-investment-convenience-stores/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-07T12:17:18.000Z"
-    },
-    {
       "headline": "Small Retailers Want Landlords to Come Looking for Them",
       "summary": "The founders of Brooklyn Blooms and Wildlike told ICSC New York attendees they plan to expand, but only into spaces that match their size and customer needs. Both learned from a second store. One found 400 square feet too small, while the other found 1,700 square feet in New York too big. Landlords who seek out local operators can set their centers apart, but they need to offer small suites and share real detail about who shops there.…",
       "source": "CRE Daily",
@@ -211,33 +219,6 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-12-16T16:49:02.000Z"
-    },
-    {
-      "headline": "Federal Defenders of New York Renews 36K-SF Lease at 52 Duane Street",
-      "summary": "Dun dun . In the criminal justice system, the people are represented by two separate yet equally important groups. But only one has a really cool name. The Federal Defenders of New York , a nonprofit that provides free criminal defense services to people charged with federal crimes, has renewed its “long-term” three-floor lease at 52 Duane Street in Lower Manhattan, Commercial Observer has learned.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/federal-defenders-of-new-york-renewal-lease-52-duane-street/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-16T15:58:03.000Z"
-    },
-    {
-      "headline": "Laundry Capital signs $6.55M refi with Customers Bank for retail in Brooklyn, Queens",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/laundry-capital-signs-6-55m-refi-with-customers-bank-for-retail-in-brooklyn-queens/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-16T13:02:00.000Z"
-    },
-    {
-      "headline": "Aurora, A&H pay $26.5M for FiDi retail through foreclosure process",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/aurora-ah-pay-26-5m-for-fidi-retail-through-foreclosure-process/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-16T19:15:00.000Z"
     },
     {
       "headline": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
@@ -249,6 +230,15 @@
       "published_at": "2026-12-12T10:01:13.000Z"
     },
     {
+      "headline": "Top developers on making deals pencil when financing development has never been harder",
+      "summary": "When David Schwartz of Slate Property Group asks his plumber or electrician to charge less because a job is affordable housing, the answer never changes. “They laugh at us,” he told a room of New York real estate executives last week. The challenge for top developers in and around New York City has never been greater.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/17/developers-weigh-in-on-creative-financing-at-trd-round-table/",
+      "section": "the_real_deal",
+      "retail": false,
+      "published_at": "2026-12-17T12:00:00.000Z"
+    },
+    {
       "headline": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales",
       "summary": "Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.",
       "source": "New York Post",
@@ -258,6 +248,42 @@
       "published_at": "2026-12-16T17:52:38.000Z"
     },
     {
+      "headline": "Monday Properties snags $157M for Stamford conversion",
+      "summary": "A joint venture of Monday Properties, AMS Acquisitions and Avenue Realty Capital landed $157 million in construction financing for an office-to-residential project in Stamford, Connecticut, the Commercial Observer reported. The project is at 900 Long Ridge Road on a 36-acre site. TPG Real Estate Credit originated the loan for the 463-unit development. It was arranged by a JLL debt advisory team including Michael Gigliotti, Jillian Mariutti and Nicco Lupo.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/tristate/2026/12/16/monday-properties-snags-157m-for-stamford-conversion/",
+      "section": "the_real_deal",
+      "retail": false,
+      "published_at": "2026-12-16T22:00:00.000Z"
+    },
+    {
+      "headline": "NYC lawyers claim they’re working in noxious, unsafe hell amid office-to-apartment conversion: ‘Death from 1,000 cuts’",
+      "summary": "Metro Loft, the developer behind the former Pfizer building that buckled in July, is facing fresh controversy in another part of town.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/18/real-estate/nyc-lawyers-blast-metro-loft-over-101-greenwich-renovation/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-18T11:06:00.000Z"
+    },
+    {
+      "headline": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home",
+      "summary": "A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-home-demands-major-surgery.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-18T10:01:45.000Z"
+    },
+    {
+      "headline": "NYC’s rich and famous are clamoring to live at Billionaires’ Row address — where a home just sold for a $21M profit",
+      "summary": "A bidding war between an AI employee and a hedge fund billionaire reveals what money can — and can’t — buy inside Manhattan’s most coveted condo.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/17/real-estate/nycs-wealthy-are-clamoring-to-live-at-220-central-park-south/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-17T21:12:11.000Z"
+    },
+    {
       "headline": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
       "summary": "The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.",
       "source": "The Wall Street Journal",
@@ -265,24 +291,6 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-12-16T21:00:00.000Z"
-    },
-    {
-      "headline": "Waldorf Astoria Hotel & Residences Miami Tops Off as the Tallest Residential Tower South of Manhattan",
-      "summary": "Waldorf Astoria Hotel & Residences Miami has reached its full height of 1,049 feet and includes 387 private residences a…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/waldorf-astoria-hotel-residences-miami-tops-off-as-the-tallest-residential-tower-south-of-manhattan/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "headline": "Alloy and Vistria Rise Past One-Third Mark at $535 Million Passive House Tower in Downtown Brooklyn",
-      "summary": "One Third Avenue, a 725-foot mixed-use tower in Downtown Brooklyn, will have 583 residential units, including 153 afford…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/alloy-and-vistria-rise-past-one-third-mark-at-535-million-passive-house-tower-in-downtown-brooklyn/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-16T00:00:00.000Z"
     },
     {
       "headline": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
@@ -301,24 +309,6 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-10T21:16:58.000Z"
-    },
-    {
-      "headline": "Nexo Residences by AvantStay Opens 16-Story, 254-Residence Tower in North Miami Beach",
-      "summary": "AvantStay now runs short-term stays at Nexo Residences, Fortune International Group and Blue Road's 16-story, 254-reside…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/nexo-residences-by-avantstay-opens-16-story-254-residence-tower-in-north-miami-beach/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "headline": "They Went Looking for a Rental With the Shortest Possible Commute",
-      "summary": "Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/realestate/renting-is-worth-it-when-you-have-a-60-second-commute.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-15T15:30:37.000Z"
     },
     {
       "headline": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
