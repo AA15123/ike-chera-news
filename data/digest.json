@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T15:26:11.432Z",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:37:34.153Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nInternational Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.",
     "cre_daily": "Philadelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
-    "new_york_post": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales: Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.\n\nNotorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’: New Yorkers may hate it, but an international buyer sees something worth millions at 262 Fifth Ave.\n\nNYC landlord faces up to $215K in penalties after turning building into a Polymarket billboard: A Nolita building has become an advertising destination, but its owner's history of unpaid signage and construction penalties is mounting.",
+    "new_york_post": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales: Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.\n\nNotorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’: New Yorkers may hate it, but an international buyer sees something worth millions at 262 Fifth Ave.\n\nNYC landlord faces up to $215K in penalties after turning building into a Polymarket billboard: A Nolita building has become an advertising destination, but its owner's history of unpaid signage and construction penalties is mounting.\n\nNYC lawyers claim they’re working in noxious, unsafe hell amid office-to-apartment conversion: ‘Death from 1,000 cuts’: Metro Loft, the developer behind the former Pfizer building that buckled in July, is facing fresh controversy in another part of town.",
     "pincusco": "Rosenwach Group signs $94M construction loan with S3 for 233-unit project LIC.",
-    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nIt Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.",
-    "the_real_deal": "Manhattan’s largest retail leases reveal a K-shaped shopping spree: The rich get richer; the poor hit TJ Maxx. Such was the story of Manhattan’s biggest retail leases in 2026.\n\nMetro Loft faces tenant backlash over FiDi office-to-resi conversion: Two law firms have accused Metro Loft of creating hazardous working conditions at a Financial District office building undergoing a residential conversion in an effort to force the tenants out.\n\nCAMBA, city close financing for $245M Brooklyn senior housing project: Nonprofit developer CAMBA Housing Ventures is moving ahead with a nearly $246 million affordable senior housing development on public housing land in Crown Heights. Mayor Zohran Mamdani’s administration announced Thursday that financing closed for Kingsborough Village, a 244-unit development at the New York City.\n\nMamdani takes landlord fight to commercial real estate: Mayor Zohran Mamdani is extending his campaign against “bad landlords” to New York City commercial real estate, launching an agency and a $2.15 million legal assistance program for small businesses facing eviction.",
-    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nElon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise: The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property."
+    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nIt Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\n‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews: The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.",
+    "traded": "Enverra Real Estate Partners Completes $4M Renovation of 260K-SF One North Office Tower in Tampa: Enverra Real Estate Partners completed a $4 million renovation at One North, a 260,000-square-foot office tower in Tampa.\n\nTrump Jr.'s 1789, Terra and Easton Street Land $94 Million Loan to Turn Former Greyhound Racetrack Into Apartments: 1789 Real Estate Development Fund, Terra Group, and Easton Street Capital secured nearly $94 million from Bank OZK to re.\n\nCasoni's Curved Glass Tower Nears Completion in Manhattan's Garment District: Casoni is a 785-foot residential skyscraper at 989 Sixth Avenue in Manhattan, developed by Sioni Group and AB & Sons, fe.\n\nShanna Khan Secures $145M Goldman Sachs Refinancing for Fulton Market Office Tower: Goldman Sachs has provided up to $145 million in refinancing for 919 West Fulton Street, Chicago, replacing $233 million."
   },
   "items": [
     {
@@ -87,15 +87,6 @@
       "published_at": "2026-12-07T20:15:43.000Z"
     },
     {
-      "headline": "Manhattan’s largest retail leases reveal a K-shaped shopping spree",
-      "summary": "The rich get richer; the poor hit TJ Maxx. Such was the story of Manhattan’s biggest retail leases in 2026. The K-shaped economy, characterized by growing wealth for the haves and tighter margins for the have-nots, was in full effect on Manhattan shoppers. Off-price fashion stores, specifically TJ Maxx, took three of the top retail lease spots this year. On the other side of the coin, luxury gyms and private clubs gobbled up space, with Chelsea Piers, Five Iron Golf and Classic Car…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/17/top-manhattan-retail-leases-2026/",
-      "section": "the_real_deal",
-      "retail": true,
-      "published_at": "2026-12-17T22:00:00.000Z"
-    },
-    {
       "headline": "The Case for New York Retail — Especially Today — Rests on Compounding Returns",
       "summary": "In a period defined by global uncertainty, shifting fiscal policy, stock market volatility and persistent uncertainty around interest rates, investors are rediscovering an old truth: A steady compound annual growth rate beats a spectacular return that can’t be repeated. As investors navigate these volatile stock market conditions, they shouldn’t overlook one of the fundamental advantages of commercial real estate: contractual lease revenue.…",
       "source": "Commercial Observer",
@@ -150,15 +141,6 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
-      "headline": "Metro Loft faces tenant backlash over FiDi office-to-resi conversion",
-      "summary": "Two law firms have accused Metro Loft of creating hazardous working conditions at a Financial District office building undergoing a residential conversion in an effort to force the tenants out. Morris Duffy Alonso Faley & Pitcoff and Goetz Schenker Blee & Wiederhorn allege falling ceiling panels, exposure to toxic dust and construction-related disruptions at 101 Greenwich Street, the New York Post reported.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/18/metro-loft-faces-backlash-at-fidi-office-to-resi-conversion/",
-      "section": "the_real_deal",
-      "retail": true,
-      "published_at": "2026-12-18T19:30:00.000Z"
-    },
-    {
       "headline": "Food Distributor Takes 100K SF at Miami-Dade’s Flagler Station",
       "summary": "Distributor Tropical Foods is moving its headquarters across Miami-Dade County after signing a 100,295-square-foot lease. The perishable food distributor inked a 10-year agreement to occupy half of the warehouse at 10800 Northwest 100th Street , which is about a mile east of the Florida Turnpike, according to Transwestern , which represented the tenant. About 88,000 square feet will be used as a logistics facility, with the remaining footprint serving as a corporate office.…",
       "source": "Commercial Observer",
@@ -166,6 +148,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-18T22:25:14.000Z"
+    },
+    {
+      "headline": "Enverra Real Estate Partners Completes $4M Renovation of 260K-SF One North Office Tower in Tampa",
+      "summary": "Enverra Real Estate Partners completed a $4 million renovation at One North, a 260,000-square-foot office tower in Tampa…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/enverra-real-estate-partners-completes-4m-renovation-of-260k-sf-one-north-office-tower-in-tampa/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-12-18T00:00:00.000Z"
     },
     {
       "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
@@ -213,15 +204,6 @@
       "published_at": "2026-12-12T10:01:13.000Z"
     },
     {
-      "headline": "CAMBA, city close financing for $245M Brooklyn senior housing project",
-      "summary": "Nonprofit developer CAMBA Housing Ventures is moving ahead with a nearly $246 million affordable senior housing development on public housing land in Crown Heights. Mayor Zohran Mamdani’s administration announced Thursday that financing closed for Kingsborough Village, a 244-unit development at the New York City Housing Authority’s Kingsborough Extension campus.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/18/camba-nyc-close-financing-for-245m-senior-housing-project/",
-      "section": "the_real_deal",
-      "retail": false,
-      "published_at": "2026-12-18T17:45:00.000Z"
-    },
-    {
       "headline": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales",
       "summary": "Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.",
       "source": "New York Post",
@@ -240,13 +222,13 @@
       "published_at": "2026-12-18T16:25:00.000Z"
     },
     {
-      "headline": "Mamdani takes landlord fight to commercial real estate",
-      "summary": "Mayor Zohran Mamdani is extending his campaign against “bad landlords” to New York City commercial real estate, launching an agency and a $2.15 million legal assistance program for small businesses facing eviction. The administration announced the creation of the Office to Protect Small Businesses, housed within the Department of Small Business Services, alongside a pilot program that will provide free legal representation to commercial tenants in eviction proceedings.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/19/mamdani-takes-landlord-fight-to-commercial-real-estate/",
-      "section": "the_real_deal",
+      "headline": "Trump Jr.'s 1789, Terra and Easton Street Land $94 Million Loan to Turn Former Greyhound Racetrack Into Apartments",
+      "summary": "1789 Real Estate Development Fund, Terra Group, and Easton Street Capital secured nearly $94 million from Bank OZK to re…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/trump-jr-s-1789-terra-and-easton-street-land-94-million-loan-to-turn-former-greyhound-racetrack-into-apartments/",
+      "section": "traded",
       "retail": false,
-      "published_at": "2026-12-19T12:00:00.000Z"
+      "published_at": "2026-12-18T00:00:00.000Z"
     },
     {
       "headline": "Notorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’",
@@ -258,24 +240,6 @@
       "published_at": "2026-12-18T21:51:27.000Z"
     },
     {
-      "headline": "Savanna, Taconic held merger talks as legacy office investments struggle",
-      "summary": "Savanna and Taconic Investment Partners — two of New York’s most impactful private real estate investors over the past 25 years — have recently held talks about a possible merger as they both try to get a handle on distress in their portfolios, sources told The Real Deal. It could be one of the most significant tie-ups of its kind to come out of the past several years. Both have faced struggling investments brought on by higher interest rates and poorly timed bets on areas like office and life sciences.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/2026/12/18/savanna-taconic-held-merger-talks/",
-      "section": "the_real_deal",
-      "retail": false,
-      "published_at": "2026-12-18T21:19:08.000Z"
-    },
-    {
-      "headline": "Beleaguered Long Island beach club heads to bankruptcy auction with $20M stalking horse bid",
-      "summary": "A historic Long Island beach club is headed to auction with a $20.25 million stalking horse bid, establishing a price floor for the sale. A federal bankruptcy court set a Jan. 28 auction for the New York Beach Club at 1751 Ocean Boulevard in Atlantic Beach and a neighboring parking lot at 1815 Ocean Boulevard, Newsday reported. The stalking horse bidder, operating through Beach Path 1751 LLC, Beach Path 1815 LLC and NYBC Opco LLC, offered $14.25 million for the club property and $6 million for the parking lot.…",
-      "source": "The Real Deal",
-      "url": "https://therealdeal.com/new-york/tristate/2026/12/18/long-islands-new-york-beach-club-goes-to-bankruptcy-auction/",
-      "section": "the_real_deal",
-      "retail": false,
-      "published_at": "2026-12-18T20:30:00.000Z"
-    },
-    {
       "headline": "NYC landlord faces up to $215K in penalties after turning building into a Polymarket billboard",
       "summary": "A Nolita building has become an advertising destination, but its owner's history of unpaid signage and construction penalties is mounting.",
       "source": "New York Post",
@@ -285,6 +249,15 @@
       "published_at": "2026-12-18T18:06:06.000Z"
     },
     {
+      "headline": "NYC lawyers claim they’re working in noxious, unsafe hell amid office-to-apartment conversion: ‘Death from 1,000 cuts’",
+      "summary": "Metro Loft, the developer behind the former Pfizer building that buckled in July, is facing fresh controversy in another part of town.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/18/real-estate/nyc-lawyers-blast-metro-loft-over-101-greenwich-renovation/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-18T11:06:00.000Z"
+    },
+    {
       "headline": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home",
       "summary": "A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.",
       "source": "The New York Times",
@@ -292,6 +265,24 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-18T10:01:45.000Z"
+    },
+    {
+      "headline": "Casoni's Curved Glass Tower Nears Completion in Manhattan's Garment District",
+      "summary": "Casoni is a 785-foot residential skyscraper at 989 Sixth Avenue in Manhattan, developed by Sioni Group and AB & Sons, fe…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/casoni-s-curved-glass-tower-nears-completion-in-manhattan-s-garment-district/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "NYC’s rich and famous are clamoring to live at Billionaires’ Row address — where a home just sold for a $21M profit",
+      "summary": "A bidding war between an AI employee and a hedge fund billionaire reveals what money can — and can’t — buy inside Manhattan’s most coveted condo.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/17/real-estate/nycs-wealthy-are-clamoring-to-live-at-220-central-park-south/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-17T21:12:11.000Z"
     },
     {
       "headline": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
@@ -321,13 +312,22 @@
       "published_at": "2026-12-10T21:16:58.000Z"
     },
     {
-      "headline": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
-      "summary": "The six-story wall is meant to blunt the whirring, buzzing, beeping and clanging from his Mississippi property.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
+      "headline": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-11T10:30:00.000Z"
+      "published_at": "2026-12-19T21:38:35.000Z"
+    },
+    {
+      "headline": "Shanna Khan Secures $145M Goldman Sachs Refinancing for Fulton Market Office Tower",
+      "summary": "Goldman Sachs has provided up to $145 million in refinancing for 919 West Fulton Street, Chicago, replacing $233 million…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/shanna-khan-secures-145m-goldman-sachs-refinancing-for-fulton-market-office-tower/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-18T00:00:00.000Z"
     }
   ]
 }
