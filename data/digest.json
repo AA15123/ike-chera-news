@@ -1,15 +1,15 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T15:37:34.153Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T19:45:10.706Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nInternational Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nBath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square: Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent.",
-    "cre_daily": "Philadelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.\n\nEntertainment Experience Evolution 2027: Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.",
-    "new_york_post": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales: Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.\n\nNotorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’: New Yorkers may hate it, but an international buyer sees something worth millions at 262 Fifth Ave.\n\nNYC landlord faces up to $215K in penalties after turning building into a Polymarket billboard: A Nolita building has become an advertising destination, but its owner's history of unpaid signage and construction penalties is mounting.\n\nNYC lawyers claim they’re working in noxious, unsafe hell amid office-to-apartment conversion: ‘Death from 1,000 cuts’: Metro Loft, the developer behind the former Pfizer building that buckled in July, is facing fresh controversy in another part of town.",
-    "pincusco": "Rosenwach Group signs $94M construction loan with S3 for 233-unit project LIC.",
-    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nIt Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\n‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews: The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+    "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nInternational Retailers Spent 2026 Chasing the American Shopper: The U.S. — great place to live, terrible place to visit.\n\nBurlington Stores Taking Over Former Kidstown Location in the Bronx: Burlington Stores is opening a new location in the Bronx’s Mount Eden neighborhood, Commercial Observer has learned. The discount retailer, formerly known as Burlington Coat Factory, signed a lease for 36,000 square feet at 100 East 170th Street , which appears to be owned by children’s apparel retail chain Kidstown ,.\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .",
+    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.",
+    "new_york_post": "Prices keep plunging at NYC’s first Billionaires’ Row tower — 15 years after it launched sales: Today, there are 12 active listings at One57 -- 10 of them are asking less than their original recorded sponsor-sale prices, according to the Roebling Index.",
+    "pincusco": "Ashrafs pay $6.6M to MSA Investments for retail in Brownsville.\n\nLefko Capital, Grun Group sign $37.8M loan with Popular Bank for 99-unit project in Bushwick.\n\nEMP Capital Group signs $166M construction loan with Slate for 335-unit, 4-building complex in Astoria.",
+    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nIt Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nA.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.: A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.",
     "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.",
     "traded": "Enverra Real Estate Partners Completes $4M Renovation of 260K-SF One North Office Tower in Tampa: Enverra Real Estate Partners completed a $4 million renovation at One North, a 260,000-square-foot office tower in Tampa.\n\nTrump Jr.'s 1789, Terra and Easton Street Land $94 Million Loan to Turn Former Greyhound Racetrack Into Apartments: 1789 Real Estate Development Fund, Terra Group, and Easton Street Capital secured nearly $94 million from Bank OZK to re.\n\nCasoni's Curved Glass Tower Nears Completion in Manhattan's Garment District: Casoni is a 785-foot residential skyscraper at 989 Sixth Avenue in Manhattan, developed by Sioni Group and AB & Sons, fe.\n\nShanna Khan Secures $145M Goldman Sachs Refinancing for Fulton Market Office Tower: Goldman Sachs has provided up to $145 million in refinancing for 919 West Fulton Street, Chicago, replacing $233 million."
   },
@@ -42,15 +42,6 @@
       "published_at": "2026-12-07T20:49:17.000Z"
     },
     {
-      "headline": "Bath & Body Works Takes 5K SF at 50 West 34th Street in Herald Square",
-      "summary": "Japanese Cherry Blossom fans rejoice, because there is another Bath & Body Works location coming this fall to Manhattan’s Herald Square , where you can grab their signature scent. The fragrance and skin care retailer has inked an approximately 5,000-square-foot lease in the last remaining retail space at 50 West 34th Street , building owner JEMB Realty announced Monday. The property is also known as Herald Towers , a 25-story, 700-unit residential building.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/bath-body-works-lease-50-west-34th-street-herald-square/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-07T18:46:01.000Z"
-    },
-    {
       "headline": "Aritzia Taking 28K SF on Miami Beach’s Lincoln Road",
       "summary": "Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras . The tenant will occupy the entire three-story building, which previously housed Saks Fifth Avenue and Forever 21 .…",
       "source": "Commercial Observer",
@@ -69,6 +60,15 @@
       "published_at": "2026-12-11T21:39:29.000Z"
     },
     {
+      "headline": "C&W Hires Geno Coradini From JLL as Head of Retail Portfolio",
+      "summary": "Cushman & Wakefield has added Geno Coradini from JLL as head of retail portfolio services, Americas, Commercial Observer can first report. Coradini’s first day, in the brokerage’s Dallas office, was Monday. He joins from JLL, where he was a managing director of retail for North America. In his new seat, Coradini will look to facilitate C&W’s retail expansion including occupier services, tenant representation, portfolio management, capital markets and construction management.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/cushman-wakefield-geno-coradini-retail/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-21T15:30:51.000Z"
+    },
+    {
       "headline": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
       "summary": "Spear Physical Therapy has signed a 10-year, 3,000-square-foot lease for what will be its second Long Island City, Queens, location, Commercial Observer has learned. The physical therapy service, which has another location near Long Island City’s Court Square, was one of two leases for the entire retail component of the newly developed 49-18 Vernon Boulevard , a mixed-use property with 19 apartments, according to landlord broker Igloo .…",
       "source": "Commercial Observer",
@@ -76,6 +76,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-14T20:18:15.000Z"
+    },
+    {
+      "headline": "Retail Supply Crunch May Not Ease Until 2028, SRS Says",
+      "summary": "SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets. Net lease investors gain protection from scarcity because rents can climb during an 18- to 36-month development cycle, though higher rates may nudge cap rates up.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/retail-supply-crunch-may-not-ease-until-2028-srs-says/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-21T17:32:07.000Z"
     },
     {
       "headline": "Kushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals",
@@ -141,6 +150,33 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
+      "headline": "Marketing Agency Tinuiti Takes 29K SF at 5 Penn Plaza",
+      "summary": "Marketing agency Tinuiti is moving its offices to the heart of Manhattan’s Penn District. The firm secured a 29,222-square-foot lease at Haymes Investment Company ’s 5 Penn Plaza , Commercial Observer has learned. The 650,329-square-foot office tower is directly across from Pennsylvania Station and Madison Square Garden . The firm will relocate to 5 Penn from Empire State Realty Trust ’s 111 West 33rd Street , just two blocks east. Its new offices encompass the entire 14th floor of the 26-story tower.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/tinuiti-haymes-investment-5-penn-plaza-lease/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-21T17:45:26.000Z"
+    },
+    {
+      "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
+      "summary": "Bluestone Lane , an Australian-inspired artisanal coffee shop and cafe chain, is coming to Manhattan’s Financial District. The coffee shop has inked a 12-year, 2,729-square-foot lease at 25 Water Street , also known as SoMA , landlord GFP Development announced Tuesday. 25 Water Street was formerly the office space for publications including the New York Daily News and National Enquirer , but has since been converted into a 1,320-unit luxury rental property.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/bluestone-lane-lease-25-water-street-soma/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-08T19:29:57.000Z"
+    },
+    {
+      "headline": "Drone Maker Expands Maryland Headquarters to Nearly 100K SF",
+      "summary": "Platform Aerospace is expanding its corporate headquarters to nearly 100,000 square feet at a 140-acre mixed-use development in southern Maryland owned by St. John Properties . The aerospace and defense contractor has expanded its manufacturing, engineering and office operations at the Lexington Exchange business park in California, Md., in St. Mary’s County. The company wants to add hundreds of employees over the next several years, according to St. John Properties.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/platform-aerospace-st-john-properties-maryland/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-21T19:20:01.000Z"
+    },
+    {
       "headline": "Food Distributor Takes 100K SF at Miami-Dade’s Flagler Station",
       "summary": "Distributor Tropical Foods is moving its headquarters across Miami-Dade County after signing a 100,295-square-foot lease. The perishable food distributor inked a 10-year agreement to occupy half of the warehouse at 10800 Northwest 100th Street , which is about a mile east of the Florida Turnpike, according to Transwestern , which represented the tenant. About 88,000 square feet will be used as a logistics facility, with the remaining footprint serving as a corporate office.…",
       "source": "Commercial Observer",
@@ -186,13 +222,22 @@
       "published_at": "2026-12-08T19:12:49.000Z"
     },
     {
-      "headline": "Small Retailers Want Landlords to Come Looking for Them",
-      "summary": "The founders of Brooklyn Blooms and Wildlike told ICSC New York attendees they plan to expand, but only into spaces that match their size and customer needs. Both learned from a second store. One found 400 square feet too small, while the other found 1,700 square feet in New York too big. Landlords who seek out local operators can set their centers apart, but they need to offer small suites and share real detail about who shops there.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/small-retailers-want-landlords-to-come-looking-for-them/",
-      "section": "cre_daily",
+      "headline": "OpenAI Inks 190K-SF Lease at Rudin’s 32 Avenue of the Americas",
+      "summary": "Artificial intelligence firm OpenAI has business to attend to, and it’s not a wedding . The company behind ChatGPT has inked a whopping 190,100-square-foot lease at Rudin ’s 32 Avenue of the Americas in Manhattan’s Tribeca neighborhood to accommodate company growth, the property owner announced Monday.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/openai-lease-rudin-32-avenue-of-the-americas/",
+      "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-16T16:49:02.000Z"
+      "published_at": "2026-12-21T18:13:01.000Z"
+    },
+    {
+      "headline": "Ashrafs pay $6.6M to MSA Investments for retail in Brownsville",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/ashrafs-pay-6-6m-to-msa-investments-for-retail-in-brownsville/",
+      "section": "pincusco",
+      "retail": true,
+      "published_at": "2026-12-21T13:45:00.000Z"
     },
     {
       "headline": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
@@ -213,13 +258,22 @@
       "published_at": "2026-12-16T17:52:38.000Z"
     },
     {
-      "headline": "Rosenwach Group signs $94M construction loan with S3 for 233-unit project LIC",
+      "headline": "Lefko Capital, Grun Group sign $37.8M loan with Popular Bank for 99-unit project in Bushwick",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/rosenwach-group-signs-94m-construction-loan-with-s3-for-233-unit-project-lic/",
+      "url": "https://www.pincusco.com/lefko-capital-grun-group-sign-37-8m-loan-with-popular-bank-for-99-unit-project-in-bushwick/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-18T16:25:00.000Z"
+      "published_at": "2026-12-21T13:16:00.000Z"
+    },
+    {
+      "headline": "EMP Capital Group signs $166M construction loan with Slate for 335-unit, 4-building complex in Astoria",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/emp-capital-group-signs-166m-construction-loan-with-slate-for-335-unit-4-building-complex-in-astoria/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-21T12:20:00.000Z"
     },
     {
       "headline": "Trump Jr.'s 1789, Terra and Easton Street Land $94 Million Loan to Turn Former Greyhound Racetrack Into Apartments",
@@ -229,33 +283,6 @@
       "section": "traded",
       "retail": false,
       "published_at": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "headline": "Notorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’",
-      "summary": "New Yorkers may hate it, but an international buyer sees something worth millions at 262 Fifth Ave.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/18/real-estate/nyc-tower-blocking-the-empire-state-building-gets-its-first-buyer/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-18T21:51:27.000Z"
-    },
-    {
-      "headline": "NYC landlord faces up to $215K in penalties after turning building into a Polymarket billboard",
-      "summary": "A Nolita building has become an advertising destination, but its owner's history of unpaid signage and construction penalties is mounting.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/18/real-estate/nyc-landlord-faces-125k-in-fines-over-polymarket-ads/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-18T18:06:06.000Z"
-    },
-    {
-      "headline": "NYC lawyers claim they’re working in noxious, unsafe hell amid office-to-apartment conversion: ‘Death from 1,000 cuts’",
-      "summary": "Metro Loft, the developer behind the former Pfizer building that buckled in July, is facing fresh controversy in another part of town.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/18/real-estate/nyc-lawyers-blast-metro-loft-over-101-greenwich-renovation/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-18T11:06:00.000Z"
     },
     {
       "headline": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home",
@@ -274,15 +301,6 @@
       "section": "traded",
       "retail": false,
       "published_at": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "headline": "NYC’s rich and famous are clamoring to live at Billionaires’ Row address — where a home just sold for a $21M profit",
-      "summary": "A bidding war between an AI employee and a hedge fund billionaire reveals what money can — and can’t — buy inside Manhattan’s most coveted condo.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/17/real-estate/nycs-wealthy-are-clamoring-to-live-at-220-central-park-south/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-17T21:12:11.000Z"
     },
     {
       "headline": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
@@ -312,13 +330,13 @@
       "published_at": "2026-12-10T21:16:58.000Z"
     },
     {
-      "headline": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-      "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "headline": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
+      "summary": "A reader is frustrated by a workplace party dress code.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
       "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-19T21:38:35.000Z"
+      "published_at": "2026-12-21T10:01:46.000Z"
     },
     {
       "headline": "Shanna Khan Secures $145M Goldman Sachs Refinancing for Fulton Market Office Tower",
