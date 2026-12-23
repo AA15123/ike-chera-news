@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T17:28:38.975Z",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T17:09:29.158Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.\n\nBH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca: BH Group and Ian Weiner ’s PEBB Enterprises obtained a $22.5 million loan to build two retail buildings as part of the redevelopment of Office Depot ’s headquarters in Boca Raton, Fla.",
-    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nMall CMBS Distress Spreads to 90%-Plus Occupied Properties: Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%.",
-    "new_york_post": "Madison Avenue is Manhattan’s most supercharged development corridor: Madison’s increasingly corporate feel is likely to continue down that road in a time of unprecedented demand for newly minted office space.\n\nNotorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’: New Yorkers may hate it, but an international buyer sees something worth millions at 262 Fifth Ave.",
-    "pincusco": "Iglesia Nueva Temporada pays $2.8M for retail in Ozone Park.\n\nPatriot, Keith Kantrowitz pay $12.5M for retail in Chinatown.",
-    "the_new_york_times": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?: A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.\n\nIt Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.\n\nThey Went Looking for a Rental With the Shortest Possible Commute: Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.",
-    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.",
-    "traded": "Exchange at Wyld Oaks Construction Advances in Apopka, Florida: Exchange at Wyld Oaks will feature 325 apartments with one to three bedrooms, ranging from 740 to 1,310 square feet, and.\n\nReuben Brothers' Century Plaza Promenade Brings Luxury Dining and Retail to Century City: Century Plaza Promenade is a six-acre luxury dining and retail destination at 2025 Avenue of the Stars in Century City,.\n\nRenderings Revealed for Melrose Cornerstone 2, a 20-Story Affordable Housing Development in The Bronx: Melrose Cornerstone 2 at 3116–3124 Third Avenue in The Bronx will feature 215 income-restricted apartments and 6,600 squ.\n\nGrun Group Turns Jamaica Industrial Block Into 990 Rentals Across 10 Buildings: Grun Group is developing a ten-building residential project at 95-04 149th Street, Jamaica, Queens, consisting of 990 re."
+    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nSmall Retailers Want Landlords to Come Looking for Them: The founders of Brooklyn Blooms and Wildlike told ICSC New York attendees they plan to expand, but only into spaces that match their size and customer needs. Both learned from a second store.",
+    "new_york_post": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout: A Bronx tenant said her neighbors’ dogs left her needing therapy, but an appeals court drew a line between personal distress and a legal nuisance.\n\nMadison Avenue is Manhattan’s most supercharged development corridor: Madison’s increasingly corporate feel is likely to continue down that road in a time of unprecedented demand for newly minted office space.",
+    "pincusco": "Haussmann Development signs ground lease valued at $15.3M for likely dev site in LES.\n\nYoel Engel signs $15.6M construction loan for 49-unit project in East Harlem.\n\nPinchus Silberstein signs $12M construction loan for 47-unit project in Arverne.\n\nMordechay Goldman signs $13.6M construction loan for 52-unit project in Highbridge.",
+    "the_new_york_times": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.\n\nThey Went Looking for a Rental With the Shortest Possible Commute: Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.\n\nCan My Condo Board Invest the HOA Fees We Pay?: It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
+    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nWhat to Know About a Brutal Housing Market: Share your questions in the comments and we’ll answer some of them.",
+    "traded": "BH Group and PEBB Enterprises Secure $22.5 Million Loan for Retail Expansion at Office Depot Headquarters in Boca Raton: BH Group and PEBB Enterprises secured a $22.5 million construction loan to develop two retail buildings totaling approxi.\n\nGindi Capital, Isaac Chera and Brittany Bragg Buy Knickerbocker Retail Condo in Times Square for $110 Million.\n\nRFR Lands $78 Million Predevelopment Loan for 75-Story Miami Condo and Hotel Tower: RFR Holding secured $77.5 million in financing from Northwind Group for a 75-story tower at 146 Biscayne Boulevard, whic.\n\nRams’ $10 Billion Woodland Hills Development Fuels Growing Real Estate Interest in Nearby Tarzana: The Los Angeles Rams' $10 billion development in Woodland Hills will include over 3,100 homes, hotels, and entertainment."
   },
   "items": [
     {
@@ -69,13 +69,13 @@
       "published_at": "2026-12-21T17:32:07.000Z"
     },
     {
-      "headline": "The Case for New York Retail — Especially Today — Rests on Compounding Returns",
-      "summary": "In a period defined by global uncertainty, shifting fiscal policy, stock market volatility and persistent uncertainty around interest rates, investors are rediscovering an old truth: A steady compound annual growth rate beats a spectacular return that can’t be repeated. As investors navigate these volatile stock market conditions, they shouldn’t overlook one of the fundamental advantages of commercial real estate: contractual lease revenue.…",
+      "headline": "Lego Resale Store to Open at 81 Washington Street in Dumbo",
+      "summary": "Simon says it’s time to build some Legos . Two Trees Management has signed Simon Says , an independent Lego resale store and community play space, to a 1,830-square-foot, seven-year lease at the base of 81 Washington Street in Brooklyn’s Dumbo neighborhood, the property owner announced this week. The asking rent was not disclosed, but asking rent for retail space in Dumbo ranges between $65 and $175 per square foot, according to the Real Estate Board of New York ’s latest Brooklyn retail report.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/new-york-retail-compounding-return/",
+      "url": "https://commercialobserver.com/2026/12/lego-simon-says-lease-81-washington-street-dumbo/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-09T15:00:41.000Z"
+      "published_at": "2026-12-22T17:46:07.000Z"
     },
     {
       "headline": "Lowe’s Subsidiary Leases 110K-SF Industrial Facility in Maspeth, Queens",
@@ -123,6 +123,15 @@
       "published_at": "2026-12-10T13:24:23.000Z"
     },
     {
+      "headline": "BH Group and PEBB Enterprises Secure $22.5 Million Loan for Retail Expansion at Office Depot Headquarters in Boca Raton",
+      "summary": "BH Group and PEBB Enterprises secured a $22.5 million construction loan to develop two retail buildings totaling approxi…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/bh-group-and-pebb-enterprises-secure-22-5-million-loan-for-retail-expansion-at-office-depot-headquarters-in-boca-raton/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-12-22T00:00:00.000Z"
+    },
+    {
       "headline": "RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up",
       "summary": "Wyton Developers has secured $99 million in bridge debt to finance the completion and lease-up of Bower Brooklyn , a 13-story, 229-unit multifamily complex in Cypress Hills, Brooklyn, Commercial Observer can first report. RXR provided the loan through its new credit platform, RXR Credit Solutions , a debt financing arm that has originated more than $3.2 billion in debt and equity over the past 12 months. Galaxy Capital ’s Henry Bodek arranged the transaction.…",
       "source": "Commercial Observer",
@@ -132,22 +141,13 @@
       "published_at": "2026-12-22T16:26:40.000Z"
     },
     {
-      "headline": "Marketing Agency Tinuiti Takes 29K SF at 5 Penn Plaza",
-      "summary": "Marketing agency Tinuiti is moving its offices to the heart of Manhattan’s Penn District. The firm secured a 29,222-square-foot lease at Haymes Investment Company ’s 5 Penn Plaza , Commercial Observer has learned. The 650,329-square-foot office tower is directly across from Pennsylvania Station and Madison Square Garden . The firm will relocate to 5 Penn from Empire State Realty Trust ’s 111 West 33rd Street , just two blocks east. Its new offices encompass the entire 14th floor of the 26-story tower.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/tinuiti-haymes-investment-5-penn-plaza-lease/",
-      "section": "commercial_observer",
+      "headline": "Haussmann Development signs ground lease valued at $15.3M for likely dev site in LES",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/haussmann-development-signs-ground-lease-valued-at-15-3m-for-likely-dev-site-in-les/",
+      "section": "pincusco",
       "retail": true,
-      "published_at": "2026-12-21T17:45:26.000Z"
-    },
-    {
-      "headline": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
-      "summary": "Bluestone Lane , an Australian-inspired artisanal coffee shop and cafe chain, is coming to Manhattan’s Financial District. The coffee shop has inked a 12-year, 2,729-square-foot lease at 25 Water Street , also known as SoMA , landlord GFP Development announced Tuesday. 25 Water Street was formerly the office space for publications including the New York Daily News and National Enquirer , but has since been converted into a 1,320-unit luxury rental property.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/bluestone-lane-lease-25-water-street-soma/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-08T19:29:57.000Z"
+      "published_at": "2026-12-23T12:00:00.000Z"
     },
     {
       "headline": "Engineering Firm WSP Renews 131K SF at Vornado’s Penn 1",
@@ -159,40 +159,31 @@
       "published_at": "2026-12-22T15:36:00.000Z"
     },
     {
-      "headline": "Drone Maker Expands Maryland Headquarters to Nearly 100K SF",
-      "summary": "Platform Aerospace is expanding its corporate headquarters to nearly 100,000 square feet at a 140-acre mixed-use development in southern Maryland owned by St. John Properties . The aerospace and defense contractor has expanded its manufacturing, engineering and office operations at the Lexington Exchange business park in California, Md., in St. Mary’s County. The company wants to add hundreds of employees over the next several years, according to St. John Properties.…",
+      "headline": "Inspire Brands’ Dunkin’ and Baskin-Robbins at Two Ends of NYC Chain Retail in 2026",
+      "summary": "Two Inspire Brands chains have seen very different growth — or lack thereof — trajectories in New York City in 2026. A new report from the Center for an Urban Future found that while Dunkin’ was the fastest-growing chain in the five boroughs, ice cream shop Baskin-Robbins lost the highest number of storefronts over the course of the year.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/platform-aerospace-st-john-properties-maryland/",
+      "url": "https://commercialobserver.com/2026/12/inspire-brands-dunkin-baskin-robbins-retail-chain-closures/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-21T19:20:01.000Z"
+      "published_at": "2026-12-22T20:49:57.000Z"
     },
     {
-      "headline": "Exchange at Wyld Oaks Construction Advances in Apopka, Florida",
-      "summary": "Exchange at Wyld Oaks will feature 325 apartments with one to three bedrooms, ranging from 740 to 1,310 square feet, and…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/exchange-at-wyld-oaks-construction-advances-in-apopka-florida/",
-      "section": "traded",
+      "headline": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout",
+      "summary": "A Bronx tenant said her neighbors’ dogs left her needing therapy, but an appeals court drew a line between personal distress and a legal nuisance.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/22/real-estate/nyc-woman-loses-6474-court-award-over-neighbors-barking-dogs/",
+      "section": "new_york_post",
       "retail": true,
-      "published_at": "2026-12-21T00:00:00.000Z"
+      "published_at": "2026-12-22T20:11:01.000Z"
     },
     {
-      "headline": "Mall CMBS Distress Spreads to 90%-Plus Occupied Properties",
-      "summary": "Malls with 88% to 96% occupancy, including Macerich’s Fashion Fair and GGP’s Pembroke Lakes, have landed in special servicing or default as loans mature. About $16.4 billion of mall-backed CMBS hits hard maturity within three years, much of it originated near 3% rates and now facing refinancing near 7%. Owners will likely need fresh equity to refinance, and some well-tenanted malls may trade below past valuations, though few expect mass closures.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/mall-cmbs-distress-spreads-to-90-plus-occupied-properties/",
-      "section": "cre_daily",
+      "headline": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City",
+      "summary": "Ultra Robotics , a Brooklyn-based startup that builds artificial intelligence-powered robots, has nearly quadrupled its footprint at Brooklyn’s Industry City , Commercial Observer has learned. The company signed a new 10-year deal to expand from 7,700 square feet to 30,507 square feet in Building 3 at the 35-acre creative campus in Sunset Park, according to the landlord. Asking rent was in the range of $35 to $40 per square foot.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/",
+      "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-09T17:03:01.000Z"
-    },
-    {
-      "headline": "Entertainment Experience Evolution 2027",
-      "summary": "Entertainment Experience Evolution examines how entertainment and dining can enhance shopping centers, mixed-use projects and other destinations. The conference brings together retail owners, developers, operators, lenders and design professionals to discuss experience-led development and commercial performance.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/events/entertainment-experience-evolution-2027/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-09T16:44:53.000Z"
+      "published_at": "2026-12-22T15:00:18.000Z"
     },
     {
       "headline": "Small Retailers Want Landlords to Come Looking for Them",
@@ -213,58 +204,76 @@
       "published_at": "2026-12-14T19:52:14.000Z"
     },
     {
-      "headline": "Iglesia Nueva Temporada pays $2.8M for retail in Ozone Park",
+      "headline": "Prime Retail Corridors Run Short of Space as Brands Buy In",
+      "summary": "A lack of available storefronts is now the main constraint across 47 North American prime shopping streets, shifting store openings toward corridors with more room. SoHo, Union Square/Flatiron and Michigan Avenue drew about one in five openings, while SoHo asking rents jumped 26% year over year. Luxury houses and other retailers keep buying their own buildings, and landlords are adding nearby supply as luxury demand spreads beyond New York, Los Angeles and Miami.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/prime-retail-corridors-run-short-of-space-as-brands-buy-in/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-10T17:10:15.000Z"
+    },
+    {
+      "headline": "Store Openings Outpace Closures by 1,240 Stores in 2026",
+      "summary": "Announced store openings topped closures by about 1,240 through Dec. 14, close to twice the margin at the same point in 2025 and the best balance in several years. Five chains made up nearly 60% of closures: GameStop, 7-Eleven, The Children’s Place, Francesca’s and Family Dollar. Discount, convenience and auto parts retailers led the openings. With retail vacancy at 4.3% and little being built, space left behind by failing chains has become an important source of supply for growing ones.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/store-openings-outpace-closures-by-1240-stores-in-2026/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-22T17:21:10.000Z"
+    },
+    {
+      "headline": "Gindi Capital, Isaac Chera and Brittany Bragg Buy Knickerbocker Retail Condo in Times Square for $110 Million",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "Traded",
+      "url": "https://traded.co/blog/gindi-capital-isaac-chera-and-brittany-bragg-buy-knickerbocker-retail-condo-in-times-square-for-110-million/",
+      "section": "traded",
+      "retail": true,
+      "published_at": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "headline": "Yoel Engel signs $15.6M construction loan for 49-unit project in East Harlem",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/iglesia-nueva-temporada-pays-2-8m-for-retail-in-ozone-park/",
+      "url": "https://www.pincusco.com/yoel-engel-signs-15-6m-construction-loan-for-49-unit-project-in-east-harlem/",
       "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-22T15:29:00.000Z"
+      "retail": false,
+      "published_at": "2026-12-23T13:54:00.000Z"
     },
     {
-      "headline": "Patriot, Keith Kantrowitz pay $12.5M for retail in Chinatown",
+      "headline": "Pinchus Silberstein signs $12M construction loan for 47-unit project in Arverne",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/patriot-keith-kantrowitz-pay-12-5m-for-retail-in-chinatown/",
+      "url": "https://www.pincusco.com/pinchus-silberstein-signs-12m-construction-loan-for-47-unit-project-in-arverne/",
       "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-22T14:42:00.000Z"
+      "retail": false,
+      "published_at": "2026-12-23T13:38:00.000Z"
     },
     {
-      "headline": "Reuben Brothers' Century Plaza Promenade Brings Luxury Dining and Retail to Century City",
-      "summary": "Century Plaza Promenade is a six-acre luxury dining and retail destination at 2025 Avenue of the Stars in Century City,…",
+      "headline": "Mordechay Goldman signs $13.6M construction loan for 52-unit project in Highbridge",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/mordechay-goldman-signs-13-6m-construction-loan-for-52-unit-project-in-highbridge/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-23T13:13:00.000Z"
+    },
+    {
+      "headline": "Westbridge Realty signs $16.5M construction loan for 64-unit project in Claremont Village",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/westbridge-realty-signs-16-5m-construction-loan-for-64-unit-project-in-claremont-village/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-23T12:58:00.000Z"
+    },
+    {
+      "headline": "RFR Lands $78 Million Predevelopment Loan for 75-Story Miami Condo and Hotel Tower",
+      "summary": "RFR Holding secured $77.5 million in financing from Northwind Group for a 75-story tower at 146 Biscayne Boulevard, whic…",
       "source": "Traded",
-      "url": "https://traded.co/blog/reuben-brothers-century-plaza-promenade-brings-luxury-dining-and-retail-to-century-city/",
-      "section": "traded",
-      "retail": true,
-      "published_at": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "headline": "It Turns Out Your Apartment Is Illegal. What Rights Do You Have?",
-      "summary": "A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.html",
-      "section": "the_new_york_times",
-      "retail": true,
-      "published_at": "2026-12-12T10:01:13.000Z"
-    },
-    {
-      "headline": "Renderings Revealed for Melrose Cornerstone 2, a 20-Story Affordable Housing Development in The Bronx",
-      "summary": "Melrose Cornerstone 2 at 3116–3124 Third Avenue in The Bronx will feature 215 income-restricted apartments and 6,600 squ…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/renderings-revealed-for-melrose-cornerstone-2-a-20-story-affordable-housing-development-in-the-bronx/",
+      "url": "https://traded.co/blog/rfr-lands-78-million-predevelopment-loan-for-75-story-miami-condo-and-hotel-tower/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "headline": "Grun Group Turns Jamaica Industrial Block Into 990 Rentals Across 10 Buildings",
-      "summary": "Grun Group is developing a ten-building residential project at 95-04 149th Street, Jamaica, Queens, consisting of 990 re…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/grun-group-turns-jamaica-industrial-block-into-990-rentals-across-10-buildings/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-21T00:00:00.000Z"
+      "published_at": "2026-12-22T00:00:00.000Z"
     },
     {
       "headline": "Madison Avenue is Manhattan’s most supercharged development corridor",
@@ -274,15 +283,6 @@
       "section": "new_york_post",
       "retail": false,
       "published_at": "2026-12-20T19:29:50.000Z"
-    },
-    {
-      "headline": "Notorious NYC tower blocking the Empire State Building finally lands its first buyer: ‘everyone expected this to be a turd’",
-      "summary": "New Yorkers may hate it, but an international buyer sees something worth millions at 262 Fifth Ave.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/18/real-estate/nyc-tower-blocking-the-empire-state-building-gets-its-first-buyer/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-18T21:51:27.000Z"
     },
     {
       "headline": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home",
@@ -312,6 +312,15 @@
       "published_at": "2026-12-15T10:30:00.000Z"
     },
     {
+      "headline": "Rams’ $10 Billion Woodland Hills Development Fuels Growing Real Estate Interest in Nearby Tarzana",
+      "summary": "The Los Angeles Rams' $10 billion development in Woodland Hills will include over 3,100 homes, hotels, and entertainment…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/rams-10-billion-woodland-hills-development-fuels-growing-real-estate-interest-in-nearby-tarzana/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-22T00:00:00.000Z"
+    },
+    {
       "headline": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
       "summary": "A reader is frustrated by a workplace party dress code.",
       "source": "The New York Times",
@@ -328,6 +337,24 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-15T15:30:37.000Z"
+    },
+    {
+      "headline": "What to Know About a Brutal Housing Market",
+      "summary": "Share your questions in the comments and we’ll answer some of them.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/economy/housing/what-to-know-about-a-brutal-housing-market-026141db?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "headline": "Can My Condo Board Invest the HOA Fees We Pay?",
+      "summary": "It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-19T10:01:21.000Z"
     }
   ]
 }
