@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T17:09:29.158Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T17:09:23.469Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.\n\nBH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca: BH Group and Ian Weiner ’s PEBB Enterprises obtained a $22.5 million loan to build two retail buildings as part of the redevelopment of Office Depot ’s headquarters in Boca Raton, Fla.",
+    "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.\n\nSpear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens: Spear Physical Therapy has signed a 10-year, 3,000-square-foot lease for what will be its second Long Island City, Queens, location, Commercial Observer has learned. The physical therapy service, which has another location near Long Island City’s Court Square, was one of two leases for the entire retail component of.",
     "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nSmall Retailers Want Landlords to Come Looking for Them: The founders of Brooklyn Blooms and Wildlike told ICSC New York attendees they plan to expand, but only into spaces that match their size and customer needs. Both learned from a second store.",
-    "new_york_post": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout: A Bronx tenant said her neighbors’ dogs left her needing therapy, but an appeals court drew a line between personal distress and a legal nuisance.\n\nMadison Avenue is Manhattan’s most supercharged development corridor: Madison’s increasingly corporate feel is likely to continue down that road in a time of unprecedented demand for newly minted office space.",
-    "pincusco": "Haussmann Development signs ground lease valued at $15.3M for likely dev site in LES.\n\nYoel Engel signs $15.6M construction loan for 49-unit project in East Harlem.\n\nPinchus Silberstein signs $12M construction loan for 47-unit project in Arverne.\n\nMordechay Goldman signs $13.6M construction loan for 52-unit project in Highbridge.",
-    "the_new_york_times": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.\n\nThey Went Looking for a Rental With the Shortest Possible Commute: Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.\n\nCan My Condo Board Invest the HOA Fees We Pay?: It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
-    "the_wall_street_journal": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals: The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.\n\nManhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nWhat to Know About a Brutal Housing Market: Share your questions in the comments and we’ll answer some of them.",
-    "traded": "BH Group and PEBB Enterprises Secure $22.5 Million Loan for Retail Expansion at Office Depot Headquarters in Boca Raton: BH Group and PEBB Enterprises secured a $22.5 million construction loan to develop two retail buildings totaling approxi.\n\nGindi Capital, Isaac Chera and Brittany Bragg Buy Knickerbocker Retail Condo in Times Square for $110 Million.\n\nRFR Lands $78 Million Predevelopment Loan for 75-Story Miami Condo and Hotel Tower: RFR Holding secured $77.5 million in financing from Northwind Group for a 75-story tower at 146 Biscayne Boulevard, whic.\n\nRams’ $10 Billion Woodland Hills Development Fuels Growing Real Estate Interest in Nearby Tarzana: The Los Angeles Rams' $10 billion development in Woodland Hills will include over 3,100 homes, hotels, and entertainment."
+    "new_york_post": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout: A Bronx tenant said her neighbors’ dogs left her needing therapy, but an appeals court drew a line between personal distress and a legal nuisance.\n\nTimes Square hotel rooms are going for nearly 6 times their January rates on New Year’s Eve — a ball-drop view isn’t certain: Even familiar hotel chains are commanding luxury prices for the midnight festivities. See how much a room near the action will set you back.\n\nZillow facing class-action suit for allegedly steering clients to its mortgage lender — resulting in higher fees: A federal judge has cleared the path for a class-action lawsuit against Zillow after its real estate agents reportedly pushed clients to use the site’s in-house mortgage lending business — resulting in higher loan costs for customers.\n\nRams’ $10 billion village project already driving up home prices in nearby LA neighborhood: The Rams' $10 billion Woodland Hills development is driving up home prices in nearby neighborhood.",
+    "pincusco": "Columbia University files two plans with 41 units in Harlem on land owned since 2008.\n\nMordechai Schwimmer files plans for 198 units in Chelsea on Bernstein-owned parcels.\n\nJoel Steinmetz files plans for 51 units in Highbridge.",
+    "the_new_york_times": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.\n\nCan My Condo Board Invest the HOA Fees We Pay?: It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
+    "the_wall_street_journal": "Manhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nWhat to Know About a Brutal Housing Market: Share your questions in the comments and we’ll answer some of them.",
+    "traded": "Five Points Reveals Golden Crown on 52-Story Fifth Avenue Tower With Just 26 Condos: The 52-story skyscraper at 262 Fifth Avenue will have 26 condominiums averaging 3,200 square feet, with completion expec.\n\nPMG and LNDMRK Top Out Airbnb-Friendly Wynwood Condos Backed by $126 Million Construction Loan: Twenty Sixth & 2nd Wynwood Residences, an eight-story mixed-use development, is under construction at 2600 NW 2nd Avenue.\n\nInsurance Giant John Hancock and Holland Partner Group Plan $109 Million San Francisco Apartment Tower: John Hancock Life Insurance Company and Holland Partner Group propose a 30-story tower at 95 Hawthorne Street in San Fra.\n\n66-Unit Apartment Development Proposed in Echo Park: South Park Group is proposing a seven-story apartment building with 66 residences at 324 North Douglas Street in Echo Pa."
   },
   "items": [
     {
@@ -42,15 +42,6 @@
       "published_at": "2026-12-11T21:39:29.000Z"
     },
     {
-      "headline": "BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca",
-      "summary": "BH Group and Ian Weiner ’s PEBB Enterprises obtained a $22.5 million loan to build two retail buildings as part of the redevelopment of Office Depot ’s headquarters in Boca Raton, Fla. Barnett Capital provided the construction debt for the retail component, which will total about 21,500 square feet across a nearly 2-acre site, the sponsors announced. The footprint is approximately half the retail space originally envisioned, though a 36,000-square-foot gym leased to Equinox is already under construction.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/bh-group-pebb-enterprises-office-depot-hq-boca-raton/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-21T22:00:23.000Z"
-    },
-    {
       "headline": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
       "summary": "Spear Physical Therapy has signed a 10-year, 3,000-square-foot lease for what will be its second Long Island City, Queens, location, Commercial Observer has learned. The physical therapy service, which has another location near Long Island City’s Court Square, was one of two leases for the entire retail component of the newly developed 49-18 Vernon Boulevard , a mixed-use property with 19 apartments, according to landlord broker Igloo .…",
       "source": "Commercial Observer",
@@ -76,15 +67,6 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-22T17:46:07.000Z"
-    },
-    {
-      "headline": "Lowe’s Subsidiary Leases 110K-SF Industrial Facility in Maspeth, Queens",
-      "summary": "Foundational Building Materials , a construction materials distributor and subsidiary of retailer Lowe’s , has secured a rare 7-acre industrial property in western Queens. The distributor signed a 21-year deal to lease 58-40 Borden Avenue , Commercial Observer has learned. The site, located within the Maspeth community’s industrial corridor, houses a 110,425-square-foot warehouse facility, as well as parking for more than 200 vehicles.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/foundational-building-materials-lease-58-40-borden-avenue-lowes/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-21T19:50:34.000Z"
     },
     {
       "headline": "Philadelphia Shopping Centers Hit $704M as Big Money Buys In",
@@ -114,49 +96,22 @@
       "published_at": "2026-12-15T17:40:47.000Z"
     },
     {
-      "headline": "Sea Salt Restaurant to Open at 107 East 34th Street in Murray Hill",
-      "summary": "Mediterranean restaurant Sea Salt is bringing a new eatery to Manhattan’s Murray HIll neighborhood. The business has inked a 3,358-square-foot lease at 107 East 34th Street , the former home of the shuttered Croatian and Italian restaurant Villa Berulia. Sea Salt — which has another location on the Upper East Side at 1123 First Avenue — will occupy 2,508 square feet on the ground floor of the 20-story apartment building and 850 square feet of basement space, Vantage Real Estate Advisors , the brokers for the…",
+      "headline": "Simpson Thacher & Bartlett Takes 180K SF at Historic D.C. Office",
+      "summary": "International law firm Simpson Thacher & Bartlett is more than quadrupling its footprint in Washington, D.C., after signing a lease for 180,000 square feet in one of the District’s biggest office deals this year. The firm will take most of the historic 203,000-square-foot building at 1445 New York Avenue NW , about a quarter-mile from the White House , CoStar reported. An affiliate of Pontegadea , the investment firm controlled by Spanish billionaire and Zara co-founder Amancio Ortega , owns the building.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/sea-salt-107-east-34th-street-murray-hill/",
+      "url": "https://commercialobserver.com/2026/12/simpson-thacher-bartlett-dc-1445-new-york-avenue/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-10T13:24:23.000Z"
+      "published_at": "2026-12-23T21:35:12.000Z"
     },
     {
-      "headline": "BH Group and PEBB Enterprises Secure $22.5 Million Loan for Retail Expansion at Office Depot Headquarters in Boca Raton",
-      "summary": "BH Group and PEBB Enterprises secured a $22.5 million construction loan to develop two retail buildings totaling approxi…",
+      "headline": "Five Points Reveals Golden Crown on 52-Story Fifth Avenue Tower With Just 26 Condos",
+      "summary": "The 52-story skyscraper at 262 Fifth Avenue will have 26 condominiums averaging 3,200 square feet, with completion expec…",
       "source": "Traded",
-      "url": "https://traded.co/blog/bh-group-and-pebb-enterprises-secure-22-5-million-loan-for-retail-expansion-at-office-depot-headquarters-in-boca-raton/",
+      "url": "https://traded.co/blog/five-points-reveals-golden-crown-on-52-story-fifth-avenue-tower-with-just-26-condos/",
       "section": "traded",
       "retail": true,
-      "published_at": "2026-12-22T00:00:00.000Z"
-    },
-    {
-      "headline": "RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up",
-      "summary": "Wyton Developers has secured $99 million in bridge debt to finance the completion and lease-up of Bower Brooklyn , a 13-story, 229-unit multifamily complex in Cypress Hills, Brooklyn, Commercial Observer can first report. RXR provided the loan through its new credit platform, RXR Credit Solutions , a debt financing arm that has originated more than $3.2 billion in debt and equity over the past 12 months. Galaxy Capital ’s Henry Bodek arranged the transaction.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/rxr-credit-solutions-99m-bridge-debt-bower-brooklyn/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-22T16:26:40.000Z"
-    },
-    {
-      "headline": "Haussmann Development signs ground lease valued at $15.3M for likely dev site in LES",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/haussmann-development-signs-ground-lease-valued-at-15-3m-for-likely-dev-site-in-les/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-23T12:00:00.000Z"
-    },
-    {
-      "headline": "Engineering Firm WSP Renews 131K SF at Vornado’s Penn 1",
-      "summary": "WSP , a Montreal-based engineering firm, has renewed its 131,000-square-foot lease at Vornado Realty Trust ’s Penn 1 office building at 250 West 34th Street , the landlord confirmed to Commercial Observer. The tenant, which designs, plans and manages engineering projects, occupies space across the 57-story Midtown building’s entire fourth floor as well as part of the fifth floor. The asking rent was $105 per square foot. The length of the lease was not immediately available.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/wsp-renews-lease-vornado-penn-1/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-22T15:36:00.000Z"
+      "published_at": "2026-12-23T00:00:00.000Z"
     },
     {
       "headline": "Inspire Brands’ Dunkin’ and Baskin-Robbins at Two Ends of NYC Chain Retail in 2026",
@@ -175,15 +130,6 @@
       "section": "new_york_post",
       "retail": true,
       "published_at": "2026-12-22T20:11:01.000Z"
-    },
-    {
-      "headline": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City",
-      "summary": "Ultra Robotics , a Brooklyn-based startup that builds artificial intelligence-powered robots, has nearly quadrupled its footprint at Brooklyn’s Industry City , Commercial Observer has learned. The company signed a new 10-year deal to expand from 7,700 square feet to 30,507 square feet in Building 3 at the 35-acre creative campus in Sunset Park, according to the landlord. Asking rent was in the range of $35 to $40 per square foot.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-22T15:00:18.000Z"
     },
     {
       "headline": "Small Retailers Want Landlords to Come Looking for Them",
@@ -213,6 +159,15 @@
       "published_at": "2026-12-10T17:10:15.000Z"
     },
     {
+      "headline": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
+      "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to the Palmetto Expressway in Hialeah. The Santa Monica, Calif.-based firm purchased the asset with Sandeep Mathrani ’s Atlas Hill Real Estate and Waterfall Asset Management , which each own a 12.5 percent stake in the joint venture, according to Macerich.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-23T18:30:34.000Z"
+    },
+    {
       "headline": "Store Openings Outpace Closures by 1,240 Stores in 2026",
       "summary": "Announced store openings topped closures by about 1,240 through Dec. 14, close to twice the margin at the same point in 2025 and the best balance in several years. Five chains made up nearly 60% of closures: GameStop, 7-Eleven, The Children’s Place, Francesca’s and Family Dollar. Discount, convenience and auto parts retailers led the openings. With retail vacancy at 4.3% and little being built, space left behind by failing chains has become an important source of supply for growing ones.…",
       "source": "CRE Daily",
@@ -222,67 +177,13 @@
       "published_at": "2026-12-22T17:21:10.000Z"
     },
     {
-      "headline": "Gindi Capital, Isaac Chera and Brittany Bragg Buy Knickerbocker Retail Condo in Times Square for $110 Million",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "headline": "PMG and LNDMRK Top Out Airbnb-Friendly Wynwood Condos Backed by $126 Million Construction Loan",
+      "summary": "Twenty Sixth & 2nd Wynwood Residences, an eight-story mixed-use development, is under construction at 2600 NW 2nd Avenue…",
       "source": "Traded",
-      "url": "https://traded.co/blog/gindi-capital-isaac-chera-and-brittany-bragg-buy-knickerbocker-retail-condo-in-times-square-for-110-million/",
-      "section": "traded",
-      "retail": true,
-      "published_at": "2026-12-22T00:00:00.000Z"
-    },
-    {
-      "headline": "Yoel Engel signs $15.6M construction loan for 49-unit project in East Harlem",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/yoel-engel-signs-15-6m-construction-loan-for-49-unit-project-in-east-harlem/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-23T13:54:00.000Z"
-    },
-    {
-      "headline": "Pinchus Silberstein signs $12M construction loan for 47-unit project in Arverne",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/pinchus-silberstein-signs-12m-construction-loan-for-47-unit-project-in-arverne/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-23T13:38:00.000Z"
-    },
-    {
-      "headline": "Mordechay Goldman signs $13.6M construction loan for 52-unit project in Highbridge",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/mordechay-goldman-signs-13-6m-construction-loan-for-52-unit-project-in-highbridge/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-23T13:13:00.000Z"
-    },
-    {
-      "headline": "Westbridge Realty signs $16.5M construction loan for 64-unit project in Claremont Village",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/westbridge-realty-signs-16-5m-construction-loan-for-64-unit-project-in-claremont-village/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-23T12:58:00.000Z"
-    },
-    {
-      "headline": "RFR Lands $78 Million Predevelopment Loan for 75-Story Miami Condo and Hotel Tower",
-      "summary": "RFR Holding secured $77.5 million in financing from Northwind Group for a 75-story tower at 146 Biscayne Boulevard, whic…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/rfr-lands-78-million-predevelopment-loan-for-75-story-miami-condo-and-hotel-tower/",
+      "url": "https://traded.co/blog/pmg-and-lndmrk-top-out-airbnb-friendly-wynwood-condos-backed-by-126-million-construction-loan/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-22T00:00:00.000Z"
-    },
-    {
-      "headline": "Madison Avenue is Manhattan’s most supercharged development corridor",
-      "summary": "Madison’s increasingly corporate feel is likely to continue down that road in a time of unprecedented demand for newly minted office space.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/20/business/madison-avenue-is-manhattans-most-supercharged-development-corridor/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-20T19:29:50.000Z"
+      "published_at": "2026-12-23T00:00:00.000Z"
     },
     {
       "headline": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home",
@@ -294,15 +195,6 @@
       "published_at": "2026-12-18T10:01:45.000Z"
     },
     {
-      "headline": "A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
-      "summary": "The full-floor residence at Extell’s Upper West Side tower is the second roughly $73 million deal this week, signaling steady demand despite the new pied-à-terre tax.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/extell-upper-west-side-condo-996b9922?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
-      "retail": false,
-      "published_at": "2026-12-16T21:00:00.000Z"
-    },
-    {
       "headline": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
       "summary": "Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.",
       "source": "The Wall Street Journal",
@@ -312,13 +204,85 @@
       "published_at": "2026-12-15T10:30:00.000Z"
     },
     {
-      "headline": "Rams’ $10 Billion Woodland Hills Development Fuels Growing Real Estate Interest in Nearby Tarzana",
-      "summary": "The Los Angeles Rams' $10 billion development in Woodland Hills will include over 3,100 homes, hotels, and entertainment…",
+      "headline": "Columbia University files two plans with 41 units in Harlem on land owned since 2008",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/columbia-university-files-two-plans-with-41-units-in-harlem-on-land-owned-since-2008/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-24T14:48:00.000Z"
+    },
+    {
+      "headline": "Mordechai Schwimmer files plans for 198 units in Chelsea on Bernstein-owned parcels",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/mordechai-schwimmer-files-plans-for-198-units-in-chelsea-on-bernstein-owned-parcels/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-24T14:09:00.000Z"
+    },
+    {
+      "headline": "Times Square hotel rooms are going for nearly 6 times their January rates on New Year’s Eve — a ball-drop view isn’t certain",
+      "summary": "Even familiar hotel chains are commanding luxury prices for the midnight festivities. See how much a room near the action will set you back.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/23/real-estate/times-square-hotel-prices-soar-nearly-sixfold-on-new-years-eve/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-23T21:34:34.000Z"
+    },
+    {
+      "headline": "Zillow facing class-action suit for allegedly steering clients to its mortgage lender — resulting in higher fees",
+      "summary": "A federal judge has cleared the path for a class-action lawsuit against Zillow after its real estate agents reportedly pushed clients to use the site’s in-house mortgage lending business — resulting in higher loan costs for customers. US District Judge James Robart in Seattle said homebuyers had “plausibly alleged” that Zillow rewarded its partner real...",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/23/business/zillow-facing-class-action-suit-for-allegedly-steering-clients-to-its-mortgage-lender-resulting-in-higher-fees/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-23T21:02:45.000Z"
+    },
+    {
+      "headline": "Joel Steinmetz files plans for 51 units in Highbridge",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/joel-steinmetz-files-plans-for-51-units-in-highbridge/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-23T14:40:00.000Z"
+    },
+    {
+      "headline": "Insurance Giant John Hancock and Holland Partner Group Plan $109 Million San Francisco Apartment Tower",
+      "summary": "John Hancock Life Insurance Company and Holland Partner Group propose a 30-story tower at 95 Hawthorne Street in San Fra…",
       "source": "Traded",
-      "url": "https://traded.co/blog/rams-10-billion-woodland-hills-development-fuels-growing-real-estate-interest-in-nearby-tarzana/",
+      "url": "https://traded.co/blog/insurance-giant-john-hancock-and-holland-partner-group-plan-109-million-san-francisco-apartment-tower/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-22T00:00:00.000Z"
+      "published_at": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "headline": "66-Unit Apartment Development Proposed in Echo Park",
+      "summary": "South Park Group is proposing a seven-story apartment building with 66 residences at 324 North Douglas Street in Echo Pa…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/66-unit-apartment-development-proposed-in-echo-park/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "headline": "Google Files Plans for 268,000-Square-Foot Office Development in Playa Vista, Los Angeles",
+      "summary": "Google has filed a development application for a three-story, approximately 268,000-square-foot office and production su…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/google-files-plans-for-268-000-square-foot-office-development-in-playa-vista-los-angeles/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "headline": "Rams’ $10 billion village project already driving up home prices in nearby LA neighborhood",
+      "summary": "The Rams' $10 billion Woodland Hills development is driving up home prices in nearby neighborhood.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/21/sports/rams-10-billion-project-driving-up-home-prices-la-neighborhood/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-21T21:13:16.000Z"
     },
     {
       "headline": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
@@ -328,15 +292,6 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-21T10:01:46.000Z"
-    },
-    {
-      "headline": "They Went Looking for a Rental With the Shortest Possible Commute",
-      "summary": "Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/realestate/renting-is-worth-it-when-you-have-a-60-second-commute.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-15T15:30:37.000Z"
     },
     {
       "headline": "What to Know About a Brutal Housing Market",
