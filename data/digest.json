@@ -1,16 +1,16 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T17:09:23.469Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T17:10:39.382Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .\n\nGap Renews 16K-SF Store at 5 Grand Central East: Gap has renewed its 15,942-square-foot lease at the Durst Organization ’s 5 Grand Central East , where it has occupied the prime retail corner since 1992, Commercial Observer has learned. The store at 655 Third Avenue includes 8,421 square feet on the ground floor and 7,363 square feet on the lower level.\n\nSpear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens: Spear Physical Therapy has signed a 10-year, 3,000-square-foot lease for what will be its second Long Island City, Queens, location, Commercial Observer has learned. The physical therapy service, which has another location near Long Island City’s Court Square, was one of two leases for the entire retail component of.",
-    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nSmall Retailers Want Landlords to Come Looking for Them: The founders of Brooklyn Blooms and Wildlike told ICSC New York attendees they plan to expand, but only into spaces that match their size and customer needs. Both learned from a second store.",
-    "new_york_post": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout: A Bronx tenant said her neighbors’ dogs left her needing therapy, but an appeals court drew a line between personal distress and a legal nuisance.\n\nTimes Square hotel rooms are going for nearly 6 times their January rates on New Year’s Eve — a ball-drop view isn’t certain: Even familiar hotel chains are commanding luxury prices for the midnight festivities. See how much a room near the action will set you back.\n\nZillow facing class-action suit for allegedly steering clients to its mortgage lender — resulting in higher fees: A federal judge has cleared the path for a class-action lawsuit against Zillow after its real estate agents reportedly pushed clients to use the site’s in-house mortgage lending business — resulting in higher loan costs for customers.\n\nRams’ $10 billion village project already driving up home prices in nearby LA neighborhood: The Rams' $10 billion Woodland Hills development is driving up home prices in nearby neighborhood.",
+    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nFood Sales Fuel a Convenience Store Acquisition Spree: Convenience store chains including Circle K, Casey’s, BP, RaceTrac and Shell are buying rivals and building bigger stores to grow higher-margin food sales. Buc-ee’s drew 31% of daily visits at lunchtime in early 2026 and grew traffic 7.6%, while 7-Eleven and Circle K were the only tracked chains to lose visits.\n\nRetail Foot Traffic Slips 1.5% as November Sales Jump 6.4%: Store visits fell 1.5% from a year earlier in November while retail sales climbed 6.4%, as online spending jumped 14.6% on Black Friday and Cyber Monday deals. Hobby, gift and craft stores led major retail categories with an 11.9% gain in visits.",
+    "new_york_post": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout: A Bronx tenant said her neighbors’ dogs left her needing therapy, but an appeals court drew a line between personal distress and a legal nuisance.\n\nTimes Square hotel rooms are going for nearly 6 times their January rates on New Year’s Eve — a ball-drop view isn’t certain: Even familiar hotel chains are commanding luxury prices for the midnight festivities. See how much a room near the action will set you back.\n\nZillow facing class-action suit for allegedly steering clients to its mortgage lender — resulting in higher fees: A federal judge has cleared the path for a class-action lawsuit against Zillow after its real estate agents reportedly pushed clients to use the site’s in-house mortgage lending business — resulting in higher loan costs for customers.",
     "pincusco": "Columbia University files two plans with 41 units in Harlem on land owned since 2008.\n\nMordechai Schwimmer files plans for 198 units in Chelsea on Bernstein-owned parcels.\n\nJoel Steinmetz files plans for 51 units in Highbridge.",
-    "the_new_york_times": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.\n\nCan My Condo Board Invest the HOA Fees We Pay?: It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
-    "the_wall_street_journal": "Manhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nWhat to Know About a Brutal Housing Market: Share your questions in the comments and we’ll answer some of them.",
+    "the_new_york_times": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\nDo I Have to Wear an Ugly Holiday Sweater to My Office Party?: A reader is frustrated by a workplace party dress code.\n\nClint Eastwood’s Parallel Career as a Real Estate Developer: Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.\n\nHigh Housing Costs Are Giving Rise to Multigenerational Living: Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+    "the_wall_street_journal": "Manhattan’s High-End Office Market Is Entering a New Golden Era: Record-high rents and booming office demand spark billions of dollars in development after years of nearly nothing.\n\nBlue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates: Rising costs have made it harder to force developers to set aside some units with artificially low prices.\n\nWhat to Know About a Brutal Housing Market: Share your questions in the comments and we’ll answer some of them.",
     "traded": "Five Points Reveals Golden Crown on 52-Story Fifth Avenue Tower With Just 26 Condos: The 52-story skyscraper at 262 Fifth Avenue will have 26 condominiums averaging 3,200 square feet, with completion expec.\n\nPMG and LNDMRK Top Out Airbnb-Friendly Wynwood Condos Backed by $126 Million Construction Loan: Twenty Sixth & 2nd Wynwood Residences, an eight-story mixed-use development, is under construction at 2600 NW 2nd Avenue.\n\nInsurance Giant John Hancock and Holland Partner Group Plan $109 Million San Francisco Apartment Tower: John Hancock Life Insurance Company and Holland Partner Group propose a 30-story tower at 95 Hawthorne Street in San Fra.\n\n66-Unit Apartment Development Proposed in Echo Park: South Park Group is proposing a seven-story apartment building with 66 residences at 324 North Douglas Street in Echo Pa."
   },
   "items": [
@@ -96,6 +96,24 @@
       "published_at": "2026-12-15T17:40:47.000Z"
     },
     {
+      "headline": "Retail Foot Traffic Slips 1.5% as November Sales Jump 6.4%",
+      "summary": "Store visits fell 1.5% from a year earlier in November while retail sales climbed 6.4%, as online spending jumped 14.6% on Black Friday and Cyber Monday deals. Hobby, gift and craft stores led major retail categories with an 11.9% gain in visits. Five Below topped all chains at 8.3%, followed by Ross and Nordstrom Rack. Landlords may get steadier traffic from value, hobby, fitness and medical tenants than from electronics, furniture or sporting goods stores, where visits are falling.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/retail-foot-traffic-slips-1-5-as-november-sales-jump-6-4/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-24T18:40:06.000Z"
+    },
+    {
+      "headline": "Garfield, Broad Creek Buy 210K-SF D.C. Office Building at Steep Discount",
+      "summary": "Garfield Investments and Broad Creek Capital are expanding their office portfolio in Washington, D.C., as the firms look to capitalize on seriously depressed valuations. The partnership acquired a 210,000-square-foot Class A office building at 1310 G Street NW , just two blocks east of the White House , for $20 million. Gaedeke Group sold the property after acquiring it for $59.8 million in 2000, PropertyShark records show.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/dc-garfield-broad-creek-office/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-24T18:45:52.000Z"
+    },
+    {
       "headline": "Simpson Thacher & Bartlett Takes 180K SF at Historic D.C. Office",
       "summary": "International law firm Simpson Thacher & Bartlett is more than quadrupling its footprint in Washington, D.C., after signing a lease for 180,000 square feet in one of the District’s biggest office deals this year. The firm will take most of the historic 203,000-square-foot building at 1445 New York Avenue NW , about a quarter-mile from the White House , CoStar reported. An affiliate of Pontegadea , the investment firm controlled by Spanish billionaire and Zara co-founder Amancio Ortega , owns the building.…",
       "source": "Commercial Observer",
@@ -114,13 +132,13 @@
       "published_at": "2026-12-23T00:00:00.000Z"
     },
     {
-      "headline": "Inspire Brands’ Dunkin’ and Baskin-Robbins at Two Ends of NYC Chain Retail in 2026",
-      "summary": "Two Inspire Brands chains have seen very different growth — or lack thereof — trajectories in New York City in 2026. A new report from the Center for an Urban Future found that while Dunkin’ was the fastest-growing chain in the five boroughs, ice cream shop Baskin-Robbins lost the highest number of storefronts over the course of the year.…",
+      "headline": "TF Cornerstone Acquires 304K-SF Brooklyn Warehouse for $225M",
+      "summary": "TF Cornerstone has spent a whopping $224.5 million to acquire an entire warehouse at 930 Flushing Avenue in Bushwick, Brooklyn, from Read Property Group , property records show . The deed was filed Dec. 22, with Robert Wolf of Read Property signing for the seller and Jeremy Shell of TF Cornerstone signing for the buyer. It’s unclear who brokered the deal. Wolf and Shell did not immediately respond to Commercial Observer’s requests for comment.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/inspire-brands-dunkin-baskin-robbins-retail-chain-closures/",
+      "url": "https://commercialobserver.com/2026/12/tf-cornerstone-acquires-brooklyn-warehouse-930-flushing-avenue/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-22T20:49:57.000Z"
+      "published_at": "2026-12-24T17:37:28.000Z"
     },
     {
       "headline": "NYC woman who felt ‘trapped in her apartment’ by neighbors’ barking dogs loses $6,474 payout",
@@ -150,15 +168,6 @@
       "published_at": "2026-12-14T19:52:14.000Z"
     },
     {
-      "headline": "Prime Retail Corridors Run Short of Space as Brands Buy In",
-      "summary": "A lack of available storefronts is now the main constraint across 47 North American prime shopping streets, shifting store openings toward corridors with more room. SoHo, Union Square/Flatiron and Michigan Avenue drew about one in five openings, while SoHo asking rents jumped 26% year over year. Luxury houses and other retailers keep buying their own buildings, and landlords are adding nearby supply as luxury demand spreads beyond New York, Los Angeles and Miami.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/prime-retail-corridors-run-short-of-space-as-brands-buy-in/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-10T17:10:15.000Z"
-    },
-    {
       "headline": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
       "summary": "A joint venture led by Macerich bought the Westland Mall in suburban Miami-Dade County for $125 million, landing a nearly $25 million discount from its last trade just five years earlier. The enclosed shopping center at 1675 West 49th Street sits adjacent to the Palmetto Expressway in Hialeah. The Santa Monica, Calif.-based firm purchased the asset with Sandeep Mathrani ’s Atlas Hill Real Estate and Waterfall Asset Management , which each own a 12.5 percent stake in the joint venture, according to Macerich.…",
       "source": "Commercial Observer",
@@ -175,6 +184,15 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-12-22T17:21:10.000Z"
+    },
+    {
+      "headline": "Cote Owner to Open Coqodaq Fried Chicken Restaurant in Miami Beach",
+      "summary": "The hospitality group behind the Michelin -starred Cote steakhouse is set to open a high-end fried chicken restaurant in Miami Beach. Called Coqodaq , the Korean-American eatery will be on the ground floor of the convention center hotel, which remains under construction at 1701 Convention Center Drive , according to permits filed with the City of Miami Beach this week. The build-out is expected to cost $5 million.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/cote-coqodaq-grand-hyatt-miami-beach-convention-center/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-24T17:35:29.000Z"
     },
     {
       "headline": "PMG and LNDMRK Top Out Airbnb-Friendly Wynwood Condos Backed by $126 Million Construction Loan",
@@ -202,6 +220,15 @@
       "section": "the_wall_street_journal",
       "retail": false,
       "published_at": "2026-12-15T10:30:00.000Z"
+    },
+    {
+      "headline": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates",
+      "summary": "Rising costs have made it harder to force developers to set aside some units with artificially low prices.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-25T04:15:00.000Z"
     },
     {
       "headline": "Columbia University files two plans with 41 units in Harlem on land owned since 2008",
@@ -267,24 +294,6 @@
       "published_at": "2026-12-23T00:00:00.000Z"
     },
     {
-      "headline": "Google Files Plans for 268,000-Square-Foot Office Development in Playa Vista, Los Angeles",
-      "summary": "Google has filed a development application for a three-story, approximately 268,000-square-foot office and production su…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/google-files-plans-for-268-000-square-foot-office-development-in-playa-vista-los-angeles/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "headline": "Rams’ $10 billion village project already driving up home prices in nearby LA neighborhood",
-      "summary": "The Rams' $10 billion Woodland Hills development is driving up home prices in nearby neighborhood.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/21/sports/rams-10-billion-project-driving-up-home-prices-la-neighborhood/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-21T21:13:16.000Z"
-    },
-    {
       "headline": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
       "summary": "A reader is frustrated by a workplace party dress code.",
       "source": "The New York Times",
@@ -292,6 +301,24 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-21T10:01:46.000Z"
+    },
+    {
+      "headline": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
+      "summary": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-25T15:44:11.000Z"
+    },
+    {
+      "headline": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "section": "the_new_york_times",
+      "retail": false,
+      "published_at": "2026-12-25T15:24:11.000Z"
     },
     {
       "headline": "What to Know About a Brutal Housing Market",
