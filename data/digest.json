@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T20:43:12.548Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T17:50:59.111Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
     "commercial_observer": "Jamaican Fine-Dining Restaurant Coming to 128 East 28th Street in NoMad: A Jamaican fine-dining concept is coming to Midtown Manhattan. Nicole Brown , the founder of three Caribbean eateries in the Bronx and Upper Manhattan, is opening her newest restaurant at 128 East 28th Street in NoMad, Commercial Observer has learned.\n\nSwiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .\n\nLego Resale Store to Open at 81 Washington Street in Dumbo: Simon says it’s time to build some Legos . Two Trees Management has signed Simon Says , an independent Lego resale store and community play space, to a 1,830-square-foot, seven-year lease at the base of 81 Washington Street in Brooklyn’s Dumbo neighborhood, the property owner announced this week.",
-    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nRetail Foot Traffic Slips 1.5% as November Sales Jump 6.4%: Store visits fell 1.5% from a year earlier in November while retail sales climbed 6.4%, as online spending jumped 14.6% on Black Friday and Cyber Monday deals. Hobby, gift and craft stores led major retail categories with an 11.9% gain in visits.\n\nSmall Retailers Want Landlords to Come Looking for Them: The founders of Brooklyn Blooms and Wildlike told ICSC New York attendees they plan to expand, but only into spaces that match their size and customer needs. Both learned from a second store.",
-    "new_york_post": "Times Square hotel rooms are going for nearly 6 times their January rates on New Year’s Eve — a ball-drop view isn’t certain: Even familiar hotel chains are commanding luxury prices for the midnight festivities. See how much a room near the action will set you back.\n\nZillow facing class-action suit for allegedly steering clients to its mortgage lender — resulting in higher fees: A federal judge has cleared the path for a class-action lawsuit against Zillow after its real estate agents reportedly pushed clients to use the site’s in-house mortgage lending business — resulting in higher loan costs for customers.\n\nNYC woman claims co-op is trying to push her out 2 years after viral parrot debacle cost them $165K: Buying her studio co-op unit was the worst decision Charlotte Kullen ever made.",
-    "pincusco": "Dax Real Estate pays $20M for retail in Williamsburg.\n\nMasjid Ar-Rahman pays $9.2M for retail in Garment District, former Foot Locker.\n\nLandau Properties, partners sign $278.9M construction loan in Brooklyn Heights, of $432M total.\n\nJay Group files plans for 839 units in Greenpoint.",
-    "the_new_york_times": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home: A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.\n\n‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales: The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.\n\nIf My Landlord Eliminates Services, Can I Get a Lower Rent?: Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.\n\nHigh Housing Costs Are Giving Rise to Multigenerational Living: Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-    "the_wall_street_journal": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates: Rising costs have made it harder to force developers to set aside some units with artificially low prices.\n\nWhat to Know About a Brutal Housing Market: Share your questions in the comments and we’ll answer some of them.",
-    "traded": "Five Points Reveals Golden Crown on 52-Story Fifth Avenue Tower With Just 26 Condos: The 52-story skyscraper at 262 Fifth Avenue will have 26 condominiums averaging 3,200 square feet, with completion expec.\n\nPMG and LNDMRK Top Out Airbnb-Friendly Wynwood Condos Backed by $126 Million Construction Loan: Twenty Sixth & 2nd Wynwood Residences, an eight-story mixed-use development, is under construction at 2600 NW 2nd Avenue.\n\nInsurance Giant John Hancock and Holland Partner Group Plan $109 Million San Francisco Apartment Tower: John Hancock Life Insurance Company and Holland Partner Group propose a 30-story tower at 95 Hawthorne Street in San Fra.\n\n66-Unit Apartment Development Proposed in Echo Park: South Park Group is proposing a seven-story apartment building with 66 residences at 324 North Douglas Street in Echo Pa."
+    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nAI Shopping Tools Give Well-Stocked Stores a Leasing Edge: AI assistants tend to recommend retailers that can promise in-stock items, fast delivery and easy returns, which plays to the strengths of chains with large store networks. Shoppers referred by AI buy 60% more often and spend 53% more per visit than others, so being left out of the results is getting expensive.\n\nRetail Foot Traffic Slips 1.5% as November Sales Jump 6.4%: Store visits fell 1.5% from a year earlier in November while retail sales climbed 6.4%, as online spending jumped 14.6% on Black Friday and Cyber Monday deals. Hobby, gift and craft stores led major retail categories with an 11.9% gain in visits.",
+    "new_york_post": "Times Square hotel rooms are going for nearly 6 times their January rates on New Year’s Eve — a ball-drop view isn’t certain: Even familiar hotel chains are commanding luxury prices for the midnight festivities. See how much a room near the action will set you back.\n\nZillow facing class-action suit for allegedly steering clients to its mortgage lender — resulting in higher fees: A federal judge has cleared the path for a class-action lawsuit against Zillow after its real estate agents reportedly pushed clients to use the site’s in-house mortgage lending business — resulting in higher loan costs for customers.",
+    "pincusco": "Atkins & Breskin signs $3.8M refi with Ridgewood for retail in East Village.\n\nYidel Wienberger files plans for 53 units in Jamaica.\n\nMarvan Properties files plans for 20 units in Astoria.\n\nAron Schwartz signs $80M loan with RXR for new 229-unit rental in Cypress Hills.",
+    "the_new_york_times": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales: The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.\n\nIf My Landlord Eliminates Services, Can I Get a Lower Rent?: Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.\n\nHigh Housing Costs Are Giving Rise to Multigenerational Living: Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.\n\nClint Eastwood’s Parallel Career as a Real Estate Developer: Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
+    "the_real_deal": "DSA stalwart Salazar tapped as housing chair: The State Senate has picked Julia Salazar, a Democratic Socialist who sponsored the good cause eviction bill, to chair the Committee on Housing, Construction and Community Development, according to an announcement Tuesday from Majority Leader Shelley Mayer.\n\nHere are the priciest condo projects filed in Brooklyn, Queens in 2026: The condo pipeline in Brooklyn and Queens cooled in 2026, as developers continue to contend with steep financing and construction costs. The 10 most expensive condo filings across the two boroughs totaled $862 million in projected sellout value this year, down roughly 6 percent from $918 million last year, according.\n\nJay Group plots more than 800 units in Greenpoint: The Jay Group is jumping into the flurry of activity on Greenpoint’s waterfront before the end of the year. The developer filed plans for six buildings in the Brooklyn neighborhood, the Commercial Observer reported, centered on a parcel at 97 West Street.\n\nTF Cornerstone spends $225M on Bushwick warehouse: The end of the year isn’t too late for TF Cornerstone to shuffle the pieces of its industrial portfolio. The firm acquired the warehouse at 930 Flushing Avenue in Bushwick, Brooklyn, for $225 million, the Commercial Observer reported.",
+    "the_wall_street_journal": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates: Rising costs have made it harder to force developers to set aside some units with artificially low prices.\n\nBoomer Wealth Powers Real Estate’s Vast ‘Senior Industry’: An ecosystem of new businesses has sprung up to help seniors sell or stay in their homes, pack up decades of stuff and fit it all into assisted living."
   },
   "items": [
     {
@@ -69,13 +69,13 @@
       "published_at": "2026-12-17T16:11:07.000Z"
     },
     {
-      "headline": "Fast-Growing Japanese Supermarket Hashi Expands to Greenwich Village",
-      "summary": "Japanese specialty grocery chain Hashi Market is expanding once again in New York City. The purveyor of Japanese groceries, snacks, bento boxes and beauty products has inked a 1,325-square-foot lease at 164 Bleecker Street , according to landlord broker Lee & Associates NYC . The ground-floor space in Manhattan’s Greenwich Village marks Hashi’s seventh New York City store since it arrived in 2024.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/hashi-market-lease-164-bleecker-street/",
-      "section": "commercial_observer",
+      "headline": "AI Shopping Tools Give Well-Stocked Stores a Leasing Edge",
+      "summary": "AI assistants tend to recommend retailers that can promise in-stock items, fast delivery and easy returns, which plays to the strengths of chains with large store networks. Shoppers referred by AI buy 60% more often and spend 53% more per visit than others, so being left out of the results is getting expensive. Retailers may put more weight on smaller stores in dense neighborhoods that can ship orders quickly, even if those locations don’t draw heavy foot traffic.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/ai-shopping-tools-give-well-stocked-stores-a-leasing-edge/",
+      "section": "cre_daily",
       "retail": true,
-      "published_at": "2026-12-15T17:40:47.000Z"
+      "published_at": "2026-12-29T16:53:16.000Z"
     },
     {
       "headline": "Retail Foot Traffic Slips 1.5% as November Sales Jump 6.4%",
@@ -87,13 +87,22 @@
       "published_at": "2026-12-24T18:40:06.000Z"
     },
     {
-      "headline": "Five Points Reveals Golden Crown on 52-Story Fifth Avenue Tower With Just 26 Condos",
-      "summary": "The 52-story skyscraper at 262 Fifth Avenue will have 26 condominiums averaging 3,200 square feet, with completion expec…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/five-points-reveals-golden-crown-on-52-story-fifth-avenue-tower-with-just-26-condos/",
-      "section": "traded",
+      "headline": "Creative Firm Rethink Takes 12K SF at GFP’s 80 Eighth Avenue",
+      "summary": "Canada-based independent creative agency Rethink has signed a 10-year, 11,800-square-foot lease at GFP Real Estate ’s Chelsea office building at 80 Eighth Avenue , Commercial Observer has learned. The asking rent for the lease — which was signed in late November — was not disclosed, but the average asking rent for office space in Midtown South was $79.57 per square foot during the third quarter of 2026, according to Colliers data.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/rethink-lease-gfp-80-eighth-avenue/",
+      "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-23T00:00:00.000Z"
+      "published_at": "2026-12-29T17:39:58.000Z"
+    },
+    {
+      "headline": "DSA stalwart Salazar tapped as housing chair",
+      "summary": "The State Senate has picked Julia Salazar, a Democratic Socialist who sponsored the good cause eviction bill, to chair the Committee on Housing, Construction and Community Development, according to an announcement Tuesday from Majority Leader Shelley Mayer. Salazar’s appointment to the key role gives DSA and tenant advocates considerable leverage in the coming legislative session, with housing policy debates expected to take top priority among lawmakers. Outgoing chair Brian Kavanagh, who crafted the…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/29/julia-salazar-tapped-as-nys-next-housing-chair/",
+      "section": "the_real_deal",
+      "retail": true,
+      "published_at": "2026-12-29T15:42:32.000Z"
     },
     {
       "headline": "Hunter College Renews 95K-SF Lease at 205 Hudson Street",
@@ -114,22 +123,13 @@
       "published_at": "2026-12-16T16:49:02.000Z"
     },
     {
-      "headline": "Dax Real Estate pays $20M for retail in Williamsburg",
+      "headline": "Atkins & Breskin signs $3.8M refi with Ridgewood for retail in East Village",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/dax-real-estate-pays-20m-for-retail-in-williamsburg/",
+      "url": "https://www.pincusco.com/atkins-breskin-signs-3-8m-refi-with-ridgewood-for-retail-in-east-village/",
       "section": "pincusco",
       "retail": true,
-      "published_at": "2026-12-28T14:40:00.000Z"
-    },
-    {
-      "headline": "Masjid Ar-Rahman pays $9.2M for retail in Garment District, former Foot Locker",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/masjid-ar-rahman-pays-9-2m-for-retail-in-garment-district-former-foot-locker/",
-      "section": "pincusco",
-      "retail": true,
-      "published_at": "2026-12-28T13:11:00.000Z"
+      "published_at": "2026-12-29T12:36:00.000Z"
     },
     {
       "headline": "Store Openings Outpace Closures by 1,240 Stores in 2026",
@@ -141,15 +141,6 @@
       "published_at": "2026-12-22T17:21:10.000Z"
     },
     {
-      "headline": "Retail Spending Growth to Slow to 3.6% in 2027",
-      "summary": "Colliers expects U.S. retail spending growth to ease to 3.6% in 2027 from 3.9% this year, as inflation and borrowing costs make shoppers more careful. Store openings are still beating closures, about 4,800 to 3,800 in 2026, while available space sits roughly 11% below its 10-year average. Landlords hold the stronger hand because little new space is coming, but retailers with squeezed margins may limit how far rents can climb. Key Takeaways Shoppers will keep spending next year, just more carefully.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/retail-spending-growth-to-slow-to-3-6-in-2027/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-15T17:13:58.000Z"
-    },
-    {
       "headline": "Cote Owner to Open Coqodaq Fried Chicken Restaurant in Miami Beach",
       "summary": "The hospitality group behind the Michelin -starred Cote steakhouse is set to open a high-end fried chicken restaurant in Miami Beach. Called Coqodaq , the Korean-American eatery will be on the ground floor of the convention center hotel, which remains under construction at 1701 Convention Center Drive , according to permits filed with the City of Miami Beach this week. The build-out is expected to cost $5 million.…",
       "source": "Commercial Observer",
@@ -159,49 +150,76 @@
       "published_at": "2026-12-24T17:35:29.000Z"
     },
     {
-      "headline": "Landau Properties, partners sign $278.9M construction loan in Brooklyn Heights, of $432M total",
+      "headline": "Here are the priciest condo projects filed in Brooklyn, Queens in 2026",
+      "summary": "The condo pipeline in Brooklyn and Queens cooled in 2026, as developers continue to contend with steep financing and construction costs. The 10 most expensive condo filings across the two boroughs totaled $862 million in projected sellout value this year, down roughly 6 percent from $918 million last year, according to The Real Deal’s analysis of offering plans accepted by the New York Attorney General. This year’s decline followed a steeper drop-off between 2024 and 2025, when the projected sellout value of…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/26/priciest-condo-projects-in-brooklyn-queens-2026/",
+      "section": "the_real_deal",
+      "retail": false,
+      "published_at": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "headline": "Jay Group plots more than 800 units in Greenpoint",
+      "summary": "The Jay Group is jumping into the flurry of activity on Greenpoint’s waterfront before the end of the year. The developer filed plans for six buildings in the Brooklyn neighborhood, the Commercial Observer reported, centered on a parcel at 97 West Street. All told, the buildings would add 839 residential units in the area. The buildings would be addressed at 81 West Street, 89 West Street, 28 Greenpoint Avenue, 30 Greenpoint Avenue, 29 Milton Street and 31 Milton Street.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/29/jay-group-eyeing-more-than-800-units-in-greenpoint/",
+      "section": "the_real_deal",
+      "retail": false,
+      "published_at": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "headline": "TF Cornerstone spends $225M on Bushwick warehouse",
+      "summary": "The end of the year isn’t too late for TF Cornerstone to shuffle the pieces of its industrial portfolio. The firm acquired the warehouse at 930 Flushing Avenue in Bushwick, Brooklyn, for $225 million, the Commercial Observer reported. The deal for the 304,000-square-foot property known as Rheingold Industrial Park breaks down to more than $740 per square foot. The seller was a joint venture of Read Property Group, run by Robert Wolf and Joseph Tabak’s Princeton Holding.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/28/tf-cornerstone-spends-225m-on-bushwick-warehouse/",
+      "section": "the_real_deal",
+      "retail": false,
+      "published_at": "2026-12-28T16:13:19.000Z"
+    },
+    {
+      "headline": "Yidel Wienberger files plans for 53 units in Jamaica",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/landau-properties-partners-sign-278-9m-construction-loan-in-brooklyn-heights-of-432m-total/",
+      "url": "https://www.pincusco.com/yidel-wienberger-files-plans-for-53-units-in-jamaica/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-28T13:50:00.000Z"
+      "published_at": "2026-12-29T15:08:00.000Z"
     },
     {
-      "headline": "PMG and LNDMRK Top Out Airbnb-Friendly Wynwood Condos Backed by $126 Million Construction Loan",
-      "summary": "Twenty Sixth & 2nd Wynwood Residences, an eight-story mixed-use development, is under construction at 2600 NW 2nd Avenue…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/pmg-and-lndmrk-top-out-airbnb-friendly-wynwood-condos-backed-by-126-million-construction-loan/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "headline": "It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home",
-      "summary": "A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-home-demands-major-surgery.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-18T10:01:45.000Z"
-    },
-    {
-      "headline": "Jay Group files plans for 839 units in Greenpoint",
+      "headline": "Marvan Properties files plans for 20 units in Astoria",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/jay-group-files-plans-for-839-units-in-greenpoint/",
+      "url": "https://www.pincusco.com/marvan-properties-files-plans-for-20-units-in-astoria/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-28T15:18:00.000Z"
+      "published_at": "2026-12-29T14:59:00.000Z"
     },
     {
-      "headline": "Jewish Community Project pays $19.4M for walkup in Tribeca",
+      "headline": "Aron Schwartz signs $80M loan with RXR for new 229-unit rental in Cypress Hills",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/jewish-community-project-pays-19-4m-for-residential-walkup-in-tribeca/",
+      "url": "https://www.pincusco.com/aron-schwartz-signs-80m-loan-with-rxr-for-residential-elevator-in-cypress-hills/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-28T14:25:00.000Z"
+      "published_at": "2026-12-29T13:58:00.000Z"
+    },
+    {
+      "headline": "Kahen Properties pays $19.2M for office in Flatiron District",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/kahen-properties-pays-19-2m-for-office-in-flatiron-district/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-29T13:52:00.000Z"
+    },
+    {
+      "headline": "Noah Katz, Jonah Kriger seek land use changes to build 170 units in Norwood",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/noah-katz-jonah-kriger-seek-land-use-changes-to-build-170-units-in-norwood/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-29T13:49:05.000Z"
     },
     {
       "headline": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
@@ -240,49 +258,40 @@
       "published_at": "2026-12-23T21:02:45.000Z"
     },
     {
-      "headline": "Insurance Giant John Hancock and Holland Partner Group Plan $109 Million San Francisco Apartment Tower",
-      "summary": "John Hancock Life Insurance Company and Holland Partner Group propose a 30-story tower at 95 Hawthorne Street in San Fra…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/insurance-giant-john-hancock-and-holland-partner-group-plan-109-million-san-francisco-apartment-tower/",
-      "section": "traded",
+      "headline": "Trio of developers testing NYC’s fast-track approval program",
+      "summary": "When the calendar flips, a trio of developers will attempt to merge into the freshly crafted HOV lane for housing projects. In the past couple of months, three developers who sought land use changes for housing projects withdrew their applications, according to The City Reporter. That isn’t because they decided to abandon their plans — it’s because they want to try out the fast-track review process stemming from last year’s charter revision ballot questions.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/29/trio-of-developers-testing-nycs-fast-track-approval-program/",
+      "section": "the_real_deal",
       "retail": false,
-      "published_at": "2026-12-23T00:00:00.000Z"
+      "published_at": "2026-12-29T17:30:00.000Z"
     },
     {
-      "headline": "66-Unit Apartment Development Proposed in Echo Park",
-      "summary": "South Park Group is proposing a seven-story apartment building with 66 residences at 324 North Douglas Street in Echo Pa…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/66-unit-apartment-development-proposed-in-echo-park/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "headline": "Google Files Plans for 268,000-Square-Foot Office Development in Playa Vista, Los Angeles",
-      "summary": "Google has filed a development application for a three-story, approximately 268,000-square-foot office and production su…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/google-files-plans-for-268-000-square-foot-office-development-in-playa-vista-los-angeles/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "headline": "Wildflower Ltd. signs $14M refi with MetLife for parking lot in East New York",
+      "headline": "Joyland, Galaxy pay $23M to Subud New York for specialty in Chelsea",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/wildflower-ltd-signs-14m-refi-loan-with-metlife-for-industrial-in-east-new-york/",
+      "url": "https://www.pincusco.com/joyland-galaxy-pay-23m-to-subud-new-york-for-specialty-in-chelsea/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-28T14:43:00.000Z"
+      "published_at": "2026-12-29T14:10:00.000Z"
     },
     {
-      "headline": "NYC woman claims co-op is trying to push her out 2 years after viral parrot debacle cost them $165K",
-      "summary": "Buying her studio co-op unit was the worst decision Charlotte Kullen ever made.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/25/real-estate/nyc-woman-claims-co-op-is-trying-to-push-her-out/",
-      "section": "new_york_post",
+      "headline": "Broken promises: Why real estate doesn’t trust New York",
+      "summary": "Can New York be trusted to keep its word? To not change the rules in the middle of the game? For many real estate investors, the answer is no. “There are obvious perils of anticipating that your property rights will be upheld if you voluntarily enter into a contract with any fickle, omnipotent and capricious counterparty,” warned Jamie LeFrak of the LeFrak Organization, one of the largest landlords in the metropolitan area.…",
+      "source": "The Real Deal",
+      "url": "https://therealdeal.com/new-york/2026/12/29/why-new-york-makes-real-estate-investors-nervous/",
+      "section": "the_real_deal",
       "retail": false,
-      "published_at": "2026-12-25T14:02:00.000Z"
+      "published_at": "2026-12-29T13:00:00.000Z"
+    },
+    {
+      "headline": "Boomer Wealth Powers Real Estate’s Vast ‘Senior Industry’",
+      "summary": "An ecosystem of new businesses has sprung up to help seniors sell or stay in their homes, pack up decades of stuff and fit it all into assisted living.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/real-estate/boomer-wealth-powers-real-estates-vast-senior-industry-f6ae954d?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-29T17:02:00.000Z"
     },
     {
       "headline": "If My Landlord Eliminates Services, Can I Get a Lower Rent?",
@@ -312,13 +321,13 @@
       "published_at": "2026-12-25T15:44:11.000Z"
     },
     {
-      "headline": "What to Know About a Brutal Housing Market",
-      "summary": "Share your questions in the comments and we’ll answer some of them.",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/economy/housing/what-to-know-about-a-brutal-housing-market-026141db?mod=LatestNewsRealEstate",
-      "section": "the_wall_street_journal",
+      "headline": "Can My Condo Board Invest the HOA Fees We Pay?",
+      "summary": "It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html",
+      "section": "the_new_york_times",
       "retail": false,
-      "published_at": "2026-12-22T15:00:00.000Z"
+      "published_at": "2026-12-19T10:01:21.000Z"
     }
   ]
 }
