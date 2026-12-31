@@ -1,17 +1,17 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T17:33:48.798Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T17:47:39.373Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Jamaican Fine-Dining Restaurant Coming to 128 East 28th Street in NoMad: A Jamaican fine-dining concept is coming to Midtown Manhattan. Nicole Brown , the founder of three Caribbean eateries in the Bronx and Upper Manhattan, is opening her newest restaurant at 128 East 28th Street in NoMad, Commercial Observer has learned.\n\nSwiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nAritzia Taking 28K SF on Miami Beach’s Lincoln Road: Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras .\n\nLego Resale Store to Open at 81 Washington Street in Dumbo: Simon says it’s time to build some Legos . Two Trees Management has signed Simon Says , an independent Lego resale store and community play space, to a 1,830-square-foot, seven-year lease at the base of 81 Washington Street in Brooklyn’s Dumbo neighborhood, the property owner announced this week.",
-    "cre_daily": "Retail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nNearly $2B Preit Mall Deal Would Test the Midtier Comeback: Florida investor Second Horizon Capital is in serious talks to acquire Preit Realty and its 15 shopping centers for nearly $2 billion, though terms could still change. Preit filed for bankruptcy twice in three years and has belonged to its lenders since April 2024.\n\nPhiladelphia Shopping Centers Hit $704M as Big Money Buys In: Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to.\n\nAI Shopping Tools Give Well-Stocked Stores a Leasing Edge: AI assistants tend to recommend retailers that can promise in-stock items, fast delivery and easy returns, which plays to the strengths of chains with large store networks. Shoppers referred by AI buy 60% more often and spend 53% more per visit than others, so being left out of the results is getting expensive.",
-    "new_york_post": "NYC woman claims co-op is trying to push her out 2 years after viral parrot debacle cost them $165K: Buying her studio co-op unit was the worst decision Charlotte Kullen ever made.\n\nFlorida retirees priced out of Naples and Sarasota can still snag $150K homes in this hidden Gulf Coast gem: Florida’s retirement dream isn’t dead. It’s just moving up the coast.",
-    "pincusco": "ASG, Nakash sign $12.4M refi with Peapack for retail in Chinatown.\n\nAvi Hiaeve pays $9.4M to Empire Management for mixed-use in Midtown East.\n\nDevelopment Strategies Company acquires interest valued at $9.7M for office in Westchester Square.\n\nCorem Property Group signs $78.5M refi with Macquarie for office in Penn Plaza.",
+    "commercial_observer": "Jamaican Fine-Dining Restaurant Coming to 128 East 28th Street in NoMad: A Jamaican fine-dining concept is coming to Midtown Manhattan. Nicole Brown , the founder of three Caribbean eateries in the Bronx and Upper Manhattan, is opening her newest restaurant at 128 East 28th Street in NoMad, Commercial Observer has learned.\n\nSwiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nCole Haan Returning to SoHo With 584 Broadway Lease: Cole Haan is returning to SoHo with a new store lease at 584 Broadway for approximately 3,900 square feet. Sources tell Commercial Observer the fashion company will move into space that had been occupied for nearly 30 years by the now-closed Broadway Gourmet deli.\n\nMeridian Retail Leasing’s Team Aziz Closes 216 Leases From Canal St. to Cypress Hills: In February, Noam Aziz ’s team at Meridian Retail Leasing leased 180 square feet on Fulton Street in Cypress Hills, Brooklyn, to a cellphone shop. In September, it closed one of its biggest deals of the year, a lease for a gift shop on Canal Street.",
+    "cre_daily": "Net Lease Retail Sets a Deal Record as Buyers Return: Single-tenant retail deal count reached an all-time high in the year ended September 2026, narrowly passing 2021. Dollar volume was the second highest ever.\n\nRetail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nNearly $2B Preit Mall Deal Would Test the Midtier Comeback: Florida investor Second Horizon Capital is in serious talks to acquire Preit Realty and its 15 shopping centers for nearly $2 billion, though terms could still change. Preit filed for bankruptcy twice in three years and has belonged to its lenders since April 2024.\n\nAI Shopping Tools Give Well-Stocked Stores a Leasing Edge: AI assistants tend to recommend retailers that can promise in-stock items, fast delivery and easy returns, which plays to the strengths of chains with large store networks. Shoppers referred by AI buy 60% more often and spend 53% more per visit than others, so being left out of the results is getting expensive.",
+    "new_york_post": "Iconic California pool party hotel seized at auction with $23M debts.\n\nPriced-out Americans are choosing brutal commutes to work for a shot at homeownership: Soaring housing costs are fueling a migration to far-flung suburbs and rural towns, with Americans now living more than 50% farther from their workplace than before the pandemic.",
+    "pincusco": "Dax Real Estate signs $26.8M construction loan with Emerald Creek for retail in Williamsburg.\n\nHeartfelt Builders signs $60.2M ground lease for large Jamaica development site.\n\nAnonymous buyer pays $51M for apartments, retail in SoHo.\n\nGotham Organization, Christian Cultural Center sign $296.1M construction loan in East New York.",
     "the_new_york_times": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales: The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.\n\nIf My Landlord Eliminates Services, Can I Get a Lower Rent?: Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.\n\nHigh Housing Costs Are Giving Rise to Multigenerational Living: Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.\n\nClint Eastwood’s Parallel Career as a Real Estate Developer: Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
-    "the_wall_street_journal": "Florida Firm Poised to Make $2 Billion Bet on the Comeback of the American Mall: A deal would make Second Horizon Capital the owner of South Jersey’s Cherry Hill Mall, along with 14 other midtier shopping centers.\n\nBlue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates: Rising costs have made it harder to force developers to set aside some units with artificially low prices.\n\nBoomer Wealth Powers Real Estate’s Vast ‘Senior Industry’: An ecosystem of new businesses has sprung up to help seniors sell or stay in their homes, pack up decades of stuff and fit it all into assisted living.",
-    "traded": "Six-Story Residential and Retail Development Proposed in Palo Alto: Altitude Development has filed permits for a six-story project at 414 California Avenue in Palo Alto, which will include.\n\nConcrete Core Rises at 2 World Trade Center as Construction Advances in Manhattan’s Financial District: Construction of 2 World Trade Center, a 55-story, 1,226-foot skyscraper, resumed in 2026 with American Express as the an.\n\nTower Crane Permit Issued for 11-Story Foundry Park Hotel in Chicago’s Lincoln Yards Area.\n\nANF Selected to Build 330-Unit Alton Cutler Bay Apartment Community in Princeton, Florida: ANF is the selected construction manager for Alton Cutler Bay, a 330-unit apartment development with a mix of residentia."
+    "the_wall_street_journal": "Florida Firm Poised to Make $2 Billion Bet on the Comeback of the American Mall: A deal would make Second Horizon Capital the owner of South Jersey’s Cherry Hill Mall, along with 14 other midtier shopping centers.\n\nBlue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates: Rising costs have made it harder to force developers to set aside some units with artificially low prices.\n\nThe New Starter Home in Westchester County Costs $560,000—and It’s a Condo: Priced-out younger buyers and empty-nesters looking to offload are fueling a surge in condo demand, pushing median prices up 56% over the past decade.\n\nBoomer Wealth Powers Real Estate’s Vast ‘Senior Industry’: An ecosystem of new businesses has sprung up to help seniors sell or stay in their homes, pack up decades of stuff and fit it all into assisted living.",
+    "traded": "ZOM Living Secures $84 Million Construction Loan for MiLine Miami Apartments.\n\nBeztak and Wexford Land $93 Million Construction Loan to Bring 277 Apartments to Boca Raton by 2029: Bocora is an eight-story multifamily development at 6481 Congress Ave., Boca Raton, featuring 277 residences and ameniti.\n\nJamboree Wins Approval for 36-Unit Affordable Housing Development in Duarte: Jamboree Housing Corp. is developing a fully affordable housing project at 2400 Huntington Drive, Duarte, featuring 36 a.\n\nGFO Investments and Oak Row Equities Unveil 36-Story Tower to Replace Mondrian South Beach: The proposed 36-story redevelopment at 1100 West Avenue in Miami Beach will feature 179 residences, 54 hotel rooms, and."
   },
   "items": [
     {
@@ -33,13 +33,22 @@
       "published_at": "2026-12-17T20:24:08.000Z"
     },
     {
-      "headline": "Aritzia Taking 28K SF on Miami Beach’s Lincoln Road",
-      "summary": "Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road , near Meridian Avenue, according to landlord Michael Comras . The tenant will occupy the entire three-story building, which previously housed Saks Fifth Avenue and Forever 21 .…",
+      "headline": "Cole Haan Returning to SoHo With 584 Broadway Lease",
+      "summary": "Cole Haan is returning to SoHo with a new store lease at 584 Broadway for approximately 3,900 square feet. Sources tell Commercial Observer the fashion company will move into space that had been occupied for nearly 30 years by the now-closed Broadway Gourmet deli. The storefront has 2,300 square feet of ground-floor space and a 1,600-square-foot basement.…",
       "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/aritzia-701-lincoln-road-miami-beach-michael-comras/",
+      "url": "https://commercialobserver.com/2026/12/cole-haan-584-broadway-lease/",
       "section": "commercial_observer",
       "retail": true,
-      "published_at": "2026-12-17T17:25:06.000Z"
+      "published_at": "2026-12-30T21:15:21.000Z"
+    },
+    {
+      "headline": "Net Lease Retail Sets a Deal Record as Buyers Return",
+      "summary": "Single-tenant retail deal count reached an all-time high in the year ended September 2026, narrowly passing 2021. Dollar volume was the second highest ever. Lease length drives pricing: average cap rates run from 5.9% with more than 15 years remaining to 7.3% with fewer than five. Investors have accepted that rates may stay put, and limited construction gives owners a better chance of replacing a tenant that leaves.…",
+      "source": "CRE Daily",
+      "url": "https://www.credaily.com/briefs/net-lease-retail-sets-a-deal-record-as-buyers-return/",
+      "section": "cre_daily",
+      "retail": true,
+      "published_at": "2026-12-31T16:07:32.000Z"
     },
     {
       "headline": "Retail Supply Crunch May Not Ease Until 2028, SRS Says",
@@ -49,6 +58,15 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-12-21T17:32:07.000Z"
+    },
+    {
+      "headline": "Meridian Retail Leasing’s Team Aziz Closes 216 Leases From Canal St. to Cypress Hills",
+      "summary": "In February, Noam Aziz ’s team at Meridian Retail Leasing leased 180 square feet on Fulton Street in Cypress Hills, Brooklyn, to a cellphone shop. In September, it closed one of its biggest deals of the year, a lease for a gift shop on Canal Street. The year also brought a dog wash on West 135th Street, an astrology shop off Times Square, two hair braiders in Harlem and a great many places to eat. By Christmas, the count stood at 216 closed leases.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/meridian-retail-leasings-team-aziz-closes-216-leases-from-canal-st-to-cypress-hills/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-31T05:00:13.000Z"
     },
     {
       "headline": "Lego Resale Store to Open at 81 Washington Street in Dumbo",
@@ -69,15 +87,6 @@
       "published_at": "2026-12-30T16:44:06.000Z"
     },
     {
-      "headline": "Philadelphia Shopping Centers Hit $704M as Big Money Buys In",
-      "summary": "Shopping center sales around Philadelphia reached $704 million through November, already beating the full-year totals of $541 million in 2025 and $449 million in 2024. Private owners made up 78% of sellers this year, while institutions grew to 30.9% of buyers from 6.1% in 2023 and international capital jumped to 38.3%. With few sites left to build on and construction costs high, existing grocery-anchored centers hold the advantage, giving owners leverage with tenants and steady interest from buyers.…",
-      "source": "CRE Daily",
-      "url": "https://www.credaily.com/briefs/philadelphia-shopping-centers-hit-704m-as-big-money-buys-in/",
-      "section": "cre_daily",
-      "retail": true,
-      "published_at": "2026-12-17T16:11:07.000Z"
-    },
-    {
       "headline": "AI Shopping Tools Give Well-Stocked Stores a Leasing Edge",
       "summary": "AI assistants tend to recommend retailers that can promise in-stock items, fast delivery and easy returns, which plays to the strengths of chains with large store networks. Shoppers referred by AI buy 60% more often and spend 53% more per visit than others, so being left out of the results is getting expensive. Retailers may put more weight on smaller stores in dense neighborhoods that can ship orders quickly, even if those locations don’t draw heavy foot traffic.…",
       "source": "CRE Daily",
@@ -96,31 +105,31 @@
       "published_at": "2026-12-24T18:40:06.000Z"
     },
     {
-      "headline": "Creative Firm Rethink Takes 12K SF at GFP’s 80 Eighth Avenue",
-      "summary": "Canada-based independent creative agency Rethink has signed a 10-year, 11,800-square-foot lease at GFP Real Estate ’s Chelsea office building at 80 Eighth Avenue , Commercial Observer has learned. The asking rent for the lease — which was signed in late November — was not disclosed, but the average asking rent for office space in Midtown South was $79.57 per square foot during the third quarter of 2026, according to Colliers data.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/rethink-lease-gfp-80-eighth-avenue/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-29T17:39:58.000Z"
-    },
-    {
-      "headline": "Six-Story Residential and Retail Development Proposed in Palo Alto",
-      "summary": "Altitude Development has filed permits for a six-story project at 414 California Avenue in Palo Alto, which will include…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/six-story-residential-and-retail-development-proposed-in-palo-alto/",
-      "section": "traded",
-      "retail": true,
-      "published_at": "2026-12-29T00:00:00.000Z"
-    },
-    {
-      "headline": "ASG, Nakash sign $12.4M refi with Peapack for retail in Chinatown",
+      "headline": "Dax Real Estate signs $26.8M construction loan with Emerald Creek for retail in Williamsburg",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/asg-equities-and-nakash-holdings-signs-12-4m-refi-loan-with-peapack-private-bank-trust-for-retail-in-chinatown/",
+      "url": "https://www.pincusco.com/dax-real-estate-signs-26-8m-construction-loan-with-emerald-creek-for-retail-in-williamsburg/",
       "section": "pincusco",
       "retail": true,
-      "published_at": "2026-12-30T17:04:00.000Z"
+      "published_at": "2026-12-31T12:20:00.000Z"
+    },
+    {
+      "headline": "Heartfelt Builders signs $60.2M ground lease for large Jamaica development site",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/heartfelt-builders-signs-60-2m-ground-lease-for-large-jamaica-development-site/",
+      "section": "pincusco",
+      "retail": true,
+      "published_at": "2026-12-31T12:08:00.000Z"
+    },
+    {
+      "headline": "Anonymous buyer pays $51M for apartments, retail in SoHo",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/anonymous-buyer-pays-51m-for-residential-elevator-in-soho/",
+      "section": "pincusco",
+      "retail": true,
+      "published_at": "2026-12-30T19:00:00.000Z"
     },
     {
       "headline": "Florida Firm Poised to Make $2 Billion Bet on the Comeback of the American Mall",
@@ -150,94 +159,94 @@
       "published_at": "2026-12-24T17:35:29.000Z"
     },
     {
-      "headline": "Concrete Core Rises at 2 World Trade Center as Construction Advances in Manhattan’s Financial District",
-      "summary": "Construction of 2 World Trade Center, a 55-story, 1,226-foot skyscraper, resumed in 2026 with American Express as the an…",
-      "source": "Traded",
-      "url": "https://traded.co/blog/concrete-core-rises-at-2-world-trade-center-as-construction-advances-in-manhattan-s-financial-district/",
-      "section": "traded",
-      "retail": false,
-      "published_at": "2026-12-29T00:00:00.000Z"
-    },
-    {
-      "headline": "Avi Hiaeve pays $9.4M to Empire Management for mixed-use in Midtown East",
+      "headline": "Gotham Organization, Christian Cultural Center sign $296.1M construction loan in East New York",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/avi-hiaeve-pays-9-4m-to-empire-management-for-mixed-use-in-midtown-east/",
+      "url": "https://www.pincusco.com/gotham-organization-christian-cultural-center-sign-296-1m-construction-loan-in-east-new-york/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-30T17:31:00.000Z"
+      "published_at": "2026-12-31T12:35:00.000Z"
     },
     {
-      "headline": "Development Strategies Company acquires interest valued at $9.7M for office in Westchester Square",
+      "headline": "Express Builders, Jericho Project sign $39.7M construction loan with Santander in Red Hook",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "PincusCo",
-      "url": "https://www.pincusco.com/development-strategies-company-acquires-interest-from-arnold-spellun-valued-at-9-7m-for-office-in-westchester-square/",
+      "url": "https://www.pincusco.com/express-builders-jericho-project-signs-39-7m-construction-loan-with-santander-in-red-hook/",
       "section": "pincusco",
       "retail": false,
-      "published_at": "2026-12-30T16:49:00.000Z"
+      "published_at": "2026-12-31T12:03:00.000Z"
     },
     {
-      "headline": "Corem Property Group signs $78.5M refi with Macquarie for office in Penn Plaza",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/corem-property-group-signs-78-5m-refi-with-macquarie-bank-for-office-in-penn-plaza/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-30T16:44:00.000Z"
-    },
-    {
-      "headline": "Yidel Kohn files plans for 23 units in East Flatbush",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/yidel-kohn-files-plans-for-23-units-in-east-flatbush-b01495331/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-30T16:26:00.000Z"
-    },
-    {
-      "headline": "Yidel Wienberger files plans for 53 units in Jamaica",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/yidel-wienberger-files-plans-for-53-units-in-jamaica/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-29T15:08:00.000Z"
-    },
-    {
-      "headline": "Marvan Properties files plans for 20 units in Astoria",
-      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
-      "source": "PincusCo",
-      "url": "https://www.pincusco.com/marvan-properties-files-plans-for-20-units-in-astoria/",
-      "section": "pincusco",
-      "retail": false,
-      "published_at": "2026-12-29T14:59:00.000Z"
-    },
-    {
-      "headline": "Tower Crane Permit Issued for 11-Story Foundry Park Hotel in Chicago’s Lincoln Yards Area",
+      "headline": "ZOM Living Secures $84 Million Construction Loan for MiLine Miami Apartments",
       "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
       "source": "Traded",
-      "url": "https://traded.co/blog/tower-crane-permit-issued-for-11-story-foundry-park-hotel-in-chicago-s-lincoln-yards-area/",
+      "url": "https://traded.co/blog/zom-living-secures-84-million-construction-loan-for-miline-miami-apartments/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-29T00:00:00.000Z"
+      "published_at": "2026-12-30T00:00:00.000Z"
     },
     {
-      "headline": "ANF Selected to Build 330-Unit Alton Cutler Bay Apartment Community in Princeton, Florida",
-      "summary": "ANF is the selected construction manager for Alton Cutler Bay, a 330-unit apartment development with a mix of residentia…",
+      "headline": "Beztak and Wexford Land $93 Million Construction Loan to Bring 277 Apartments to Boca Raton by 2029",
+      "summary": "Bocora is an eight-story multifamily development at 6481 Congress Ave., Boca Raton, featuring 277 residences and ameniti…",
       "source": "Traded",
-      "url": "https://traded.co/blog/anf-selected-to-build-330-unit-alton-cutler-bay-apartment-community-in-princeton-florida/",
+      "url": "https://traded.co/blog/beztak-and-wexford-land-93-million-construction-loan-to-bring-277-apartments-to-boca-raton-by-2029/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-29T00:00:00.000Z"
+      "published_at": "2026-12-30T00:00:00.000Z"
     },
     {
-      "headline": "Construction Set to Begin on Uni+Co, 11-Story Affordable Housing Development in Little Havana",
-      "summary": "NR Investments will begin construction next month on Uni+Co, an 11-story mixed-use development at 1340 SW 8th Street and…",
+      "headline": "Mendel Fleischman files plans for 33 units in Bedford Stuyvesant, 43 on lot",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/mendel-fleischman-files-plans-for-33-units-in-bedford-stuyvesant-43-on-lot/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-31T12:56:00.000Z"
+    },
+    {
+      "headline": "Jack Guttman’s Pearl Realty pays $35M to Canon Hill Capital, partners for LIC office",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/jack-guttmans-pearl-realty-pays-35m-to-canon-hill-capital-partners-for-lic-office/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-31T11:12:00.000Z"
+    },
+    {
+      "headline": "Fouerti Realty, Saffayeh Group buy stake in former Princeton Club project valued at $32.7M",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "PincusCo",
+      "url": "https://www.pincusco.com/fouerti-realty-saffayeh-group-buy-former-princeton-club-for-32-7m-in-contract-flip/",
+      "section": "pincusco",
+      "retail": false,
+      "published_at": "2026-12-31T10:06:00.000Z"
+    },
+    {
+      "headline": "Iconic California pool party hotel seized at auction with $23M debts",
+      "summary": "Publisher teaser not in the feed — open the link for the full piece (subscriptions may apply).",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/30/real-estate/saguaro-hotel-in-palm-springs-seized-with-23m-in-debt/",
+      "section": "new_york_post",
+      "retail": false,
+      "published_at": "2026-12-30T22:10:48.000Z"
+    },
+    {
+      "headline": "Jamboree Wins Approval for 36-Unit Affordable Housing Development in Duarte",
+      "summary": "Jamboree Housing Corp. is developing a fully affordable housing project at 2400 Huntington Drive, Duarte, featuring 36 a…",
       "source": "Traded",
-      "url": "https://traded.co/blog/construction-set-to-begin-on-uni-co-11-story-affordable-housing-development-in-little-havana/",
+      "url": "https://traded.co/blog/jamboree-wins-approval-for-36-unit-affordable-housing-development-in-duarte/",
       "section": "traded",
       "retail": false,
-      "published_at": "2026-12-29T00:00:00.000Z"
+      "published_at": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "headline": "GFO Investments and Oak Row Equities Unveil 36-Story Tower to Replace Mondrian South Beach",
+      "summary": "The proposed 36-story redevelopment at 1100 West Avenue in Miami Beach will feature 179 residences, 54 hotel rooms, and…",
+      "source": "Traded",
+      "url": "https://traded.co/blog/gfo-investments-and-oak-row-equities-unveil-36-story-tower-to-replace-mondrian-south-beach/",
+      "section": "traded",
+      "retail": false,
+      "published_at": "2026-12-30T00:00:00.000Z"
     },
     {
       "headline": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
@@ -258,15 +267,6 @@
       "published_at": "2026-12-25T04:15:00.000Z"
     },
     {
-      "headline": "NYC woman claims co-op is trying to push her out 2 years after viral parrot debacle cost them $165K",
-      "summary": "Buying her studio co-op unit was the worst decision Charlotte Kullen ever made.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/25/real-estate/nyc-woman-claims-co-op-is-trying-to-push-her-out/",
-      "section": "new_york_post",
-      "retail": false,
-      "published_at": "2026-12-25T14:02:00.000Z"
-    },
-    {
       "headline": "Say Coffee to Open Second Manhattan Location at 570 Ninth Avenue",
       "summary": "Say Coffee , a European-style cafe in Manhattan, is opening a second location at 570 Ninth Avenue in Manhattan’s Hell’s Kitchen neighborhood, Commercial Observer has learned. The cafe has another spot at 346 East 59th Street . “Following its success in Midtown East, Say Coffee is opening its second location on Ninth Avenue, bringing expertly crafted coffee, fresh baked goods, and a warm café atmosphere,” Benjamin Namdar , an associate director at KSR , said in a statement to CO.…",
       "source": "Commercial Observer",
@@ -276,13 +276,22 @@
       "published_at": "2026-12-24T19:00:46.000Z"
     },
     {
-      "headline": "Florida retirees priced out of Naples and Sarasota can still snag $150K homes in this hidden Gulf Coast gem",
-      "summary": "Florida’s retirement dream isn’t dead. It’s just moving up the coast.",
+      "headline": "Priced-out Americans are choosing brutal commutes to work for a shot at homeownership",
+      "summary": "Soaring housing costs are fueling a migration to far-flung suburbs and rural towns, with Americans now living more than 50% farther from their workplace than before the pandemic.",
       "source": "New York Post",
-      "url": "https://nypost.com/2026/12/30/real-estate/florida-retirees-are-finding-bargain-homes-in-this-hidden-town/",
+      "url": "https://nypost.com/2026/12/31/real-estate/americans-are-moving-farther-from-work-to-afford-homes/",
       "section": "new_york_post",
       "retail": false,
-      "published_at": "2026-12-30T17:33:14.000Z"
+      "published_at": "2026-12-31T17:24:31.000Z"
+    },
+    {
+      "headline": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
+      "summary": "Priced-out younger buyers and empty-nesters looking to offload are fueling a surge in condo demand, pushing median prices up 56% over the past decade.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf?mod=LatestNewsRealEstate",
+      "section": "the_wall_street_journal",
+      "retail": false,
+      "published_at": "2026-12-31T11:00:00.000Z"
     },
     {
       "headline": "Boomer Wealth Powers Real Estate’s Vast ‘Senior Industry’",
