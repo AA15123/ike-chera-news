@@ -1,15 +1,15 @@
 {
   "title": "Ike's Morning Digest",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T17:47:39.373Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T18:04:27.900Z",
   "coverage_window_hours": 40,
   "data_note": "Built from publisher RSS metadata (titles + teaser text). `coverage_window_hours` is the default (40h); several feeds use a longer `rollingHours` (see `scripts/build-digest.mjs`) so rows align with what is still on each publisher’s listing pages. Commercial Observer keeps its retail category + hub supplement; TRD adds a New York–filtered global retail tag feed. PincusCo uses the live site feed only (`/category/retail/feed/` is stale). **CRE Daily** retail briefs come from `credaily.com/sectors/retail/feed/`. **WSJ** is the Dow Jones real-estate feed with lifestyle and opinion dropped. **The New York Times** keeps real-estate and property stories only. **Traded** is commercial deal briefs from its news listing. Open each link for the full article (subscriptions may apply in the browser).",
   "section_overviews": {
-    "commercial_observer": "Jamaican Fine-Dining Restaurant Coming to 128 East 28th Street in NoMad: A Jamaican fine-dining concept is coming to Midtown Manhattan. Nicole Brown , the founder of three Caribbean eateries in the Bronx and Upper Manhattan, is opening her newest restaurant at 128 East 28th Street in NoMad, Commercial Observer has learned.\n\nSwiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building: The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal .\n\nCole Haan Returning to SoHo With 584 Broadway Lease: Cole Haan is returning to SoHo with a new store lease at 584 Broadway for approximately 3,900 square feet. Sources tell Commercial Observer the fashion company will move into space that had been occupied for nearly 30 years by the now-closed Broadway Gourmet deli.\n\nMeridian Retail Leasing’s Team Aziz Closes 216 Leases From Canal St. to Cypress Hills: In February, Noam Aziz ’s team at Meridian Retail Leasing leased 180 square feet on Fulton Street in Cypress Hills, Brooklyn, to a cellphone shop. In September, it closed one of its biggest deals of the year, a lease for a gift shop on Canal Street.",
+    "commercial_observer": "Jamaican Fine-Dining Restaurant Coming to 128 East 28th Street in NoMad: A Jamaican fine-dining concept is coming to Midtown Manhattan. Nicole Brown , the founder of three Caribbean eateries in the Bronx and Upper Manhattan, is opening her newest restaurant at 128 East 28th Street in NoMad, Commercial Observer has learned.\n\nCole Haan Returning to SoHo With 584 Broadway Lease: Cole Haan is returning to SoHo with a new store lease at 584 Broadway for approximately 3,900 square feet. Sources tell Commercial Observer the fashion company will move into space that had been occupied for nearly 30 years by the now-closed Broadway Gourmet deli.\n\nWestfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M: Westfield Group has acquired its joint venture partner’s remaining 45 percent stake in Westfield Topanga , one of Los Angeles’ largest shopping malls, for $392 million. The transaction values the 1.6 million-square-foot shopping center in the San Fernando Valley at $871 million.\n\nMeridian Retail Leasing’s Team Aziz Closes 216 Leases From Canal St. to Cypress Hills: In February, Noam Aziz ’s team at Meridian Retail Leasing leased 180 square feet on Fulton Street in Cypress Hills, Brooklyn, to a cellphone shop. In September, it closed one of its biggest deals of the year, a lease for a gift shop on Canal Street.",
     "cre_daily": "Net Lease Retail Sets a Deal Record as Buyers Return: Single-tenant retail deal count reached an all-time high in the year ended September 2026, narrowly passing 2021. Dollar volume was the second highest ever.\n\nRetail Supply Crunch May Not Ease Until 2028, SRS Says: SRS Real Estate Partners executives expect scarce retail space and rising occupancy costs to persist through 2027, with new supply unlikely to arrive in volume before 2028. In Boston, where retail vacancy sits at 2% to 3%, some retailers are pausing expansion and shifting capital to more affordable Sun Belt markets.\n\nNearly $2B Preit Mall Deal Would Test the Midtier Comeback: Florida investor Second Horizon Capital is in serious talks to acquire Preit Realty and its 15 shopping centers for nearly $2 billion, though terms could still change. Preit filed for bankruptcy twice in three years and has belonged to its lenders since April 2024.\n\nAI Shopping Tools Give Well-Stocked Stores a Leasing Edge: AI assistants tend to recommend retailers that can promise in-stock items, fast delivery and easy returns, which plays to the strengths of chains with large store networks. Shoppers referred by AI buy 60% more often and spend 53% more per visit than others, so being left out of the results is getting expensive.",
-    "new_york_post": "Iconic California pool party hotel seized at auction with $23M debts.\n\nPriced-out Americans are choosing brutal commutes to work for a shot at homeownership: Soaring housing costs are fueling a migration to far-flung suburbs and rural towns, with Americans now living more than 50% farther from their workplace than before the pandemic.",
+    "new_york_post": "Iconic California pool party hotel seized at auction with $23M debts.\n\nNYC co-op combats out-of-control package deliveries with hefty quarterly fees — leaving residents split: As of Jan. 1, residents at 140-142 West End Ave.",
     "pincusco": "Dax Real Estate signs $26.8M construction loan with Emerald Creek for retail in Williamsburg.\n\nHeartfelt Builders signs $60.2M ground lease for large Jamaica development site.\n\nAnonymous buyer pays $51M for apartments, retail in SoHo.\n\nGotham Organization, Christian Cultural Center sign $296.1M construction loan in East New York.",
-    "the_new_york_times": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales: The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.\n\nIf My Landlord Eliminates Services, Can I Get a Lower Rent?: Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.\n\nHigh Housing Costs Are Giving Rise to Multigenerational Living: Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.\n\nClint Eastwood’s Parallel Career as a Real Estate Developer: Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
+    "the_new_york_times": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales: The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.\n\nIf My Landlord Eliminates Services, Can I Get a Lower Rent?: Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.\n\nClint Eastwood’s Parallel Career as a Real Estate Developer: Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
     "the_wall_street_journal": "Florida Firm Poised to Make $2 Billion Bet on the Comeback of the American Mall: A deal would make Second Horizon Capital the owner of South Jersey’s Cherry Hill Mall, along with 14 other midtier shopping centers.\n\nBlue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates: Rising costs have made it harder to force developers to set aside some units with artificially low prices.\n\nThe New Starter Home in Westchester County Costs $560,000—and It’s a Condo: Priced-out younger buyers and empty-nesters looking to offload are fueling a surge in condo demand, pushing median prices up 56% over the past decade.\n\nBoomer Wealth Powers Real Estate’s Vast ‘Senior Industry’: An ecosystem of new businesses has sprung up to help seniors sell or stay in their homes, pack up decades of stuff and fit it all into assisted living.",
     "traded": "ZOM Living Secures $84 Million Construction Loan for MiLine Miami Apartments.\n\nBeztak and Wexford Land $93 Million Construction Loan to Bring 277 Apartments to Boca Raton by 2029: Bocora is an eight-story multifamily development at 6481 Congress Ave., Boca Raton, featuring 277 residences and ameniti.\n\nJamboree Wins Approval for 36-Unit Affordable Housing Development in Duarte: Jamboree Housing Corp. is developing a fully affordable housing project at 2400 Huntington Drive, Duarte, featuring 36 a.\n\nGFO Investments and Oak Row Equities Unveil 36-Story Tower to Replace Mondrian South Beach: The proposed 36-story redevelopment at 1100 West Avenue in Miami Beach will feature 179 residences, 54 hotel rooms, and."
   },
@@ -24,15 +24,6 @@
       "published_at": "2026-12-28T16:36:20.000Z"
     },
     {
-      "headline": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building",
-      "summary": "The deal is On . On, a sportswear brand from Switzerland, is establishing a flagship retail presence on Fifth Avenue in a space formerly occupied by Dior , according to The Real Deal . On signed a lease for 14,400 square feet at BXP ’s General Motors Building at 767 Fifth Avenue , which will be its fourth New York City location after opening spots in Manhattan’s Flatiron District and NoHo, as well as in Williamsburg, Brooklyn.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/on-retail-lease-general-motors-building/",
-      "section": "commercial_observer",
-      "retail": true,
-      "published_at": "2026-12-17T20:24:08.000Z"
-    },
-    {
       "headline": "Cole Haan Returning to SoHo With 584 Broadway Lease",
       "summary": "Cole Haan is returning to SoHo with a new store lease at 584 Broadway for approximately 3,900 square feet. Sources tell Commercial Observer the fashion company will move into space that had been occupied for nearly 30 years by the now-closed Broadway Gourmet deli. The storefront has 2,300 square feet of ground-floor space and a 1,600-square-foot basement.…",
       "source": "Commercial Observer",
@@ -40,6 +31,15 @@
       "section": "commercial_observer",
       "retail": true,
       "published_at": "2026-12-30T21:15:21.000Z"
+    },
+    {
+      "headline": "Westfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M",
+      "summary": "Westfield Group has acquired its joint venture partner’s remaining 45 percent stake in Westfield Topanga , one of Los Angeles’ largest shopping malls, for $392 million. The transaction values the 1.6 million-square-foot shopping center in the San Fernando Valley at $871 million. Westfield Topanga attracts 14 million visitors per year, while tenant sales increased 7.6 percent through November compared with the same period in 2025, according to the company.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/westfield-stake-in-la-westfield-topanga/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-31T19:05:14.000Z"
     },
     {
       "headline": "Net Lease Retail Sets a Deal Record as Buyers Return",
@@ -103,6 +103,15 @@
       "section": "cre_daily",
       "retail": true,
       "published_at": "2026-12-24T18:40:06.000Z"
+    },
+    {
+      "headline": "Gindi Capital Partnership Picks Up Knickerbocker Hotel Retail for $109M",
+      "summary": "A Times Square retail condominium at the base of the Knickerbocker Hotel has sold for $108.7 million, according to city records filed on the last day of 2026 . The asset, made up of two spaces at 1466 Broadway , also known as 6 Times Square , was sold by Gateway Times Square Retail , an affiliate of Invesco that appeared to be managed by Clarion Partners . The buyer’s entity, 6 Times Square Retail , is linked to Gindi Capital . Jack Braha , a founding partner at Gindi, signed for the buyer.…",
+      "source": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/gindi-capital-buys-1466-broadway-retail/",
+      "section": "commercial_observer",
+      "retail": true,
+      "published_at": "2026-12-31T18:29:01.000Z"
     },
     {
       "headline": "Dax Real Estate signs $26.8M construction loan with Emerald Creek for retail in Williamsburg",
@@ -267,22 +276,13 @@
       "published_at": "2026-12-25T04:15:00.000Z"
     },
     {
-      "headline": "Say Coffee to Open Second Manhattan Location at 570 Ninth Avenue",
-      "summary": "Say Coffee , a European-style cafe in Manhattan, is opening a second location at 570 Ninth Avenue in Manhattan’s Hell’s Kitchen neighborhood, Commercial Observer has learned. The cafe has another spot at 346 East 59th Street . “Following its success in Midtown East, Say Coffee is opening its second location on Ninth Avenue, bringing expertly crafted coffee, fresh baked goods, and a warm café atmosphere,” Benjamin Namdar , an associate director at KSR , said in a statement to CO.…",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/say-coffee-lease-570-ninth-avenue/",
-      "section": "commercial_observer",
-      "retail": false,
-      "published_at": "2026-12-24T19:00:46.000Z"
-    },
-    {
-      "headline": "Priced-out Americans are choosing brutal commutes to work for a shot at homeownership",
-      "summary": "Soaring housing costs are fueling a migration to far-flung suburbs and rural towns, with Americans now living more than 50% farther from their workplace than before the pandemic.",
+      "headline": "NYC co-op combats out-of-control package deliveries with hefty quarterly fees — leaving residents split",
+      "summary": "As of Jan. 1, residents at 140-142 West End Ave. will be charged $100 for 100 or more packages received quarterly.",
       "source": "New York Post",
-      "url": "https://nypost.com/2026/12/31/real-estate/americans-are-moving-farther-from-work-to-afford-homes/",
+      "url": "https://nypost.com/2027/01/01/real-estate/nyc-co-op-combats-package-deliveries-with-quarterly-fees/",
       "section": "new_york_post",
       "retail": false,
-      "published_at": "2026-12-31T17:24:31.000Z"
+      "published_at": "2027-01-01T14:00:00.000Z"
     },
     {
       "headline": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
@@ -310,15 +310,6 @@
       "section": "the_new_york_times",
       "retail": false,
       "published_at": "2026-12-26T10:02:02.000Z"
-    },
-    {
-      "headline": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "section": "the_new_york_times",
-      "retail": false,
-      "published_at": "2026-12-25T21:05:57.000Z"
     },
     {
       "headline": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
